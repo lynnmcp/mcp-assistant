@@ -1,0 +1,245 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "美联储紧缩预期与美债收益率上升支撑美元强势，原油因OPEC内部裂痕震荡下行，散户需重点关注美元/日元160关口干预风险及原油波幅。",
+    "kr": "블랙프라이데이 위험선호 회복과 연준 긴축 기대감으로 미 국채금리와 달러가 동반 상승했으며, 엔화 160엔 육박 및 OPEC 균열로 인한 유가 하락이 시장의 핵심 관전 포인트입니다.",
+    "global": "US markets rebounded post-Thanksgiving driven by AI dip-buying, while rising US Treasury yields pushed USD/JPY near 160 and OPEC disunity weighed on crude oil prices."
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 9,
+      "market": "韩国",
+      "event": "美元走强逼近 160 日元关口，美联储鹰派预期与风险偏好复苏共同支撑美元",
+      "source_titles": [
+        "[뉴욕환시] 달러, 위험선호 회복·연준 긴축 전망에 상승"
+      ],
+      "angles": [
+        {
+          "angle": "日元 160 警报再响：日本央行干预红线与日元交叉盘交易策略",
+          "hook": "USD/JPY 再次逼近 160 关键心理关口！日本财务省随时可能介入，交易员该如何应对？",
+          "core_message": "美联储紧缩预期持续与风险偏好回暖推升美元/日元，但高位干预风险极高，不宜盲目追高，可关注回调或结构性对冲机会。",
+          "trading_opportunity": "关注 USD/JPY 在 160 附近的阻力突破及 JPY 交叉盘的波段反转机会",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光与高互动，吸引中高级外汇交易者",
+          "compliance_notes": "严禁预测确切干预时间点，提示波动剧烈需合理使用灵活杠杆止损"
+        },
+        {
+          "angle": "美联储加息预期降温还是重燃？从黑五汇市反弹看美元指数下半场",
+          "hook": "明明美股大涨风险偏好回升，为什么美元依然坚挺飙升？背后的逻辑在这里。",
+          "core_message": "美联储维持紧缩姿态的预期为美元提供了底部支撑，风险偏好与高收益美债形成共振。",
+          "trading_opportunity": "做多美元指数（DXY）及逢高做空非美货币",
+          "best_platforms": [
+            "zhihu",
+            "instagram"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中高曝光，建立专业宏观分析形象",
+          "compliance_notes": "不得承诺收益，提醒宏观数据变动带来的市场反转风险"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447042"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "韩国",
+      "event": "黑五美股 AI 买盘强劲，美债收益率飙升呈现熊市陡峭化",
+      "source_titles": [
+        "[뉴욕마켓워치] 블프엔 AI주 쇼핑…주식·달러↑채권↓",
+        "[뉴욕채권] 블프 환호한 증시에 10년물 금리 8.8bp 상승"
+      ],
+      "angles": [
+        {
+          "angle": "10年期美债收益率大涨 8.8bp：熊市陡峭化（Bear Steepening）对 CFD 交易者的指引",
+          "hook": "美债抛售潮再起！收益率曲线陡峭化对美股和主要外汇意味着什么？",
+          "core_message": "黑五避险情绪消退导致美债价格下跌、收益率上升，资金重回科技股，但长端利率上升最终可能对高估值科技股构成压制。",
+          "trading_opportunity": "关注美债 CFD 做空及纳斯达克指数高位震荡交易策略",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "吸引注重宏观逻辑的高净值交易者",
+          "compliance_notes": "严禁使用稳赚等诱导性词汇，突出利率变动风险"
+        },
+        {
+          "angle": "3分钟看懂：美债收益率与美股 AI 巨头反弹的同向联动逻辑",
+          "hook": "美股抄底资金抢购 AI 概念股！黑五行情能否延续至年底？",
+          "core_message": "AI 技术突破带来的逢低买盘推动科技股反弹，但需密切关注借贷成本上升带来的中长线影响。",
+          "trading_opportunity": "美股指数（如 US100）短线逢低做多机会",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高流量传播，适合吸收年轻散户群体",
+          "compliance_notes": "提示美股 CFD 交易的高波动性，推荐在注册体验账户中先进行模拟演练"
+        },
+        {
+          "angle": "黑五买盘重现，散户如何在美股美债剧烈波动中捕捉事件驱动机会？",
+          "hook": "假期结束行情大变样！从黑五数据挖掘下一个潜在大行情。",
+          "core_message": "假期后的流动性回归往往伴随着剧烈波动，事件驱动型交易者应提前部署止损与仓位。",
+          "trading_opportunity": "利用假期后震荡突破区间进行突破跟随交易",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中等传播，强调实操干货",
+          "compliance_notes": "引导用户注册体验账户进行验证，强调资金管理"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447044",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447032"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 8,
+      "market": "全球",
+      "event": "WTI 原油逆风跳水，OPEC 内部裂痕与获利了结盘主导油价",
+      "source_titles": [
+        "[뉴욕유가] 중동 공급 불안과 OPEC 균열 재료 교차 속 하락"
+      ],
+      "angles": [
+        {
+          "angle": "WTI 83 美元关口失守：OPEC 团结度受挫对原油 CFD 的多空影响",
+          "hook": "地缘冲突还没停，原油反而暴跌了？OPEC 内部裂痕成了主导油价的黑天鹅！",
+          "core_message": "中东供应担忧被 OPEC 内部减产配额履约率下降及获利了结压制，油价短期面临下行压力。",
+          "trading_opportunity": "原油（WTI/BRENT）高空为主，关注 80 美元整数关口支撑",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "精准吸引商品期货及 CFD 交易爱好者",
+          "compliance_notes": "避免对地缘政治作政治立场表态，仅从供需与市场价格影响层面分析"
+        },
+        {
+          "angle": "地缘局势 vs 减产裂痕：图解影响 2026 原油走势的两大核心博弈",
+          "hook": "打架的看多，减产的看空！原油交易员到底该听谁的？一图看懂原油多空博弈。",
+          "core_message": "短期获利盘清算叠加产油国配额矛盾，使地缘溢价快速挤出，原油进入高波幅区间。",
+          "trading_opportunity": "区间震荡策略，利用灵活杠杆捕捉原油日内宽幅震荡",
+          "best_platforms": [
+            "instagram",
+            "douyin"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "高视觉吸引力，易引发讨论和分享",
+          "compliance_notes": "规范表达：宣传“灵活杠杆”而非“高杠杆”，提示原油隔夜利息与展期风险"
+        },
+        {
+          "angle": "散户交易误区：为什么中东局势紧张油价反而会下跌？",
+          "hook": "按新闻买原油又被套了？揭秘金融市场“买预期，卖事实”的利空出尽逻辑。",
+          "core_message": "新闻滞后于盘面，地缘冲突初期的风险溢价常在随后被机构获利了结，切忌盲目追新闻交易。",
+          "trading_opportunity": "避开新闻发布瞬间追单，等待技术面二次确认后再建立头寸",
+          "best_platforms": [
+            "douyin",
+            "youtube"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高共鸣度，帮助散户规避常见交易雷区",
+          "compliance_notes": "无无风险交易，强调技术分析与风控相结合"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447034"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 6,
+      "market": "全球",
+      "event": "伊朗里亚尔贬值至 300 万兑 1 美元近郊，极端通胀与制裁压力持续",
+      "source_titles": [
+        "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh"
+      ],
+      "angles": [
+        {
+          "angle": "从里亚尔暴跌看法币贬值风险：全球散户如何利用主要货币对套期保值",
+          "hook": "1 美元换 300 万里亚尔！在法币贬值浪潮下，如何用硬通货保护资产？",
+          "core_message": "极端通胀与地缘封锁导致小币种信用崩溃，交易者应集中于流动性高、透明度强的 G7 主要货币对及黄金。",
+          "trading_opportunity": "配置黄金（XAU/USD）及做多强势法币（USD）应对局部货币贬值",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中等传播，建立风控与资产保护理念",
+          "compliance_notes": "规避政治敏感议题，重点放在外汇流动性与风险分散的金融知识普及"
+        },
+        {
+          "angle": "极端避险下的货币选择：为什么避险不选非主流小币种？",
+          "hook": "越贬值的货币利息越高？警惕小众货币交易陷阱！",
+          "core_message": "非主流货币存在点差大、流动性差及政策干预风险，零售交易者应聚焦主流外汇市场。",
+          "trading_opportunity": "优先选择 EUR/USD, USD/JPY 等极窄点差的主流产品",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "吸引新手交易者学习基础产品知识",
+          "compliance_notes": "不作任何资产保值承诺，强调不同货币对的流动性风险差异"
+        }
+      ],
+      "sensitive": true,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 7,
+      "market": "中国",
+      "event": "大行情下的交易实操与风险控制：利用灵活杠杆与系统化交易应对市场波幅",
+      "source_titles": [
+        "[뉴욕환시] 달러, 위험선호 회복·연준 긴축 전망에 상승",
+        "[뉴욕유가] 중동 공급 불안과 OPEC 균열 재료 교차 속 하락"
+      ],
+      "angles": [
+        {
+          "angle": "日元与原油双重异动：如何在行情剧烈波动中保持仓位安全？",
+          "hook": "行情越大越容易爆仓？学会这三招风控策略，在波动中稳健前行。",
+          "core_message": "大行情意味着双向机会与风险并存，合理分配资金、使用灵活杠杆并严守止损是长期生存的关键。",
+          "trading_opportunity": "制定严格的单笔交易风险控制在 1-2% 以内的资金管理计划",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "极高实用价值，增强用户信任度与留存",
+          "compliance_notes": "严禁使用保本或包赚表述，引导用户先在注册体验账户中练习仓位计算"
+        },
+        {
+          "angle": "新手交易者第一课：如何注册体验账户并构建事件驱动交易系统？",
+          "hook": "面对黑五这样的全球金融大事件，零基础新手如何开始第一步实操？",
+          "core_message": "通过零风险的模拟实操理解市场逻辑，结合平台工具打好交易基本功。",
+          "trading_opportunity": "通过 MC Prime 注册体验账户进行零资金风险的市场测试",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高效转化为潜在体验客户",
+          "compliance_notes": "品牌引流保持克制，使用“注册体验账户”和“存入资金”，符合持牌券商合规指引"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447042",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447034"
+      ]
+    }
+  ]
+}
