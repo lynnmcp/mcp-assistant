@@ -1,0 +1,312 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "央行连续调强人民币中间价抵抗强美元，市场关注中欧贸易与出口盘汇率对冲策略。",
+    "kr": "달러-원 환율 1,320원대 안착 시도 속 수출기업 네고물량과 해외투자 결제 수요팽팽, 반도체 기술주 반등으로 위험선호 재개.",
+    "global": "美联储12月及明年加息预期升温驱动美元指数刷20个月新高，欧英日经济数据分化引发外汇与大宗商品市场再定价。"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 10,
+      "market": "全球",
+      "event": "美联储加息预期升温，美元指数飙升至20个月新高",
+      "source_titles": [
+        "[인터뷰] 냇웨스트 &quot;연준 12월 25bp 인상 전망…내년 3월까지 두차례 더&quot;",
+        "[뉴욕환시] 기술주 반등·연준 긴축 경계에 달러, 20개월來 최고",
+        "Dollar posts strongest month since July 2025 as hawkish Fed risks loom"
+      ],
+      "angles": [
+        {
+          "angle": "美联储鹰派反扑：美元刷新20个月新高，散户如何捕捉直盘单边行情？",
+          "hook": "投行预测美联储还要加息三次！美元王者归来，你的空单防守做好了吗？",
+          "core_message": "美联储紧缩预期叠加技术性突破推动美指大涨，做多美元/做空非美仍是短期主线趋势。",
+          "trading_opportunity": "顺势做多USD/JPY、做空EUR/USD，注意美指高位获利回吐风险。",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "weixin"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光/高转化",
+          "compliance_notes": "严禁使用‘稳赚’表述，需提示杠杆交易双向风险，推荐使用‘注册体验账户’进行模拟测试。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447431",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447333",
+        "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "韩国",
+      "event": "美元兑韩元（USD/KRW）攻防1,320关口，出口商结汇与海外投资买盘博弈",
+      "source_titles": [
+        "[신윤우의 외환분석] 깊을수록 커지는 상방 압력"
+      ],
+      "angles": [
+        {
+          "angle": "환율 1,320원선 공방전: 저점 매수 vs 수출업체 네고, 승자는?",
+          "hook": "달러-원 1,320원 진입! 지금이 달러 매수 타이밍일까, 해외주식 환전 적기일까?",
+          "core_message": "반도체 수출대금 네고 물량이 하방을 압박하나, 서학개미 해외투자 수요와 1,320원대 저점 매수세가 맞서며 변동성이 확대됨.",
+          "trading_opportunity": "USD/KRW 1,320원 부근 박스권 단기 매매 및 린개미(서학개미) FX 헤지 전략 제시.",
+          "best_platforms": [
+            "naver_blog",
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "韩国本地散户高互动",
+          "compliance_notes": "투자 권유가 아닌 시장 분석임을 명시. '고레버리지' 대신 '유연한 레버리지' 표현 사용."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447376"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 9,
+      "market": "全球",
+      "event": "欧元区11月CPI大幅放缓至3.7%，欧元兑美元承压下行",
+      "source_titles": [
+        "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
+        "ECB’s measured approach leaves euro under pressure from dollar strength"
+      ],
+      "angles": [
+        {
+          "angle": "欧洲通胀降温快于预期，欧洲央行降息预期提升打压欧元",
+          "hook": "CPI跌至3.7%！欧洲通胀急刹车，欧元/美元是否会砸穿关键支撑？",
+          "core_message": "欧元区CPI与核心CPI双双低于预期，美欧利差进一步扩大，欧元基本面面临显著下行压力。",
+          "trading_opportunity": "逢高布空EUR/USD，或做多EUR/GBP等交叉盘。",
+          "best_platforms": [
+            "zhihu",
+            "douyin",
+            "weixin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中高流量",
+          "compliance_notes": "避免预测确切点位，提示市场波动风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
+        "https://www.investing.com/news/forex-news/ecbs-measured-approach-leaves-euro-under-pressure-from-dollar-strength-93CH-5056267"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 8,
+      "market": "中国",
+      "event": "中国央行连续调强人民币中间价，离岸人民币（CNH）展现强韧性",
+      "source_titles": [
+        "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December"
+      ],
+      "angles": [
+        {
+          "angle": "强美元风暴袭来，中国央行逆周期调节：USD/CNH 交易员如何应对？",
+          "hook": "中间价创近年新高！面对强势美元，离岸人民币逆势抗跌的底层逻辑是什么？",
+          "core_message": "央行稳汇率决心明确，离岸人民币在强美元背景下展现相对韧性，波动率处于可对冲区间。",
+          "trading_opportunity": "利用USD/CNH逢高做空或做区间套利，结合灵活杠杆控制隔夜仓位风险。",
+          "best_platforms": [
+            "zhihu",
+            "weixin",
+            "snowball"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "华人高净值交易者关注度高",
+          "compliance_notes": "涉及政策分析需保持中立客观点评，严禁预测官方汇率底线。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 8,
+      "market": "全球",
+      "event": "强美元与高利率双重挤压，金价承压回调至关键支撑位",
+      "source_titles": [
+        "[뉴욕 금가격] 기술주 매수세發 달러 강세에 0.3%↓"
+      ],
+      "angles": [
+        {
+          "angle": "美指冲高黄金受阻：现货黄金（XAU/USD）砸盘回调是坑还是机会？",
+          "hook": "黄金失守关键关口！强美元压顶下，黄金买家何时重新进场？",
+          "core_message": "金价与美元/美债收益率呈现负相关，短期避险情绪被强美元抵消，需关注下方关键技术支撑。",
+          "trading_opportunity": "XAU/USD短线顺势做空，回踩黄金分割支撑位后寻找博弈反弹机会。",
+          "best_platforms": [
+            "douyin",
+            "xiaohongshu",
+            "youtube"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "极高散户关注度",
+          "compliance_notes": "不得引导保本收益，提示黄金高杠杆波动剧烈，需合理存入资金与止损。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447310"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 8,
+      "market": "全球",
+      "event": "中东冲突与OPEC+内部分歧交织，WTI原油高位冲高回落",
+      "source_titles": [
+        "[뉴욕유가] 공급 과잉 우려·이라크 탈퇴설 여진에 강세 후 반락",
+        "Trump and Netanyahu have been talking about Iran"
+      ],
+      "angles": [
+        {
+          "angle": "供给过剩VS地缘危机：原油（WTI）暴涨暴跌背后的主力洗盘套路",
+          "hook": "油轮袭击诱多后大砸盘！原油多头惨遭背刺，后续怎么看？",
+          "core_message": "地缘政治溢价难以抵消OPEC+配额矛盾及需求疲软预期，原油短期转为宽幅震荡态势。",
+          "trading_opportunity": "WTI原油区间突破策略，利用短线灵活杠杆捕捉突发地缘消息带来的脉冲行情。",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "douyin"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高流量",
+          "compliance_notes": "地缘政治信息保持客观描述，不夸大战争风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447319",
+        "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "日本制造PMI回升且失业率稳在2.4%，日本央行（BOJ）加息大门常开",
+      "source_titles": [
+        "Japan manufacturing activity picks up in November as export orders surge",
+        "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down"
+      ],
+      "angles": [
+        {
+          "angle": "日本经济强劲增加BOJ加息底气，日元（JPY）蓄势待发？",
+          "hook": "失业率仅2.4%！日本央行按捺不住加息冲动，USD/JPY死叉要来了？",
+          "core_message": "日本稳健的就业与出口增长为央行货币政策正常化扫清障碍，日元中长期具备升值潜能。",
+          "trading_opportunity": "关注USD/JPY在美日利差与加息预期博弈中的高空机会。",
+          "best_platforms": [
+            "youtube",
+            "naver_blog",
+            "zhihu"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等流量",
+          "compliance_notes": "无特殊敏感点，注意风险提示。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
+        "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 7,
+      "market": "韩国",
+      "event": "美股半导体及AI板块超跌反弹，韩国SK海力士及TSMC对比引热议",
+      "source_titles": [
+        "[뉴욕증시] 고개 드는 바닥론…반도체 '사자'에 3대 지수 강세 마감",
+        "[현장에서] 삼성전자가 강남아파트를 대신하려면"
+      ],
+      "angles": [
+        {
+          "angle": "엔비디아·SK하이닉스 반등! 미국 주가지수(US500/NAS100) CFD로 AI 열풍 재합류하기",
+          "hook": "TSMC는 대만의 강남 아파트? 삼전·하이닉스 주주가 알아야 할 미국 지수 CFD 활용법!",
+          "core_message": "AI 技术股低吸买盘涌入推动美股三大指数止跌，散户可通过指数与股票CFD灵活参与双向交易。",
+          "trading_opportunity": "做多Nasdaq 100（NAS100）及半导体相关股票CFD，利用灵活杠杆对冲单边持仓风险。",
+          "best_platforms": [
+            "youtube",
+            "naver_blog",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "韩国股票/CFD交叉用户高转化",
+          "compliance_notes": "'입금' 대신 '자금 입금', '개설' 대신 '체험 계정 등록' 등 용어 준수."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447317",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4447244"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 6,
+      "market": "全球",
+      "event": "英国制造业PMI创5个月新高，英镑兑美元反弹但受强美元压制",
+      "source_titles": [
+        "Sterling today: Pound edges up as dollar rally looks stretched",
+        "UK manufacturers report strongest growth since May in PMI survey"
+      ],
+      "angles": [
+        {
+          "angle": "英国经济显现韧性，英镑（GBP/USD）超跌反弹能否持续？",
+          "hook": "制造业PMI创5个月新高！英镑触底反弹，是超跌修正还是反转开始？",
+          "core_message": "英国基本面数据改善支撑英镑短线反弹，但强美元宏观背景限制了GBP/USD的上方空间。",
+          "trading_opportunity": "GBP/USD日内逢低做多短线博弈，或在交叉盘GBP/EUR中寻找强弱对冲机会。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "中等",
+          "compliance_notes": "标准合规提示。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826",
+        "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "全球",
+      "event": "加拿大Q3 GDP年化增长2.2%超预期，美元兑加元（USD/CAD）剧烈波动",
+      "source_titles": [
+        "Canada Q3 annualized GDP 2.2% vs 1.5% expected"
+      ],
+      "angles": [
+        {
+          "angle": "加拿大GDP远超预期却隐含月度衰退，加元（CAD）交投陷两难",
+          "hook": "GDP爆喜2.2%！加元瞬间飙升，但背后的这个隐患你注意到了吗？",
+          "core_message": "加拿大三季度整体GDP超预期冲高，但9月单月陷入萎缩，央行降息路径依然复杂，加元短线呈现剧烈双向波动。",
+          "trading_opportunity": "USD/CAD数据公布后利用区间破位策略捕捉短线脉冲。",
+          "best_platforms": [
+            "zhihu",
+            "weixin"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "外汇数据派交易员关注",
+          "compliance_notes": "无特殊敏感点。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/canada-q3-gdp-2-2-vs-1-5-expected/"
+      ]
+    }
+  ]
+}
