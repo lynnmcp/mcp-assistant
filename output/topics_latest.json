@@ -1,261 +1,351 @@
 {
   "date": "2026-08-17",
   "market_summary": {
-    "cn": "美国非农就业意外负增长引发美联储降息预期暴涨，美元与美债收益率应声走低，避险情绪推动资金撤出加密货币与科技股。",
-    "kr": "미국 고용 쇼크로 연준의 금리 인상 경계감이 완화되며 달러가 약세를 보였으나, 비트코인 급락과 AI 수익성 우려로 위험회피 심리가 확산되었습니다.",
-    "global": "U.S. payroll contraction sparked a major market regime shift, sending bond yields and the USD down while crypto and tech stocks tanked on AI bubble fears."
+    "cn": "中国在新能源与电池产业链的绝对优势重塑全球工业格局，离岸人民币在美指高位震荡与央行决议前保持谨慎。 ",
+    "kr": "달러-원 환율 1,320원 부근 양방향 공방 속 미 고용 부진과 AI 주가 조정, 한은 금통위원 간담회에 주목.",
+    "global": "美联储及亚洲多国央行决议前夕美元企稳高位，日本央行鹰派加息预估与中东油轮受袭地缘风险交织引发市场波动。"
   },
   "topics": [
     {
       "id": 1,
-      "importance": 9.5,
+      "importance": 9,
       "market": "全球",
-      "event": "美国非农就业数据意外转负，引发降息预期激增与美债收益率暴跌",
+      "event": "大和证券预测日本央行最早或于3月加息至1.75%，市场尚未完全定价",
       "source_titles": [
-        "[뉴욕환시] 美 고용 쇼크에 꺾인 달러…달러-엔 160엔대 유지",
-        "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로"
+        "investingLive Asia-Pacific market news: Asia pares AI-led losses"
       ],
       "angles": [
         {
-          "angle": "宏观数据解读与货币政策转向",
-          "hook": "以为强劲的非农居然意外暴跌！美联储降息大门被彻底撞开？",
-          "core_message": "非农就业数据打破加息预期，美债收益率下行（Bull Steepening），美元买盘迅速撤退。",
-          "trading_opportunity": "做空美元指数(DXY)，逢低关注 EUR/USD 及 GBP/USD 的多头反弹机会。",
+          "angle": "日元交叉盘套利交易平仓风险预警",
+          "hook": "日本央行3月狂加息至1.75%？套利交易炸弹倒计时！",
+          "core_message": "若BOJ大幅加息，日元套利交易可能面临二次爆雷，USD/JPY及EUR/JPY面临强下行压力。",
+          "trading_opportunity": "做空 USD/JPY 或买入 JPY 相关的看涨期权/CFD，关注 150 关口攻防。",
           "best_platforms": [
             "zhihu",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高（宏观大事件引发全网交易者关注）",
-          "compliance_notes": "禁止预测保本收益，提示非农发布后市场高波动性风险。"
-        },
-        {
-          "angle": "美日汇率高位博弈分析",
-          "hook": "美元走弱依然死守160关口？USD/JPY 决战时刻到来！",
-          "core_message": "虽然美联储紧缩预期降温打压美日利差，但日元避险属性与日本央行干预预期正处于微妙交锋期。",
-          "trading_opportunity": "在 USD/JPY 160.50-161.00 阻力区间布置轻仓做空，严格设置止损。",
-          "best_platforms": [
-            "zhihu",
-            "instagram"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中高（中韩散户极为关注 USD/JPY 走势）",
-          "compliance_notes": "使用“灵活杠杆”代替“高杠杆”，强调外汇合约双向交易风险。"
+          "estimated_reach": "高曝光/高转化",
+          "compliance_notes": "严禁预测确切点位，需提示外汇保证金交易亏损风险，使用‘灵活杠杆’表述。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448174",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448165"
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
       ]
     },
     {
       "id": 2,
-      "importance": 9.2,
+      "importance": 9,
       "market": "全球",
-      "event": "比特币单日暴跌超13%失守关键关口，加密市场流动性遭重创",
+      "event": "伊朗袭击富查伊拉原油中转枢纽，中东地缘局势推高油价",
       "source_titles": [
-        "[뉴욕마켓워치] 비트코인 5만달러 붕괴에 고용 쇼크…주가·달러↓채권↑",
-        "Bitcoin down 13.8% at $41,399"
+        "investingLive Asia-Pacific market news: Asia pares AI-led losses"
       ],
       "angles": [
         {
-          "angle": "加密货币暴跌原因拆解与杠杆清算警示",
-          "hook": "比特币一夜暴跌13.8%跌破5万美元！到底是谁在狂甩筹码？",
-          "core_message": "分析避险情绪扩散、美股科技股回调及衍生品高杠杆爆仓对加密货币的共振打击。",
-          "trading_opportunity": "利用短线 CFD 工具做空 BTC/USD 对冲现货头寸，或等待触底信号。",
+          "angle": "地缘避险与原油CFD短期爆发力",
+          "hook": "中东关键油路被炸！原油做多信号来了吗？",
+          "core_message": "供应端突发扰动打破原油窄幅震荡平衡，WTI与Brent原油波动率激增。",
+          "trading_opportunity": "日内追多 Brent 原油 CFD，设置紧密止损以应对突发和平避险回撤。",
           "best_platforms": [
-            "youtube",
-            "douyin"
+            "douyin",
+            "instagram"
           ],
           "content_type": "短视频",
-          "estimated_reach": "极高（币圈爆仓事件自带极大流量）",
-          "compliance_notes": "严禁出现“抄底稳赚”表述，明确提示加密货币 CFD 属于高风险衍生品。"
-        },
-        {
-          "angle": "散户避险与对冲策略",
-          "hook": "持仓全线飘红？教你如何用体验账户与衍生品进行下行风险对冲！",
-          "core_message": "讲解市场极端单边行情下，散户如何建立反向对冲头寸保住既有利润。",
-          "trading_opportunity": "演示建立做空对冲组合的风险管理机制。",
-          "best_platforms": [
-            "instagram",
-            "zhihu"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "中",
-          "compliance_notes": "引导语使用“注册体验账户进行模拟演练”，切勿提及“保证不亏损”。"
+          "estimated_reach": "高爆发/高互动",
+          "compliance_notes": "不得承诺油价必涨，提示止损重要性，引导‘注册体验账户’进行模拟测试。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448176",
-        "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
       ]
     },
     {
       "id": 3,
-      "importance": 8.8,
+      "importance": 8,
       "market": "全球",
-      "event": "OpenAI 增速放缓引发 AI 泡沫担忧，费城半导体指数狂跌 6.4%",
+      "event": "美国MMF资金规模达8.08万亿美元创新高，美债收益率破5%引发圣诞拉力争论",
       "source_titles": [
-        "[뉴욕증시] 오픈AI·비트코인에 발목 잡힌 연말 랠리…필리 6.4%↓"
+        "[뉴욕은 지금] 5% 국채금리에도 산타는 올까"
       ],
       "angles": [
         {
-          "angle": "科技股估值重估与指数 CFD 交易",
-          "hook": "费城半导体暴跌6.4%！OpenAI收入停滞，AI泡沫真的要破了？",
-          "core_message": "AI巨头营收增速不及预期导致市场重新评估科技股估值，美股三大指数年末拉力面临挑战。",
-          "trading_opportunity": "关注纳斯达克100指数 (NAS100) 的反弹做空机会及半导体板块波动。",
+          "angle": "8万亿场外资金观望，美股圣诞拉力能否兑现？",
+          "hook": "美债收益率飙至5%，8万亿闲置资金会冲进股市过圣诞吗？",
+          "core_message": "MMF巨量资金为市场提供流动性底座，但5%的高无风险收益率压制风险偏好。",
+          "trading_opportunity": "关注美股三大股指（US500/NAS100）回调后的企稳做多机会，配合金价（XAU/USD）对冲。",
           "best_platforms": [
             "zhihu",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高（美股及 AI 概念股在中国和韩国拥有极高关注度）",
-          "compliance_notes": "客观分析估值风险，避免诱导投机。"
-        },
-        {
-          "angle": "美股年末“圣诞拉力”失效下的防御指南",
-          "hook": "说好的年末 Santa Rally 没了？美股高位回调散户怎么防守？",
-          "core_message": "解读资金从高β科技股向避险资产（美债、黄金）流动的板块轮动逻辑。",
-          "trading_opportunity": "减少美股个股多头暴露，将资金分散配置至黄金 (XAU/USD) 或防御性指数。",
-          "best_platforms": [
-            "instagram",
-            "douyin"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "中高",
-          "compliance_notes": "规范表达规避保本承诺。"
+          "estimated_reach": "中高曝光",
+          "compliance_notes": "强调市场不确定性，杜绝‘保本收益’或‘稳赚拉力’等绝对化词汇。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448159"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448260"
       ]
     },
     {
       "id": 4,
-      "importance": 8.1,
+      "importance": 8,
       "market": "全球",
-      "event": "地缘局势缓和预期叠加需求担忧，WTI 原油回落至 81 美元区间",
+      "event": "AI科技股砸盘与加密货币市场剧烈震荡，市场风险偏好受压制",
       "source_titles": [
-        "[뉴욕유가] 고용 부진+파키스탄 중재 압박에 장중 WTI 81달러대 터치"
+        "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이",
+        "[뉴욕은 지금] 5% 국채금리에도 산타는 올까"
       ],
       "angles": [
         {
-          "angle": "原油基本面与地缘溢价消退分析",
-          "hook": "巴基斯坦出手中介美伊会谈！WTI 原油暴跌1.4%失守关键位",
-          "core_message": "中东地缘政治风险溢价挤出，配合美国高用不振引发的能源需求隐忧，共同压制油价。",
-          "trading_opportunity": "WTI 原油跌破 83 美元后逢高做空，目标下看 80 美元整数关口。",
-          "best_platforms": [
-            "zhihu",
-            "douyin"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中",
-          "compliance_notes": "提醒原油跳空风险及隔夜利息成本。"
-        },
-        {
-          "angle": "原油大跌对大宗商品货币（加元/澳元）的影响",
-          "hook": "油价回落通胀退烧！商品货币 CAD 还能撑多久？",
-          "core_message": "原油价格走弱直接打击加拿大出口预期，拉大加美利差，推升 USD/CAD 走势。",
-          "trading_opportunity": "逢低关注 USD/CAD 的买入做多机会。",
+          "angle": "AI概念退潮与加密货币洗盘下的跨资产避险策略",
+          "hook": "科技股与比特币同时大跌，散户如何用CFD进行双向对冲？",
+          "core_message": "单一资产牛市暂停，利用CFD双向交易优势可降低高波动期的组合回撤。",
+          "trading_opportunity": "做空高估值科技股指数及BTC/USD，增配黄金（XAU/USD）等传统避险资产。",
           "best_platforms": [
             "youtube",
             "instagram"
           ],
-          "content_type": "深度",
-          "estimated_reach": "中",
-          "compliance_notes": "合规标注市场波动风险。"
+          "content_type": "图文",
+          "estimated_reach": "高精准度转化",
+          "compliance_notes": "加密货币在部分地区属敏感话题，重点落脚于风险控制与‘灵活杠杆’工具的合理运用。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448163"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448273",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448260"
       ]
     },
     {
       "id": 5,
-      "importance": 8.5,
+      "importance": 8,
       "market": "韩国",
-      "event": "韩国散户面临外汇与加密市场双重震荡，避险情绪空前高涨",
+      "event": "美元-韩元在1320韩元附近震荡，韩国出口商结汇力道强劲",
       "source_titles": [
-        "[뉴욕마켓워치] 비트코인 5만달러 붕괴에 고용 쇼크…주가·달러↓채권↑",
-        "[뉴욕환시] 美 고용 쇼크에 꺾인 달러…달러-엔 160엔대 유지"
+        "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이"
       ],
       "angles": [
         {
-          "angle": "韩元/日원/美元三方汇率联动分析（韩国市场专属）",
-          "hook": "달러 약세 전환과 엔화 160엔 유지, 서학개미의 대응 전략은?",
-          "core_message": "解析 U.S. Payroll 冲击下韩元汇率的短期波动，以及韩国美股投资者（서학개미）的汇率避险选择。",
-          "trading_opportunity": "利用 KRW 跨汇对或 USD/KRW 进行海外投资组合的汇率对冲。",
+          "angle": "USD/KRW 1320 关口：出口结汇 vs 美元强势的博弈",
+          "hook": "달러-원 1,320원 공방전! 수출업체 네고물량, 환율 하락 견인할까?",
+          "core_message": "中长期经常帐顺差支持韩元，但短期美联储政策走势限制韩元升值空间。",
+          "trading_opportunity": "在 1,325-1,330 阻力区间逢高布局美元/韩元（USD/KRW）空单。",
           "best_platforms": [
             "youtube",
             "instagram"
           ],
-          "content_type": "深度",
-          "estimated_reach": "高（精准覆盖韩国 localized 交易者需求）",
-          "compliance_notes": "遵守韩国 FSC 离岸宣传合规要求，不使用保证收益词汇。"
-        },
-        {
-          "angle": "极值行情下的避险资产组合（黄金 vs 美债）",
-          "hook": "위험자산 발작! 금과 미국 채권으로 자금 이동하는 이유",
-          "core_message": "股市与加密货币双杀背景下，资金迅速流入美债与现货黄金等传统安全避难所。",
-          "trading_opportunity": "在 MC Prime 平台多端配置 XAU/USD (黄金) 避险买盘。",
-          "best_platforms": [
-            "instagram",
-            "douyin"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "中",
-          "compliance_notes": "提示“存入资金”需注意个人风险承受能力。"
+          "content_type": "短视频",
+          "estimated_reach": "韩国本土高转化",
+          "compliance_notes": "遵守韩国金融合规指引，提示外汇差价合约风险，不得承诺固收。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448176",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448174"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448273"
       ]
     },
     {
       "id": 6,
-      "importance": 7.8,
-      "market": "中国",
-      "event": "离岸人民币（CNH）随美指回调反弹，中国散户关注外汇交易风控",
+      "importance": 7,
+      "market": "全球",
+      "event": "英国圣诞零售预测平淡，薪资增长放缓增加英格兰银行降息预期",
       "source_titles": [
-        "[뉴욕환시] 美 고용 쇼크에 꺾인 달러…달러-엔 160엔대 유지"
+        "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month"
       ],
       "angles": [
         {
-          "angle": "美指应声下跌，离岸人民币反弹窗口期来了吗？",
-          "hook": "美联储加息警报解除！美元指数大跳水，人民币反弹空间多大？",
-          "core_message": "美联储紧缩周期拐点确立有助于缓解人民币贬值压力，解读 CNH 走势与央行政策空间。",
-          "trading_opportunity": "关注 USD/CNH 逢高做空机会，顺应美元走弱趋势。",
+          "angle": "英国消费疲软拖累英镑，GBP/USD承压",
+          "hook": "英国人不过圣诞节了？英镑或迎来空头交易良机！",
+          "core_message": "消费与就业双重放缓强化央行降息预期，英镑汇率及英国国债收益率面临重估。",
+          "trading_opportunity": "逢高做空 GBP/USD 或做多 EUR/GBP 交叉盘。",
           "best_platforms": [
             "zhihu",
             "douyin"
           ],
           "content_type": "科普",
-          "estimated_reach": "高（中国散户对人民币汇率极其敏感）",
-          "compliance_notes": "严格规避政治敏感词汇，专注于宏观经济数据解读。"
-        },
-        {
-          "angle": "交易者教育：极端大行情中的风控与杠杆设置",
-          "hook": "非农+加密双重黑天鹅！为什么你的账户总在暴跌夜爆仓？",
-          "core_message": "剖析非农等重磅数据发布时的点差扩大与滑点现象，教新手散户如何正确设置止损与使用灵活杠杆。",
-          "trading_opportunity": "无直接交易建议，引导用户注册体验账户进行模拟练习与风控测试。",
-          "best_platforms": [
-            "zhihu",
-            "douyin"
-          ],
-          "content_type": "短视频",
-          "estimated_reach": "高（风控教育类内容转化率高且极具口碑）",
-          "compliance_notes": "必须使用“注册体验账户”、“灵活杠杆”，不得承诺无风险。"
+          "estimated_reach": "中等曝光",
+          "compliance_notes": "表述需客观，禁用‘稳赚’，引流时提示‘存入资金’前先进行模拟交易。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448174"
+        "https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month/"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "中国",
+      "event": "专家指中国已掌控电化转型主导权，传统燃油车发动机生态加速崩塌",
+      "source_titles": [
+        "[인터뷰] 민경덕 교수 \"전기차 너무 서둘러…엔진 생태계 이미 붕괴 중\""
+      ],
+      "angles": [
+        {
+          "angle": "中国新能源优势重塑大宗商品与相关股票CFD交易逻辑",
+          "hook": "全球电池供应链被中国锁定？大宗商品锂/镍与汽车股的隐形机会",
+          "core_message": "中国新能源中游产能优势固化，导致有色金属及锂电池产业链相关标的波动率维持高位。",
+          "trading_opportunity": "关注电池金属相关大宗商品及新能源龙头股票CFD的长线多头机会。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高讨论度",
+          "compliance_notes": "避免涉及政治敏感话题，专注于产业经济分析与商品CFD交易工具介绍。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        ""
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 8,
+      "market": "全球",
+      "event": "美联储决议前美元指数维持近一年高位，亚洲货币涨跌互现",
+      "source_titles": [
+        "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions"
+      ],
+      "angles": [
+        {
+          "angle": "美元高位盘整，超级央行周如何防御与布局？",
+          "hook": "美元强势霸榜一年高位，非美货币反弹还是二次出逃？",
+          "core_message": "央行周前夕市场观望浓厚，区间震荡策略优于单边突破策略。",
+          "trading_opportunity": "利用网格交易或区间高抛低吸策略交易 EUR/USD 与 USD/CNH。",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中高曝光",
+          "compliance_notes": "引导用户了解‘灵活杠杆’下的仓位控制，严禁推介‘无风险套利’。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 7,
+      "market": "全球",
+      "event": "澳洲联储预计维持4.85%利率，新西兰联储或加息至3%",
+      "source_titles": [
+        "investingLive Asia-Pacific market news: Asia pares AI-led losses"
+      ],
+      "angles": [
+        {
+          "angle": "澳元 vs 纽元：大洋洲两大央行货币政策分化拆解",
+          "hook": "RBA按兵不动 vs RBNZ鹰派加息！AUD/NZD套利利差怎么做？",
+          "core_message": "澳新两国通胀与央行步调分化，AUD/NZD 存在结构性趋势机会。",
+          "trading_opportunity": "做空 AUD/NZD 交叉盘，捕捉利差拉大带来的趋势分化。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "精准确切交易者",
+          "compliance_notes": "严禁使用‘稳赚’等诱导性词汇，明确标注衍生品交易风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 7,
+      "market": "韩国",
+      "event": "韩国债市面临AI投资担忧与国债期货到期，外资卖压显现",
+      "source_titles": [
+        "[노현우의 채권분석] AI투자에 채권 자경단 출동…금통위원 간담회 촉각"
+      ],
+      "angles": [
+        {
+          "angle": "债市警报与 BOK 决策：韩国利率走势对外汇的影响",
+          "hook": "외국인 국채선물 매도세! 한국 금통위 발언에 환율 요동칠까?",
+          "core_message": "债券市场变动直接传导至外汇市场，债汇联动分析是离岸交易者的必备技能。",
+          "trading_opportunity": "关注韩国国债收益率变化，日内短线交易 KOSPI200 指数及 KRW 交叉盘。",
+          "best_platforms": [
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "韩国散户高黏性",
+          "compliance_notes": "遵从韩国金融管理规定，替换敏感招揽词汇，提示风险自负。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448272"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 6,
+      "market": "全球",
+      "event": "美国就业数据疲软，‘债券自警团’对高财政支出与AI过热投资发出警告",
+      "source_titles": [
+        "[노현우의 채권분석] AI투자에 채권 자경단 출동…금통위원 간담회 촉각",
+        "[신윤우의 외환분석] 고용·반도체주·비트코인…나쁜 소식이 만들 소용돌이"
+      ],
+      "angles": [
+        {
+          "angle": "坏消息即好消息？美国高용数据与降息预期的辩证关系",
+          "hook": "美国就业放缓导致市场大跌？别慌！美联储降息大门正在推开",
+          "core_message": "劳动力市场降温将加快美联储政策转向，短中轨利率敏感型资产迎再定价。",
+          "trading_opportunity": "做多黄金（XAU/USD）及短期美债CFD，对冲股市下行风险。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高传播力",
+          "compliance_notes": "合规提示：提及美联储降息预期时使用‘概率分析’，避免断言。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448272",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4448273"
+      ]
+    },
+    {
+      "id": 12,
+      "importance": 6,
+      "market": "全球",
+      "event": "年终多重宏观风险叠加（央行周+地缘+加息预期），零售交易者风控指南",
+      "source_titles": [
+        "investingLive Asia-Pacific market news: Asia pares AI-led losses",
+        "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions"
+      ],
+      "angles": [
+        {
+          "angle": "超级重磅周来袭！散户如何利用‘灵活杠杆’避开强平陷阱？",
+          "hook": "黑天鹅频发的大行情周，聪明交易者只做这3件风控事项！",
+          "core_message": "在高波动市场中，合理降低实际杠杆、设置严格止损是离岸CFD交易生存之本。",
+          "trading_opportunity": "推荐使用 MC Prime 体验账户测试风控策略，掌握止损止盈与仓位管理技巧。",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "高品牌信任度",
+          "compliance_notes": "品牌合规重点：严禁‘无风险’‘包赚’；使用‘注册体验账户’‘存入资金’‘灵活杠杆’；结尾轻度植入品牌。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/",
+        "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
       ]
     }
   ]
