@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-11",
+  "market_summary": {
+    "cn": "美联储鹰派加息预期重燃推动美指创21个月新高，特朗普与习近平佛州会晤临近，避险情绪笼罩中资资产与离岸人民币。",
+    "kr": "미국 CPI 쇼크 및 AI 기업 신용위험으로 코스피 4.4% 급락(사이드카 발동), 달러-원 환율 1,330원대 돌파하며 위험회피 심리 고조.",
+    "global": "美粘性CPI与AI数据中心融资恐慌引发全球资产大抛售，美股大幅下挫，资金逃往美债与强劲美金，黄金及大宗商品普遍承压。"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 10,
+      "market": "全球",
+      "event": "美国11月CPI高于预期且初请失业金强劲，美指冲上21个月新高，市场押注美联储再次加息",
+      "source_titles": [
+        "[뉴욕환시] 달러 급등…긴축 지지하는 CPI에 '증시 급락' 안전선호",
+        "US November core CPI +0.2% vs +0.2% expected",
+        "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+        "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets"
+      ],
+      "angles": [
+        {
+          "angle": "通胀粘性+强劲就业：美联储‘降息梦’彻底破灭？美指直奔21个月新高",
+          "hook": "11月CPI数据刚出炉，美联储明年1月加息概率突现！美元指数强力突破，你的非美空单准备好了吗？",
+          "core_message": "核心通胀率维持高位叠加失业金人数处于低位，验证美国经济韧性与通胀黏性，美联储不仅难以降息，甚至可能延续紧缩，驱动强美元逻辑。",
+          "trading_opportunity": "顺势做空 EUR/USD、GBP/USD，或在 MC Prime 平台利用灵活杠杆布局 USD/JPY 突破跟随策略。",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "wechat_news"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光（引发汇市散户广泛讨论）",
+          "compliance_notes": "提醒交易者合理控制仓位与杠杆风险，禁止出现‘必涨/必跌’等绝对承诺。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449097",
+        "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
+        "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+        "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 10,
+      "market": "韩国",
+      "event": "AI数据中心融资危机叠加美强硬鹰派，韩股暴跌4.4%触发Sidecar，韩元跌破1330关口",
+      "source_titles": [
+        "[오늘의 외환분석] '연준 풋'은 없다",
+        "[뉴욕증시] 엔스케일·CPI 사이서 터진 '새우등'…3대 지수 3% 안팎↓",
+        "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm"
+      ],
+      "angles": [
+        {
+          "angle": "KOSPI触发Sidecar熔断！美联储不救市+AI违约隐忧，韩元1330保卫战打响",
+          "hook": "SK海力士大跌超7%、三星电子跌5%，韩国市场遭受‘双重重击’！韩元贬值压力下，散户该如何对冲风险？",
+          "core_message": "韩国科技权重股对美股AI情绪极其敏感，美联储无意救市（No Fed Put）加剧全球资金从高贝塔亚洲市场流出，美元兑韩元仍有上行惯性。",
+          "trading_opportunity": "通过外汇/股指CFD工具利用 USD/KRW 冲高波段或做空 韩国200指数（KOSPI 200）进行现货对冲。",
+          "best_platforms": [
+            "naver_blog",
+            "youtube",
+            "telegram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "极高（韩国本地散户核心痛点）",
+          "compliance_notes": "涉及韩国股市熔断机制科普，提示CFD双向交易属性，注意规避保本提示。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449135",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449075",
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 9,
+      "market": "全球",
+      "event": "沃什表示‘未提交点阵图’且无‘美联储救市（Fed Put）’，央行透明度悖论引发市场剧震",
+      "source_titles": [
+        "[월가 톡톡] 워시 연준 의장, 日 기자와 동문서답 주고받은 사정",
+        "[윤시윤의 각도] 친절한 중앙은행의 역설",
+        "[뉴욕마켓워치] CPI가 촉발한 위험자산 투매…주식↓달러·채권↑"
+      ],
+      "angles": [
+        {
+          "angle": "‘美联储救市’神话破灭！沃什拒绝提供点阵图，市场交易进入‘无安全网’时代",
+          "hook": "美联储主席竟然不提交自己的点阵图？面对美股暴跌坚决不救市！中央银行越‘透明’，市场反而越恐慌？",
+          "core_message": "美联储政策意图的不确定性增加了市场波动率（VIX），散户需认识到央行不再为股市下行保底，风险资产估值将面临深度重估。",
+          "trading_opportunity": "关注美股三大指数（SPX500, NAS100）逢高做空机会，同时布局波动率指数（VIX）相关衍生品。",
+          "best_platforms": [
+            "zhihu",
+            "xueqiu"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中高（吸引中高级宏观交易者）",
+          "compliance_notes": "阐述宏观理论为主，引导用户建立风险控制意识，使用‘注册体验账户’进行模拟测试。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449220",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449124",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449104"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 9,
+      "market": "中国",
+      "event": "特朗普与习近平即将在佛州G20会晤，贸易休战截止日倒计时引发市场高度关注",
+      "source_titles": [
+        "Trump and Xi set for Florida talks with trade truce deadline just around the corner"
+      ],
+      "angles": [
+        {
+          "angle": "佛州元首会晤倒计时：关税阴霾VS贸易休战，USD/CNH 与中华概念股迎关键拐点",
+          "hook": "今年第四次面对面！G20峰会期间中美元首会晤在即，贸易战是升级还是缓和？离岸人民币能否迎来反弹？",
+          "core_message": "中美贸易谈判进展将直接决定离岸人民币（CNH）及中国相关股指（China A50、HK50）的中短期走势，会晤前市场波动率将显著放大。",
+          "trading_opportunity": "密切关注 USD/CNH 关键阻力位，利用 MC Prime 平台提早设置止损止盈规避会晤期间的大幅跳空风险。",
+          "best_platforms": [
+            "wechat_news",
+            "douyin",
+            "xueqiu"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "极高（华人交易圈核心热点）",
+          "compliance_notes": "中立客观报道地缘政治与贸易政策，不发表偏激政治言论，仅分析对金融市场和汇率的影响。"
+        }
+      ],
+      "sensitive": true,
+      "source_links": [
+        "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 8,
+      "market": "全球",
+      "event": "强美元与美债收益率反弹重创贵金属，国际金价单日下跌超1.1%跌破3760美元",
+      "source_titles": [
+        "[뉴욕 금가격] 美 CPI 후 강달러에 하락…1.2%↓"
+      ],
+      "angles": [
+        {
+          "angle": "美元强势力压黄金！现货黄金单日暴跌44美元，关键支撑位能否守住？",
+          "hook": "金价遭遇‘黑色星期四’！美联储加息预期升温导致黄金失守3760美元关口，现在是抄底还是顺势做空？",
+          "core_message": "黄金作为无息资产，受美债实际收益率上升和强美元的双重挤压，短期技术面呈现偏空格局，交易者需警惕下行风险。",
+          "trading_opportunity": "XAU/USD 交易者可关注 3750 美元支撑位破位情况，利用短线图文突破策略布局。",
+          "best_platforms": [
+            "douyin",
+            "kuaishou",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高（黄金散户基数极大）",
+          "compliance_notes": "严禁使用‘稳赚抄底’等字眼，明确提示黄金大行情中的高波动性与杠杆风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449069"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 8,
+      "market": "全球",
+      "event": "GameStop清仓抛售3858枚比特币惨亏离场，加密市场高位剧烈震荡",
+      "source_titles": [
+        "[월가 톡톡] 비트코인 고점서 5억달러 베팅한 게임스톱, 결국 손절"
+      ],
+      "angles": [
+        {
+          "angle": "散户大本营GME‘割肉’止损！变现3.28亿美元比特币，加密货币狂欢暂停？",
+          "hook": "连游戏驿站（GameStop）都扛不住清仓比特币了！在近5亿美元高位入场却惨遭 손절（止损），给我们散户带来什么教训？",
+          "core_message": "机构与企业大户高位止损变现表明加密资产在流动性紧缩预期下压力巨大，散户应避免盲目追高，注重资金管理。",
+          "trading_opportunity": "通过 BTC/USD、ETH/USD CFD 灵活进行双向交易，在市场出现剧烈波动时及时锁定收益。",
+          "best_platforms": [
+            "naver_blog",
+            "youtube",
+            "weibo"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高（年轻散户与加密圈受众）",
+          "compliance_notes": "合规提示：加密货币CFD交易存在高风险，倡导理性投资，严禁保证收益承诺。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449005"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "花旗预测避险情绪升温将拖累澳元继续下行，商品货币全线承压",
+      "source_titles": [
+        "Citi sees AUD/USD falling further amid risk-off pressures"
+      ],
+      "angles": [
+        {
+          "angle": "避险风暴席卷大宗商品！花旗喊空澳元，AUD/USD 跌势何时休？",
+          "hook": "全球股市暴跌+中国需求观望，澳元沦为‘血包’！花旗看空至新低，商品货币交易员该如何应对？",
+          "core_message": "澳元作为全球风险偏好和中国经济周期的风向标，在美联储鹰派与全球股市投机情绪降温背景下，下行通道打开。",
+          "trading_opportunity": "关注 AUD/USD 和 AUD/JPY 反弹逢高做空的机会，结合大宗商品（铁矿石、原油）走势做交叉验证。",
+          "best_platforms": [
+            "zhihu",
+            "tradingview"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中（专业外汇交易者）",
+          "compliance_notes": "引用投行观点需注明来源（花旗），强调分析仅供参考，不构成投资建议。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 7,
+      "market": "全球",
+      "event": "美国财政赤字持续扩大，美债收益率曲线牛市平坦化（Bull Flattening），10Y-2Y利差创2年新低",
+      "source_titles": [
+        "[노현우의 채권분석] 델타가 작아 보일 때…BIS도 인정한 채권 매력",
+        "[뉴욕채권] 증시 급락 속 플랫 지속…'10년-2년' 스프레드 2년來 최저",
+        "The US continues to bleed on the fiscal side as 2027 fiscal deficit numbers rolll in"
+      ],
+      "angles": [
+        {
+          "angle": "美债收益率曲线平坦化至2年新低！财政赤字高企下，避险资金为何抢购长债？",
+          "hook": "美股大跌，资金却疯狂涌入美国长期国债！10年与2年期美债利差创2年新低，收益率曲线平坦化暗藏什么信号？",
+          "core_message": "股市崩盘促使避险资金涌入长债（拉低长端收益率），而短端收益率受美联储加息预期支撑，形成‘牛市平坦化’，预示经济放缓隐忧。",
+          "trading_opportunity": "关注美国十年期国债（US10Y）CFD 交易机会，利用美债收益率与美日（USD/JPY）的相关性进行跨市场对冲。",
+          "best_platforms": [
+            "zhihu",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中（宏观与债券爱好者）",
+          "compliance_notes": "深入浅出科普债券收益率与汇率逻辑，规范使用‘存入资金’等交易术语。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449136",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449080",
+        "https://investinglive.com/news/the-us-continues-to-bleed-on-the-fiscal-side-as-2027-fiscal-deficit-numbers-rolll-in/"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 7,
+      "market": "全球",
+      "event": "英国10月GDP意外停滞（0.0%），服务业萎缩，英镑受制于经济失速",
+      "source_titles": [
+        "UK economy loses steam in October as growth falls short of estimates"
+      ],
+      "angles": [
+        {
+          "angle": "英国经济发动机失速！10月GDP增长归零，英镑面临央行降息考验",
+          "hook": "预估0.1%实际却只有0.0%！英国经济再次失去动能，服务业意外萎缩。在强美元压制下，GBP/USD 还会跌多久？",
+          "core_message": "英国经济数据疲软增加了英国央行未来的降息压力，英镑缺乏基本面支撑，在美联储鹰派对照下显得极为脆弱。",
+          "trading_opportunity": "做空 GBP/USD 或利用交叉盘做空 GBP/AUD，捕获经济基本面分化带来的溢价。",
+          "best_platforms": [
+            "wechat_news",
+            "toutiao"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中（主流汇市交易者）",
+          "compliance_notes": "提示经济数据公布时的瞬间高波动风险，建议用户合理控制灵活杠杆倍数。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "全球",
+      "event": "法国11月CPI降至3%以下，瑞士央行按兵不动维持0%利率",
+      "source_titles": [
+        "French inflation falls back below 3% in November",
+        "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test"
+      ],
+      "angles": [
+        {
+          "angle": "欧洲通胀降温+瑞央行维持0%利率：欧元与瑞郎的套利空间还有多大？",
+          "hook": "法国通胀回落至2.8%，瑞士央行坚持零利率政策！欧洲央行降息大门是否加速开启？欧元区资产怎么看？",
+          "core_message": "欧洲通胀顺利降温与瑞士央行偏鸽派的表态，使欧系货币相对美元利差劣势扩大，资金更倾向于流向高收益美金。",
+          "trading_opportunity": "寻找 EUR/USD 逢高做空点位，或者在 MC Prime 平台上布局 EUR/CHF 区间震荡破位交易。",
+          "best_platforms": [
+            "zhihu",
+            "tradingview"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中低（偏技术面与套利交易者）",
+          "compliance_notes": "合规提示：套利交易存在汇率波动风险，提醒交易者设置止损。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
+        "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 8,
+      "market": "全球",
+      "event": "股市与高风险资产惨遭抛售，美债与美金独领风骚，全球市场进入‘Risk-Off’避险模式",
+      "source_titles": [
+        "The market selloff deepens but there's a bit of a twist today",
+        "Bonds rally worldwide as AI funding scare sends investors running for safety",
+        "investingLive Americas market news wrap: A rout in stock markets"
+      ],
+      "angles": [
+        {
+          "angle": "交易员生存指南：当美股暴跌与美元暴涨同时发生，如何做对‘避险交易’？",
+          "hook": "美股跌3%，科技股崩盘，美元却创21个月新高！这种典型的‘Risk-Off’杀伤力有多大？散户如何用CFD保命甚至获利？",
+          "core_message": "系统性避险行情下，传统‘股债对冲’可能失效，持有美元流动性与做空高贝塔指数/大宗商品是保护资金池的关键。",
+          "trading_opportunity": "通过 MC Prime 平台建立组合对冲策略：做空 NAS100 的同时买入 USD/JPY 或流动性充裕的美元计价产品。",
+          "best_platforms": [
+            "youtube",
+            "bilibili",
+            "naver_blog"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高（通用交易教学类，吸引新手与进阶者）",
+          "compliance_notes": "教学内容克制引流，引导用户‘注册体验账户’进行策略实操验证，禁用‘无风险对冲’等违规表述。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/the-market-selloff-deepens-but-there-s-a-bit-of-a-twist-today/",
+        "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
+        "https://investinglive.com/news/investinglive-americas-market-news-wrap-a-rout-in-stock-markets/"
+      ]
+    },
+    {
+      "id": 12,
+      "importance": 6,
+      "market": "全球",
+      "event": "新西兰11月制造业PMI上升至54.1，就业与新订单强劲，新西兰联储加息预期升温",
+      "source_titles": [
+        "NZ factories keep growing: PMI eases to 54.1 but new orders and jobs point higher"
+      ],
+      "angles": [
+        {
+          "angle": "全球寒冬中的一丝暖意！新西兰PMI逆势走强，NZD 能否抗住美元风暴？",
+          "hook": "在新西兰联储明年2月加息预期支撑下，纽元表现出极强韧性！NZD/USD 会成为下一个逆势反弹黑马吗？",
+          "core_message": "新西兰国内制造业新订单与就业指标坚韧，限制了纽元的下行空间，在非美货币中表现相对抗跌（Cross-rates优势）。",
+          "trading_opportunity": "关注交叉盘 NZD/EUR 或 NZD/GBP 的买入机会，捕获央行政策周期错配的阿尔法收益。",
+          "best_platforms": [
+            "tradingview",
+            "wechat_news"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中低（专注于小众交叉盘的高阶玩家）",
+          "compliance_notes": "理性客观分析交叉盘交易逻辑，文末轻度提示 MC Prime 提供丰富的交叉货币对交易品种。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/nz-factories-keep-growing-pmi-eases-to-54-1-but-new-orders-and-jobs-point-higher/"
+      ]
+    }
+  ]
+}
