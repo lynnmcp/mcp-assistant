@@ -1,0 +1,266 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "美联储议息会议后美元偏强运行，离岸散户交易者需重点关注非美货币分化交易机会及地缘政治对原油和避险资产的冲击。",
+    "kr": "연준 FOMC 이후 달러 강세 지속 및 중동 정세 악화로 인한 원화(USD/KRW) 변동성 확대, 유가 및 원자재 CFD 거래 기회 주목.",
+    "global": "Post-FOMC FX dynamics showcase persistent USD strength against select G10/EM currencies, while AI threats to Bitcoin trigger debates on crypto CFD risk management."
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 9,
+      "market": "全球",
+      "event": "花旗发布 FOMC 后外汇交易策略，建议做空两支非美货币对抗美元",
+      "source_titles": [
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+      ],
+      "angles": [
+        {
+          "angle": "机构策略拆解与散户跟随指南",
+          "hook": "花旗最新 FOMC 剧本出炉：这两支货币将被美元‘锤爆’？",
+          "core_message": "美联储维持高利率更久，央行政策分化加剧，顺应机构做空弱势非美货币是高胜率逻辑。",
+          "trading_opportunity": "顺势做空 EUR/USD 或 JPY/USD，捕捉央行政策差带来的趋势行情。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光与高互动，吸引中阶外汇交易者",
+          "compliance_notes": "严禁承诺收益，强调市场波动风险，引导使用灵活杠杆控制仓位。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 8,
+      "market": "全球",
+      "event": "FOMC 会议后欧元兑美元 (EUR/USD) 破位下行风险分析",
+      "source_titles": [
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+      ],
+      "angles": [
+        {
+          "angle": "技术面与基本面共振分析",
+          "hook": "EUR/USD 跌破关键支撑！美联储鹰派信号下欧元还能撑多久？",
+          "core_message": "欧洲央行降息预期叠加美联储延迟降息，EUR/USD 承压明显，技术破位后下行空间打开。",
+          "trading_opportunity": "逢高做空 EUR/USD，设置严密止损应对反弹。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "吸引关注主流外汇对的散户",
+          "compliance_notes": "禁止使用‘稳赚’表述，标注止损设置的重要性。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 8,
+      "market": "韩国",
+      "event": "美联储高息结合地缘风险引发 USD/KRW 突破关键阻力位",
+      "source_titles": [
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기"
+      ],
+      "angles": [
+        {
+          "angle": "韩元汇率避险与 CFD 对冲实操",
+          "hook": "FOMC 后 달러/원 환율 급등! 내 자산 지키는 외환 CFD 헤징 전략",
+          "core_message": "强美元加上中동 Risk 升级导致韩元承压，散户可通过外汇 CFD 灵活对冲本币贬值风险。",
+          "trading_opportunity": "多头配置 USD/KRW 或利用灵活杠杆波段操作。",
+          "best_platforms": [
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "韩国本土散户高频关注话题",
+          "compliance_notes": "提示汇率双向波动风险，表述使用'存入资金'而非'入金'。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 7,
+      "market": "韩国",
+      "event": "三星四代自愿派兵阿联酋，中东局势紧张加剧原油市场波动",
+      "source_titles": [
+        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기"
+      ],
+      "angles": [
+        {
+          "angle": "地缘政治视角下的原油与金价分析",
+          "hook": "삼성 4세도 파병 간 UAE… 중동 정세 악화 속 WTI 원유 CFD 투자 법?",
+          "core_message": "财阀四代参军凸显中东局势紧迫性，伊朗与中东地缘风险提振原油及黄金避险需求。",
+          "trading_opportunity": "逢低布局布伦特原油 (Brent) 及美原油 (WTI) CFD 多头。",
+          "best_platforms": [
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "利用名人效应获得高点击率",
+          "compliance_notes": "不涉及政治立场表态，仅聚焦于地缘政治对商品价格的影响。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 7,
+      "market": "全球",
+      "event": "中东局势与高利率环境下，避险黄金 (XAU/USD) 的两极分化走势",
+      "source_titles": [
+        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기",
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+      ],
+      "angles": [
+        {
+          "angle": "黄金交易策略：强美元 vs 地缘避险",
+          "hook": "强美元拉压与中东战火拉扯，黄金迎来双向突破临界点！",
+          "core_message": "美联储鹰派压制金价上限，但中东局势提供下行支撑，高波动率下适合区间网格或突破交易。",
+          "trading_opportunity": "XAU/USD 关键支撑位做多，阻力位高空，利用灵活杠杆捕捉短线波段。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "黄金散户交易者关注度极高",
+          "compliance_notes": "强调离岸 CFD 杠杆风险，禁止保本宣传。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322",
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 7,
+      "market": "全球",
+      "event": "AI 时代下比特币面临的算力/算法攻击安全隐患及市场心理分析",
+      "source_titles": [
+        "Bitcoin in the AI age: How real is the attack vector?"
+      ],
+      "angles": [
+        {
+          "angle": "加密货币前沿技术与市场情绪科普",
+          "hook": "AI 算力爆发会破译比特币？真相揭秘与加密货币波动机会",
+          "core_message": "AI 威胁短期内难以破译 BTC 底层加密，但市场情绪恐慌可能引发剧烈清洗盘。",
+          "trading_opportunity": "利用恐慌抛售造成的波段低点做多 BTC/USD CFD。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "吸引 Web3 与科技偏好的年轻散户",
+          "compliance_notes": "提示加密资产极高波动风险，建议新手在体验账户中练手。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 6,
+      "market": "中国",
+      "event": "美联储鹰派加持下，离岸人民币 (CNH) 波动与跨市场套利思考",
+      "source_titles": [
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+      ],
+      "angles": [
+        {
+          "angle": "华人散户汇率风险管理",
+          "hook": "美元强势反弹，离岸人民币走弱！华人交易员如何用 CFD 锁定汇率？",
+          "core_message": "美联储政策维持高位，中美利差持续，离岸人民币面临回调压力，CFD 灵活对冲成为有效工具。",
+          "trading_opportunity": "做多 USD/CNH 做对冲，或交易关联的 AUD/USD 短线空单。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "精准覆盖有海外资产对冲需求的华人散户",
+          "compliance_notes": "遵守中国监管表述规范，使用‘注册体验账户’和‘存入资金’。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 6,
+      "market": "全球",
+      "event": "对比现货持有与 CFD 交易：在 AI 安全争议中哪种方式更适合 BTC？",
+      "source_titles": [
+        "Bitcoin in the AI age: How real is the attack vector?"
+      ],
+      "angles": [
+        {
+          "angle": "交易工具科普与产品优势对比",
+          "hook": "黑客与 AI 威胁冷钱包？为什么越来越多交易者转向 比特币 CFD？",
+          "core_message": "CFD 交易无需担心私钥丢失或网络攻击安全问题，具备双向交易与灵活杠杆优势。",
+          "trading_opportunity": "通过 BTC/USD CFD 灵活进行日内高频或对冲交易。",
+          "best_platforms": [
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "转化有现货交易痛点的 Crypto 散户",
+          "compliance_notes": "不得诋毁区块链技术本身，客观展示 CFD 衍生品工具特性。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 6,
+      "market": "全球",
+      "event": "FOMC 后的日元 (JPY) 贬值潮：日元交叉盘的空头交易机会",
+      "source_titles": [
+        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+      ],
+      "angles": [
+        {
+          "angle": "外汇交叉盘进阶交易教学",
+          "hook": "美日利差难缩窄，USD/JPY 再次冲高！如何用灵活杠杆布局？",
+          "core_message": "日本央行加息缓慢而美联储维持高息，美日套利交易依然活跃，关注 USD/JPY 顺势买盘。",
+          "trading_opportunity": "USD/JPY 回调做多，或做空 EUR/JPY 进行交叉盘对冲。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "吸引喜欢高波动外汇对的高频散户",
+          "compliance_notes": "强调日本央行干预风险，提示合理控制杠杆比例。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+      ]
+    }
+  ]
+}
