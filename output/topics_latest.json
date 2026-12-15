@@ -1,265 +1,374 @@
 {
-  "date": "2026-08-17",
+  "date": "2026-12-15",
   "market_summary": {
-    "cn": "美联储议息会议后美元偏强运行，离岸散户交易者需重点关注非美货币分化交易机会及地缘政治对原油和避险资产的冲击。",
-    "kr": "연준 FOMC 이후 달러 강세 지속 및 중동 정세 악화로 인한 원화(USD/KRW) 변동성 확대, 유가 및 원자재 CFD 거래 기회 주목.",
-    "global": "Post-FOMC FX dynamics showcase persistent USD strength against select G10/EM currencies, while AI threats to Bitcoin trigger debates on crypto CFD risk management."
+    "cn": "中国11月经济与地产数据普遍不及预期，离岸人民币与商品货币承压，市场关注政策刺激力度。",
+    "kr": "韩国KOSPI指数大幅下挫跌破5000点，韩元汇率在1320-1330区间维持高位震荡。",
+    "global": "美联储与三大央行议息决议前夕美元强劲涨至多月高位，美股受AI盈利警示拖累走弱，金价大幅回调。"
   },
   "topics": [
     {
       "id": 1,
-      "importance": 9,
+      "importance": 10,
       "market": "全球",
-      "event": "花旗发布 FOMC 后外汇交易策略，建议做空两支非美货币对抗美元",
+      "event": "超级央行周叠加美元多头拥挤度创新高，欧元刷21个月新低",
       "source_titles": [
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+        "[뉴욕환시] 달러, 주요국 통화정책 대기 속 강세…유로 21개월래 최저",
+        "Long US dollar becomes the most crowded trade for the first time since January 2023, according to BofA survey",
+        "Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions"
       ],
       "angles": [
         {
-          "angle": "机构策略拆解与散户跟随指南",
-          "hook": "花旗最新 FOMC 剧本出炉：这两支货币将被美元‘锤爆’？",
-          "core_message": "美联储维持高利率更久，央行政策分化加剧，顺应机构做空弱势非美货币是高胜率逻辑。",
-          "trading_opportunity": "顺势做空 EUR/USD 或 JPY/USD，捕捉央行政策差带来的趋势行情。",
+          "angle": "央行分化交易策略",
+          "hook": "美元多头挤爆！ECB、BOJ、BOE同周登场，欧元跌破新低后怎么做？",
+          "core_message": "美联储与其他央行货币政策路径分化加剧，美元多头头寸达到2023年以来最拥挤水平，警示过热回撤风险与突破跟进机会。",
+          "trading_opportunity": "逢低关注 EUR/USD 支撑位反弹，或顺势捕捉 GBP/USD 及 USD/JPY 的波幅突破。",
           "best_platforms": [
             "zhihu",
+            "wechat",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高曝光与高互动，吸引中阶外汇交易者",
-          "compliance_notes": "严禁承诺收益，强调市场波动风险，引导使用灵活杠杆控制仓位。"
+          "estimated_reach": "高曝光/高转化",
+          "compliance_notes": "提醒交叉盘波动剧烈，需严格设置止损，严禁保本承诺。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449554",
+        "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
+        "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273"
       ]
     },
     {
       "id": 2,
-      "importance": 8,
-      "market": "全球",
-      "event": "FOMC 会议后欧元兑美元 (EUR/USD) 破位下行风险分析",
+      "importance": 9,
+      "market": "韩国",
+      "event": "KOSPI大跌4%失守5000点，美元/韩元（USD/KRW）维持1320-1330狭幅震荡",
       "source_titles": [
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+        "[신윤우의 외환분석] 명분이 없다, 레인지 이탈 명분이",
+        "investingLive Asia-Pacific market news: KOSPI sinks 4% below 5,000"
       ],
       "angles": [
         {
-          "angle": "技术面与基本面共振分析",
-          "hook": "EUR/USD 跌破关键支撑！美联储鹰派信号下欧元还能撑多久？",
-          "core_message": "欧洲央行降息预期叠加美联储延迟降息，EUR/USD 承压明显，技术破位后下行空间打开。",
-          "trading_opportunity": "逢高做空 EUR/USD，设置严密止损应对反弹。",
+          "angle": "股市避险与汇率区间的对冲套利",
+          "hook": "KOSPI暴跌4%！出口商结汇封死上限，USD/KRW区间交易如何布局？",
+          "core_message": "半导体科技股大跌拖累韩国股市，但年末韩国出口商结汇卖压坚固，限制了美元/韩元的上行空间，短期维持高抛低吸区间思维。",
+          "trading_opportunity": "在 1320 附近建立韩元多头/美元空头尝试，1330 附近止盈，或利用灵活杠杆工具对冲韩股现货头寸。",
           "best_platforms": [
-            "zhihu",
-            "douyin"
+            "naver_blog",
+            "youtube",
+            "instagram"
           ],
-          "content_type": "图文",
-          "estimated_reach": "吸引关注主流外汇对的散户",
-          "compliance_notes": "禁止使用‘稳赚’表述，标注止损设置的重要性。"
+          "content_type": "短视频",
+          "estimated_reach": "韩国本土高精准引流",
+          "compliance_notes": "提及杠杆时需使用‘灵活杠杆’，强调风险管理。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449593",
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
       ]
     },
     {
       "id": 3,
-      "importance": 8,
-      "market": "韩国",
-      "event": "美联储高息结合地缘风险引发 USD/KRW 突破关键阻力位",
+      "importance": 9,
+      "market": "中国",
+      "event": "中国11月经济数据全面放缓，房地产投资同比骤降22%",
       "source_titles": [
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
-        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기"
+        "China's November data misses across the board as property investment slump 22%",
+        "China's new home prices fall for another month as the property slump drags on the economy"
       ],
       "angles": [
         {
-          "angle": "韩元汇率避险与 CFD 对冲实操",
-          "hook": "FOMC 后 달러/원 환율 급등! 내 자산 지키는 외환 CFD 헤징 전략",
-          "core_message": "强美元加上中동 Risk 升级导致韩元承压，散户可通过外汇 CFD 灵活对冲本币贬值风险。",
-          "trading_opportunity": "多头配置 USD/KRW 或利用灵活杠杆波段操作。",
+          "angle": "宏观数据解读与澳元/离岸人民币关联交易",
+          "hook": "中国房地产投资降幅扩至22%，澳元（AUD）与离岸人民币（CNH）承压几何？",
+          "core_message": "中国经济内需复苏面临挑战，大宗商品进口预期降温直接冲击澳元等商品货币，提防离岸人民币震荡走弱。",
+          "trading_opportunity": "做空 AUD/USD 或做空 AUD/JPY，对冲中国概念资产敞口。",
           "best_platforms": [
-            "youtube",
-            "instagram"
+            "zhihu",
+            "snowball",
+            "wechat"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "韩国本土散户高频关注话题",
-          "compliance_notes": "提示汇率双向波动风险，表述使用'存入资金'而非'入金'。"
+          "content_type": "深度",
+          "estimated_reach": "中高互动",
+          "compliance_notes": "涉及中国经济数据分析需保持客观中立，规避过度悲观引申。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322"
+        "",
+        "https://investinglive.com/news/china-s-new-home-prices-fall-for-another-month-as-the-property-slump-drags-on-the-economy/"
       ]
     },
     {
       "id": 4,
-      "importance": 7,
-      "market": "韩国",
-      "event": "三星四代自愿派兵阿联酋，中东局势紧张加剧原油市场波动",
+      "importance": 8,
+      "market": "全球",
+      "event": "强劲美元压制黄金，现货黄金单日暴跌1.7%退守3680关口",
       "source_titles": [
-        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기"
+        "[뉴욕 금가격] '21개월來 최고' 달러 압박에 하락…1.7%↓"
       ],
       "angles": [
         {
-          "angle": "地缘政治视角下的原油与金价分析",
-          "hook": "삼성 4세도 파병 간 UAE… 중동 정세 악화 속 WTI 원유 CFD 투자 법?",
-          "core_message": "财阀四代参军凸显中东局势紧迫性，伊朗与中东地缘风险提振原油及黄金避险需求。",
-          "trading_opportunity": "逢低布局布伦特原油 (Brent) 及美原油 (WTI) CFD 多头。",
+          "angle": "黄金回调买入还是继续看空",
+          "hook": "金价大跌60美元！21个月最强美元压顶，黄金牛市终结了吗？",
+          "core_message": "美元强势反弹导致黄金短线承压，但地缘政治风险与美联储中长期降息预期仍为黄金提供下行缓冲，关注关键支撑位表现。",
+          "trading_opportunity": "观察黄金在 3650-3680 美元区间的企稳信号，分批配置黄金差价合约（CFD）。",
           "best_platforms": [
-            "youtube",
+            "douyin",
+            "xiaohongshu",
             "instagram"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "利用名人效应获得高点击率",
-          "compliance_notes": "不涉及政治立场表态，仅聚焦于地缘政治对商品价格的影响。"
+          "content_type": "图文",
+          "estimated_reach": "极高泛大众传播",
+          "compliance_notes": "避免使用“抄底稳赚”表述，替换为“寻找潜在支撑机会”。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449529"
       ]
     },
     {
       "id": 5,
-      "importance": 7,
+      "importance": 8,
       "market": "全球",
-      "event": "中东局势与高利率环境下，避险黄金 (XAU/USD) 的两极分化走势",
+      "event": "美国11月PPI报告喜忧参半，核心PPI高于预期引发美债收益率上升",
       "source_titles": [
-        "[기업 이모저모] 파병 가는 삼성4세…재벌가 병역 톺아보기",
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+        "US November PPI 5.7% vs 5.9% expected",
+        "Treasury yields edge up as hot core producer prices offset softer annual inflation",
+        "Dollar holds on to gains after mixed U.S. producer inflation report"
       ],
       "angles": [
         {
-          "angle": "黄金交易策略：强美元 vs 地缘避险",
-          "hook": "强美元拉压与中东战火拉扯，黄金迎来双向突破临界点！",
-          "core_message": "美联储鹰派压制金价上限，但中东局势提供下行支撑，高波动率下适合区间网格或突破交易。",
-          "trading_opportunity": "XAU/USD 关键支撑位做多，阻力位高空，利用灵活杠杆捕捉短线波段。",
+          "angle": "数据发布后的即时新闻交易（News Trading）技巧",
+          "hook": "整体PPI下降但核心PPI超预期！教你如何看懂美联储最关注的通胀蛛丝马迹",
+          "core_message": "通胀粘性依然存在，市场对美联储降息节奏重新定价，债券收益率走高支撑美指，散户应避免单边盲目押注。",
+          "trading_opportunity": "数据公布前清空短线仓位，待首波波动平息后顺应美债收益率方向交易 USD/CAD 或 USD/JPY。",
           "best_platforms": [
             "zhihu",
-            "douyin"
+            "youtube"
           ],
           "content_type": "科普",
-          "estimated_reach": "黄金散户交易者关注度极高",
-          "compliance_notes": "强调离岸 CFD 杠杆风险，禁止保本宣传。"
+          "estimated_reach": "中度专业传播",
+          "compliance_notes": "需强调数据交易风险极高，提示仓位控制。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449322",
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+        "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/",
+        "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
+        "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371"
       ]
     },
     {
       "id": 6,
-      "importance": 7,
+      "importance": 8,
       "market": "全球",
-      "event": "AI 时代下比特币面临的算力/算法攻击安全隐患及市场心理分析",
+      "event": "加拿大CPI放缓幅度创记录，加元（CAD）受降息预期打压走软",
       "source_titles": [
-        "Bitcoin in the AI age: How real is the attack vector?"
+        "Canada Wholesale Trade for October -0.8% vs -1.8% estimate",
+        "RBC sees Canada's economy improving in 2027, forecasts another 50 bps from the BOC",
+        "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022"
       ],
       "angles": [
         {
-          "angle": "加密货币前沿技术与市场情绪科普",
-          "hook": "AI 算力爆发会破译比特币？真相揭秘与加密货币波动机会",
-          "core_message": "AI 威胁短期内难以破译 BTC 底层加密，但市场情绪恐慌可能引发剧烈清洗盘。",
-          "trading_opportunity": "利用恐慌抛售造成的波段低点做多 BTC/USD CFD。",
+          "angle": "单边政策预期下的加元交叉盘突破",
+          "hook": "通胀断崖式下跌！加拿大央行预判再降息50基点，加元空头信号显现？",
+          "core_message": "加拿大 CPI 创 2022 年底以来最大月度跌幅，皇家银行预判央行将加速降息，加元相对美元及英镑基本面转弱。",
+          "trading_opportunity": "逢低做多 USD/CAD，或建立 GBP/CAD 多头策略。",
+          "best_platforms": [
+            "wechat",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中等精准度",
+          "compliance_notes": "引导用户使用体验账户验证交易逻辑，避免直接推介真实资金开户。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/canada-wholesale-trade-for-october-0-8-vs-1-8-estimate/",
+        "https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/",
+        "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "沙特减产与中东地缘政治隐忧支撑原油自4个月低位反弹",
+      "source_titles": [
+        "[뉴욕유가] 사우디 생산 축소 속 4개월來 최저치서 반등…WTI 0.41%↑",
+        "Trump: I will make a decision regarding Iran after the meeting with Eisenkot"
+      ],
+      "angles": [
+        {
+          "angle": "地缘风险与供需博弈下的原油波段交易",
+          "hook": "伊朗地缘局势+沙特主动减产，WTI原油止跌回升后的波段机会",
+          "core_message": "原油市场在需求疲软（中国需求见顶传闻）与供给端/地缘风险（沙特减产、中东政局变化）之间剧烈震荡。",
+          "trading_opportunity": "在 WTI 原油 $75-$80 区间内实施区间逢低买入、逢高获利了结的短线策略。",
+          "best_platforms": [
+            "douyin",
+            "xiaohongshu"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高流量",
+          "compliance_notes": "原油波动大，合规提示必须强调灵活杠杆的风险双刃剑效应。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449536",
+        "https://investinglive.com/news/trump-i-will-make-a-decision-regarding-iran-after-the-meeting-with-eisenkot/"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 7,
+      "market": "全球",
+      "event": "英国劳动力市场加速降温，失业率升至4.7%，英镑震荡加剧",
+      "source_titles": [
+        "UK labour market continues to cool but data concerns linger",
+        "What are the main events for today?"
+      ],
+      "angles": [
+        {
+          "angle": "英国央行利率决议前的英镑对冲",
+          "hook": "英国失业率攀升至4.7%！BOE降息大幕拉开，英镑多头如何自保？",
+          "core_message": "英国就业数据降温，工资增长放缓，虽然英国央行近期政策仍存分歧，但经济疲软为英镑中短期走势蒙上阴影。",
+          "trading_opportunity": "在 BOE 议息会议前，对冲 GBP/USD 现货多头，或尝试卖出 GBP 交叉盘。",
           "best_platforms": [
             "zhihu",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "吸引 Web3 与科技偏好的年轻散户",
-          "compliance_notes": "提示加密资产极高波动风险，建议新手在体验账户中练手。"
+          "estimated_reach": "中等",
+          "compliance_notes": "规范表达：将‘入金’替换为‘存入资金’。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
-      ]
-    },
-    {
-      "id": 7,
-      "importance": 6,
-      "market": "中国",
-      "event": "美联储鹰派加持下，离岸人民币 (CNH) 波动与跨市场套利思考",
-      "source_titles": [
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
-      ],
-      "angles": [
-        {
-          "angle": "华人散户汇率风险管理",
-          "hook": "美元强势反弹，离岸人民币走弱！华人交易员如何用 CFD 锁定汇率？",
-          "core_message": "美联储政策维持高位，中美利差持续，离岸人民币面临回调压力，CFD 灵活对冲成为有效工具。",
-          "trading_opportunity": "做多 USD/CNH 做对冲，或交易关联的 AUD/USD 短线空单。",
-          "best_platforms": [
-            "zhihu",
-            "douyin"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "精准覆盖有海外资产对冲需求的华人散户",
-          "compliance_notes": "遵守中国监管表述规范，使用‘注册体验账户’和‘存入资金’。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
-      ]
-    },
-    {
-      "id": 8,
-      "importance": 6,
-      "market": "全球",
-      "event": "对比现货持有与 CFD 交易：在 AI 安全争议中哪种方式更适合 BTC？",
-      "source_titles": [
-        "Bitcoin in the AI age: How real is the attack vector?"
-      ],
-      "angles": [
-        {
-          "angle": "交易工具科普与产品优势对比",
-          "hook": "黑客与 AI 威胁冷钱包？为什么越来越多交易者转向 比特币 CFD？",
-          "core_message": "CFD 交易无需担心私钥丢失或网络攻击安全问题，具备双向交易与灵活杠杆优势。",
-          "trading_opportunity": "通过 BTC/USD CFD 灵活进行日内高频或对冲交易。",
-          "best_platforms": [
-            "youtube",
-            "instagram"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "转化有现货交易痛点的 Crypto 散户",
-          "compliance_notes": "不得诋毁区块链技术本身，客观展示 CFD 衍生品工具特性。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
+        "https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/",
+        "https://investinglive.com/news/what-are-the-main-events-for-today-107/"
       ]
     },
     {
       "id": 9,
-      "importance": 6,
+      "importance": 7,
       "market": "全球",
-      "event": "FOMC 后的日元 (JPY) 贬值潮：日元交叉盘的空头交易机会",
+      "event": "美股因甲骨文AI财报警示与网络攻击担忧下搓，美债引发避险买盘",
       "source_titles": [
-        "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar"
+        "[뉴욕마켓워치] 오라클 실적 경계에 위험회피…주식↓채권·달러↑",
+        "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
+        "European markets face a tricky start as Wall Street looks to pick itself up"
       ],
       "angles": [
         {
-          "angle": "外汇交叉盘进阶交易教学",
-          "hook": "美日利差难缩窄，USD/JPY 再次冲高！如何用灵活杠杆布局？",
-          "core_message": "日本央行加息缓慢而美联储维持高息，美日套利交易依然活跃，关注 USD/JPY 顺势买盘。",
-          "trading_opportunity": "USD/JPY 回调做多，或做空 EUR/JPY 进行交叉盘对冲。",
+          "angle": "避险情绪下的跨市场交易（美股 vs 汇市）",
+          "hook": "AI热潮遇冷！美股三大股指齐跌，散户如何用外汇/美债差价合约对冲股市回调？",
+          "core_message": "科技股高估值引发风险规避，资金从股市流向美元与美债避险。散户交易者可利用股票指数CFD进行对冲。",
+          "trading_opportunity": "做空 S&P 500 / US100 指数 CFD，同时买入 USD/JPY 或流动性强的避险货币。",
           "best_platforms": [
-            "zhihu",
-            "douyin"
+            "youtube",
+            "wechat"
           ],
-          "content_type": "深度",
-          "estimated_reach": "吸引喜欢高波动外汇对的高频散户",
-          "compliance_notes": "强调日本央行干预风险，提示合理控制杠杆比例。"
+          "content_type": "科普",
+          "estimated_reach": "高转化为交易用户",
+          "compliance_notes": "强调对冲工具风险，不可承诺无风险套利。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449559",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449534",
+        "https://investinglive.com/news/european-markets-face-a-tricky-start-as-wall-street-looks-to-pick-itself-up/"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "全球",
+      "event": "花旗看好日元相对澳元强劲表现，建议关注 AUD/JPY 沽空交易",
+      "source_titles": [
+        "Citi sees further yen strength against the Australian dollar"
+      ],
+      "angles": [
+        {
+          "angle": "机构大行研报拆解：AUD/JPY 交叉盘套利分析",
+          "hook": "华尔街大行一致看好！为什么花旗建议看跌澳元/日元（AUD/JPY）？",
+          "core_message": "日本央行加息预期与中国经济数据疲软双重叠加，使得 AUD/JPY 成为风险回报比极佳的套利交易对。",
+          "trading_opportunity": "跟随大行逻辑，逢高做空 AUD/JPY，目标看向前低支撑。",
+          "best_platforms": [
+            "zhihu",
+            "snowball"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中等",
+          "compliance_notes": "需注明“投行观点仅供参考，不构成直接投资建议”。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 6,
+      "market": "全球",
+      "event": "高盛下调2027年美国GDP预测至2.0%，并将衰退概率上调至20%",
+      "source_titles": [
+        "Goldman Sachs trims 2027 US GDP forecast to 2.0% from 2.3%"
+      ],
+      "angles": [
+        {
+          "angle": "长线宏观规划与中尾部经济风险防范",
+          "hook": "高盛上调美国衰退概率！降息周期拉长，对长线投资者意味着什么？",
+          "core_message": "尽管软着陆仍是基准预期，但高盛下调长期 GDP 增速表明美国经济增长高光时刻可能过去，提防美元中长期趋势逆转。",
+          "trading_opportunity": "关注中长期黄金（XAU/USD）及非美货币在低位的长线分批布局机会。",
+          "best_platforms": [
+            "wechat",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高口碑/建立专业度",
+          "compliance_notes": "合规用语，禁止保证长期收益。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/"
+      ]
+    },
+    {
+      "id": 12,
+      "importance": 6,
+      "market": "韩国",
+      "event": "马斯克求而不得的巴菲特投资：散户交易中的风控与价值投资启示",
+      "source_titles": [
+        "[월가 톡톡] 머스크가 그토록 원한 '버핏 투자'…끝내 불발된 이유"
+      ],
+      "angles": [
+        {
+          "angle": "交易心理学与风险控制哲学",
+          "hook": "马斯克多次喊话巴菲特却被无视？股神交易法则给外汇散户的三堂课",
+          "core_message": "巴菲特拒绝投资高波动、高不确定性资产，体现了极强的能力圈与风控意识。外汇散户交易中同样需要严格的确定性筛选与止损纪律。",
+          "trading_opportunity": "通过控制杠杆、设定严格止损，建立属于自己的“交易能力圈”。",
+          "best_platforms": [
+            "xiaohongshu",
+            "instagram",
+            "naver_blog"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "极高互动/品牌认同感",
+          "compliance_notes": "文末轻度提示：“在 MC Prime 注册体验账户，在无风险虚拟环境中练习交易策略”。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449700"
       ]
     }
   ]
