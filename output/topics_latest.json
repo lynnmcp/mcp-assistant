@@ -1,379 +1,377 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "market_summary": {
-    "cn": "美元指数强劲冲高突破21个月新高，黄金大幅回撤，半导体利好提振市场风险偏好，离岸交易者需警惕外汇与大宗商品双向波动。",
-    "kr": "달러-원 환율 1,350원선 눈치보기 속에 반도체 주가 반등과 글로벌 강달러가 팽팽히 맞서는 국면입니다.",
-    "global": "美指创21个月新高，欧英PMI走弱加剧非美货币承压；原油受地缘局势与库存下降驱动大涨，美股科技股反弹但银行业面临衰退隐忧。"
+    "cn": "美欧央行政策分歧加剧引发汇市波动，半导体巨头反弹带动离岸市场风险情绪回暖。",
+    "kr": "반도체주 반등에 따른 원/달러 환율 하락 시도 속 한국은행 지방 이전 논란과 유가 급등세가 시장 변동성을 키우고 있습니다.",
+    "global": "ECB加息与BOE意外按兵不动形成鲜明对比，霍尔木兹海峡局势推高油价，日元加息预期进一步强化。"
   },
   "topics": [
     {
       "id": 1,
       "importance": 10,
-      "market": "全球",
-      "event": "美元指数创21个月新高，美联储鹰派预期与欧美经济基本面分化推高美指",
+      "market": "韩国",
+      "event": "苹果与麦克隆大单合作引发半导体狂潮，费城半导体指数狂飙，韩元汇率在1,340韩元附近承压下行",
       "source_titles": [
-        "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고",
-        "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling"
+        "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세",
+        "[신윤우의 외환분석] 반도체와 달러의 한판 대격돌",
+        "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감"
       ],
       "angles": [
         {
-          "angle": "强美元风暴袭来：非美货币全面承压，散户如何把握波段机会？",
-          "hook": "美元指数再次刷新21个月新高！非美货币全线收跌，你的手头持仓被套了吗？",
-          "core_message": "美联储政策韧性与欧洲经济疲软形成鲜明对比，强美元格局短期难改。交易者应顺应趋势，警惕盲目抄底非美货币的风险。",
-          "trading_opportunity": "分批做空 EUR/USD、GBP/USD，或在美指突破关键阻力时顺势做多 USD/JPY。",
+          "angle": "芯片股爆涨带动风险情绪，USD/KRW与美股半导体CFD联动套利",
+          "hook": "美联储还没降息，半导体板块已经玩嗨了！韩원/美圆汇率今天怎么走？",
+          "core_message": "AI与半导体的大额订单打破了强美元的垄断，外资重回韩国股市，推动韩元短线升值。散户应关注科技股指数与韩元汇率的同步反弹效应。",
+          "trading_opportunity": "做空 USD/KRW 或做多 NVDA/AMD/US500 指数 CFD",
+          "best_platforms": [
+            "youtube",
+            "naver_blog",
+            "zhihu"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高（科技股+汇率双重热点，极其吸引中韩散户）",
+          "compliance_notes": "提醒汇率波动风险，使用'灵活杠杆'描述，严禁承诺投资收益。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450236",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450052",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449979"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "全球",
+      "event": "欧洲央行加息25基点，英国央行意外按兵不动（5:4投票分歧），欧元与英镑剧烈分化",
+      "source_titles": [
+        "European stocks rally as the ECB hikes and the Bank of England holds",
+        "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
+        "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions"
+      ],
+      "angles": [
+        {
+          "angle": "央行决议夜大地震：EUR/GBP交叉盘的破局机会",
+          "hook": "英国央行突然按下暂停键！EUR/GBP瞬间爆拉，你抓住了吗？",
+          "core_message": "ECB对抗通胀态度明确，而BOE陷入内部严重分歧。两国的货币政策路径分化将成为未来数周EUR/GBP的主要驱动力。",
+          "trading_opportunity": "做多 EUR/GBP，逢高做空 GBP/USD",
           "best_platforms": [
             "zhihu",
             "wechat",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高曝光/高转化",
-          "compliance_notes": "严禁承诺收益，提示市场波动风险。引用平台工具时使用'注册体验账户'及'灵活杠杆'表述。"
+          "estimated_reach": "中高（适合外汇交易老手与交叉盘玩家）",
+          "compliance_notes": "合规使用交易术语，引导用户先通过'注册体验账户'测试策略。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449997",
-        "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908"
-      ]
-    },
-    {
-      "id": 2,
-      "importance": 9,
-      "market": "韩国",
-      "event": "달러-원 환율 1,350원대 공방…반도체주 반등 vs 강달러 강세 재료 대립",
-      "source_titles": [
-        "[신윤우의 외환분석] 반도체와 달러의 한판 대격돌",
-        "[신윤우의 외환분석] 산타 대신 나타난 '닥터둠'의 그림자"
-      ],
-      "angles": [
-        {
-          "angle": "반도체 훈풍 vs 21개월 만의 강달러: USD/KRW 1,350원선 승자는?",
-          "hook": "1,350원 지지선에 걸린 달러-원 환율! 외국인 반도체 매수세와 강달러 중 어디로 튈까?",
-          "core_message": "애플-마이크론 호재로 인한 코스피 반도체주 반등이 환율 상방을 제약하고 있으나, 미 달러 강세 압력이 팽팽히 맞서고 있어 박스권 대응이 유리합니다.",
-          "trading_opportunity": "USD/KRW 1,345~1,355 레인지 상하단 박스권 스캘핑 및 단기 FX Margin 포지션 전략.",
-          "best_platforms": [
-            "naver_blog",
-            "youtube",
-            "telegram"
-          ],
-          "content_type": "短视频",
-          "estimated_reach": "한국 리테일 트레이더 높은 관심",
-          "compliance_notes": "원금 보장 불가 명시, '유연한 레버리지' 표현 사용."
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450052",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449823"
+        "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+        "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/",
+        "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
       ]
     },
     {
       "id": 3,
       "importance": 9,
       "market": "全球",
-      "event": "国际金价遭强美元沉重打击，单日重挫超2.5%跌破3,650美元",
+      "event": "日本11月核心CPI上涨2.6%创一年新高，BOJ加息预期高涨，花旗预测USD/JPY长期看跌至145",
       "source_titles": [
-        "[뉴욕 금가격] 달러 강세에 2%대 급락…장중 2주來 최저"
+        "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
+        "Citi sees USD/JPY falling to ¥145 by end of 2027",
+        "Japan plans higher company taxes by 2031 to help pay for a record defence buildup"
       ],
       "angles": [
         {
-          "angle": "黄金闪崩2.5%：避险光环失效还是回踩送钱机会？",
-          "hook": "金价一夜暴跌近100美元！多头遭血洗，现在是抄底还是割肉？",
-          "core_message": "美债收益率反弹与强美元双重挤压金價，短线技术面破位。避险资金短暂流出，但需关注下方关键支撑位。",
-          "trading_opportunity": "XAU/USD 短线做空逢高止盈，或等待回踩日线级别支撑后建立分批多头头寸。",
+          "angle": "通胀逼宫日央行：日元套利交易解散与USD/JPY中长期布局",
+          "hook": "日本通胀创一年新高！花旗看倒USD/JPY至145，日元抄底时机到了吗？",
+          "core_message": "日本通胀居高不下增强了日本央行加息的硬底气，加之防卫税收政策落定，日元长期升值逻辑确立，套利交易面临全面解散风险。",
+          "trading_opportunity": "逢高逢反弹分批做空 USD/JPY，或做多 JPY 交叉盘",
           "best_platforms": [
+            "youtube",
             "douyin",
-            "xiaohongshu",
-            "zhihu"
+            "instagram"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "极高互动与讨论度",
-          "compliance_notes": "不得出现'保本'或'稳赚抄底'字眼，强调严格止损的重要性。"
+          "content_type": "科普",
+          "estimated_reach": "高（日元是中韩散户最关注的亚洲货币之一）",
+          "compliance_notes": "强调中长期分析仅供参考，不可提示保本或保收益。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449972"
+        "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
+        "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
+        "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/"
       ]
     },
     {
       "id": 4,
-      "importance": 9,
+      "importance": 8,
       "market": "全球",
-      "event": "霍尔木兹海峡地缘风险叠加美国原油库存大减，WTI原油飙升近3%",
+      "event": "伊朗强化霍尔木兹海峡攻势，美原油库存意外减少，WTI大涨4.05%重回81美元上方",
       "source_titles": [
-        "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑",
-        "[뉴욕유가] 글로벌 수요 약화 우려에 WTI 1.9%↓…4개월來 최저"
+        "[뉴욕유가] 이란 호르무즈 공세 강화에 이틀째 급등…WTI 4.05%↑",
+        "[뉴욕유가] 호르무즈 불안 속 美 원유재고 감소에 급등…WTI 2.97%↑"
       ],
       "angles": [
         {
-          "angle": "原油从4个月低点反弹3%：地缘局势突变，油价反转了吗？",
-          "hook": "霍尔木兹封锁风波再起！美国EIA库存意外大减，原油多头展开反击！",
-          "core_message": "需求疲软的长期阴影仍存，但中东供给端威胁与库存下降构成了强劲的短线催化剂，油价进入高波动区间。",
-          "trading_opportunity": "WTI/Brent 原油突破阻力做多，利用 CFD 灵活杠杆捕捉日内地缘脉冲行情。",
+          "angle": "地缘政治黑天鹅撞击供需面：原油CFD短期爆发力解读",
+          "hook": "霍尔木兹海峡告急！WTI油价两天暴涨近7%，大宗商品交易员如何布局？",
+          "core_message": "中东咽喉要道局势紧张加剧了全球油轮航行风险，叠加美国库存在寒冬前超预期下降，原油短线呈现强烈的震荡偏多走势。",
+          "trading_opportunity": "做多 WTI 原油或 Brent 原油 CFD，利用止损控制地缘政治突发回撤风险",
           "best_platforms": [
-            "wechat",
-            "youtube",
-            "zhihu"
+            "douyin",
+            "xiaohongshu",
+            "naver_blog"
           ],
-          "content_type": "科普",
-          "estimated_reach": "高中等流量",
-          "compliance_notes": "提示原油 CFD 高波动风险，出入金表述改为'存入资金'。"
+          "content_type": "短视频",
+          "estimated_reach": "高（原油受大众交易者关注度极高）",
+          "compliance_notes": "严禁使用'包赚'字眼，突出地缘政治事件的高波动性与风险管控。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449982",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449764"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450217",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449982"
       ]
     },
     {
       "id": 5,
       "importance": 8,
       "market": "全球",
-      "event": "欧洲与英国 12 月 PMI 显著不及预期，经济失速加剧衰退担忧",
+      "event": "国际金价大涨2%重回3700美元高位，美元高位回落与避险需求双重滋养黄金",
       "source_titles": [
-        "Eurozone PMI disappoints as economic momentum loses traction in December",
-        "French economy stumbles further in December as services activity deteriorates - PMI data",
-        "UK December flash services PMI 50.5 vs 52.9 expected"
+        "[뉴욕 금가격] 위험선호 달러 약세에 상승…2%↑"
       ],
       "angles": [
         {
-          "angle": "欧洲经济引擎失速：PMI全线溃败，欧元英镑汇率何去何从？",
-          "hook": "法国PMI断崖式下跌，英国服务业减速！欧洲央行和英央行降息压力山大？",
-          "core_message": "PMI数据证实欧洲基本面持续恶化，降息预期升温将进一步压制 EUR/USD 和 GBP/USD 的中长期走势。",
-          "trading_opportunity": "逢高做空 EUR/USD 和 GBP/USD，利用货币对基本面差进行套利交易。",
+          "angle": "美元回调与避险升温：黄金（XAU/USD）突破关键阻力的交易逻辑",
+          "hook": "黄金单日暴涨70美元！3700关口重现，黄金牛市还在继续？",
+          "core_message": "虽然市场风险偏好有所回暖，但美元从高位回撤为黄金提供了喘息之机，加之地缘风险未消，黄金仍是散户对冲通胀与市场波动的核心资产。",
+          "trading_opportunity": "回踩 3680 美元附近做多 XAU/USD，目标看前高",
           "best_platforms": [
-            "zhihu",
-            "wechat"
+            "xiaohongshu",
+            "douyin",
+            "instagram"
           ],
-          "content_type": "深度",
-          "estimated_reach": "专业交易员关注度高",
-          "compliance_notes": "合规提示：市场预测仅供参考，不构成直接投资建议。"
+          "content_type": "图文",
+          "estimated_reach": "极高（黄金在泛金融圈吸引力最高）",
+          "compliance_notes": "提醒交易者注意杠杆比例，建议存入适当资金建立风险缓冲。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://investinglive.com/news/eurozone-pmi-disappoints-as-economic-momentum-loses-traction-in-december/",
-        "https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/",
-        "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450207"
       ]
     },
     {
       "id": 6,
       "importance": 8,
       "market": "全球",
-      "event": "英国 11 月 CPI 通胀回落至 3.6%，英央行议息会议前夕抛压加大",
+      "event": "美元指数DXY一度刷新21个月新高后震荡，美进口物价指数超预期反弹0.8%",
       "source_titles": [
-        "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
-        "UK inflation to offer one last test for the BOE before tomorrow"
+        "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고",
+        "US November import price index +0.8% m/m vs -0.4% expected",
+        "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear"
       ],
       "angles": [
         {
-          "angle": "英国CPI小幅降温：英央行按兵不动还是意外降息？GBP/USD 临界点",
-          "hook": "通胀回落至3.6%！今夜英央行决策将如何震荡英镑市场？",
-          "core_message": "尽管CPI小幅回落，但核心通胀粘性使央行陷入两难。决议公布前后英镑波动率将急剧放大。",
-          "trading_opportunity": "GBP/USD 双向突破策略或在决议前做多英镑隐含波动率。",
+          "angle": "强美元的最后狂欢？进口物价反弹或逼迫美联储延长鹰派立场",
+          "hook": "美元指数创21个月新高！美国通胀阴霾未散，非美货币该何去何从？",
+          "core_message": "美国进口物价指数连续两个月走强，美联储短期难以转鸽，美元的高利差优势依然存在，非美货币逢高做空的胜率依然较高。",
+          "trading_opportunity": "做空 EUR/USD 或 AUD/USD，逢低构建 USD 强基货币对多头",
           "best_platforms": [
-            "xiaohongshu",
-            "youtube",
-            "telegram"
+            "zhihu",
+            "wechat",
+            "youtube"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "中高流量",
-          "compliance_notes": "严禁使用'稳赚'字眼，提示数据发布时的滑点风险。"
+          "content_type": "深度",
+          "estimated_reach": "中高（面向专业外汇散户）",
+          "compliance_notes": "强调宏观数据的不确定性，禁止使用保本承诺。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/",
-        "https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449997",
+        "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
+        "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
       ]
     },
     {
       "id": 7,
-      "importance": 8,
+      "importance": 7,
       "market": "全球",
-      "event": "新西兰 Q3 GDP 增长仅 0.3% 远低于央行预期，纽元大幅下挫",
+      "event": "美国美联储面临数据撕裂：初请失业金降至18.1万，而成屋签约销售与新屋开工连续暴跌",
       "source_titles": [
-        "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
-        "Citi sees NZD/JPY falling below ¥80 in coming months"
+        "US November pending home sales -0.6% vs -0.1% expected",
+        "US initial claims for the current week 181K vs 195K estimate",
+        "US November housing starts 1.191m vs 1.254m expected"
       ],
       "angles": [
         {
-          "angle": "纽元 GDP 遭重挫：花旗看空 NZD/JPY 至 80 下方，交叉盘机会来了？",
-          "hook": "经济增速直接砍半！RBNZ强力降息预期拉满，纽元成了最弱商品货币？",
-          "core_message": "新西兰GDP显著弱于预期，基本面恶化开启纽元下行空间，NZD 交叉盘特别是 NZD/JPY 存在明显顺势交易机会。",
-          "trading_opportunity": "做空 NZD/USD 或建立 NZD/JPY 长期空头头寸（目标位80关口）。",
+          "angle": "就业强劲 VS 房市冰封：美股指数大涨背后的滞胀隐忧",
+          "hook": "美国就业数据大好，房地产却惨遭三连击！美股狂欢能持续多久？",
+          "core_message": "强劲的劳动力市场让美联储无需急于降息，但高利率正对房地产等利率敏感型行业造成深远伤害。美股指数在AI概念掩盖下面临结构性分化。",
+          "trading_opportunity": "关注美股三大指数（US30, US500, USTEC）的高位对冲，利用灵活杠杆做空房产与银行板块指数",
           "best_platforms": [
             "zhihu",
-            "wechat",
             "naver_blog"
           ],
           "content_type": "深度",
-          "estimated_reach": "中等（高精准交易者）",
-          "compliance_notes": "强调离岸CFD交易的风控要求，克制引流。"
+          "estimated_reach": "中等（适合注重基本面分析的理性交易者）",
+          "compliance_notes": "替换'高杠杆'为'灵活杠杆'，理性客观分析市场分化。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/",
-        "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423"
+        "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
+        "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
+        "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/"
       ]
     },
     {
       "id": 8,
       "importance": 7,
-      "market": "全球",
-      "event": "澳洲 11 月失业率降至 4.8%，但全职就业岗位惊现暴跌 4.2 万",
+      "market": "韩国",
+      "event": "韩国银行总部地方搬迁传言引发内部大激化与工会抗议，引发货币政策独立性担忧",
       "source_titles": [
-        "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
-        "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)"
+        "[한은은 지금] 근조화환에 검은 옷…지방이전설에 '부글부글'"
       ],
       "angles": [
         {
-          "angle": "澳元数据背后的真相：表面失业率下降，为何全职岗位惨遭血洗？",
-          "hook": "失业率4.8%看似利好，澳元冲高回落！数据阴阳面如何误导散户？",
-          "core_message": "全职就业减少与兼职增加掩盖了劳动力市场的实质疲软，澳元短线反弹缺乏基本面支撑。",
-          "trading_opportunity": "利用 AUD/USD 短线反弹诱多高点逢高做空，关注0.6400位置得失。",
+          "angle": "央行搬迁风波与韩国金融市场稳定性评估",
+          "hook": "한국은행 로비에 헌화화환? 지방 이전 논란이 원화 가치에 미칠 영향은?",
+          "core_message": "한국은행 지방 이전 논란은 단순한 내부 갈등을 넘어 한국 통화정책의 독립성과 정책 집행 신뢰성에 대한 의문을 제기하며 원화 변동성을 확대할 수 있습니다.",
+          "trading_opportunity": "관망세 유지 또는 USD/KRW 변동성(Straddle) 매수 Strategize",
           "best_platforms": [
-            "douyin",
+            "naver_blog",
             "youtube"
           ],
-          "content_type": "科普",
-          "estimated_reach": "中等流量",
-          "compliance_notes": "禁止承诺收益，引导用户在'体验账户'中测试策略。"
+          "content_type": "短视频",
+          "estimated_reach": "中（韩国本土热点话题，极具新闻吸引力）",
+          "compliance_notes": "政治相关话题需保持中立，仅分析对金融市场和汇率的客观影响。"
         }
       ],
-      "sensitive": false,
+      "sensitive": true,
       "source_links": [
-        "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
-        "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450039"
       ]
     },
     {
       "id": 9,
       "importance": 7,
       "market": "韩国",
-      "event": "美股科技股受苹果美光大单提振反弹，但美国银行业指数进入熊市",
+      "event": "美股 KBW 银行指数较高点暴跌20%进入技术性熊市，警示全球经济衰退隐患",
       "source_titles": [
-        "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
-        "[문정현의 글로브] 은행주 하락이 의미하는 것",
-        "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓"
+        "[문정현의 글로브] 은행주 하락이 의미하는 것"
       ],
       "angles": [
         {
-          "angle": "반도체 6% 폭등 vs 은행주 약세장 진입: 미 증시의 양극화와 KOSPI 영향",
-          "hook": "애플과 마이크론의 대형 계약! 펠라델피아 반도체지수 6% 폭등, 하지만 미 은행주는 20% 하락?",
-          "core_message": "AI 수요 재확인으로 반도체주는 주가 회복을 이끌고 있으나, 은행주 하락은 경기 둔화 경고등을 켜고 있어 셀온(Sell-off) 리스크에 유의해야 합니다.",
-          "trading_opportunity": "미국 3대 지수 CFD 단기 리바운드 매수 및 KBW 은행지수/금융주 숏 헤징 전략.",
-          "best_platforms": [
-            "youtube",
-            "naver_blog",
-            "instagram"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "주식/CFD 복합 트레이더 관심집중",
-          "compliance_notes": "특정 종목 매수 권유 금지, 위험 관리 필수 안내."
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449979",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450025",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011"
-      ]
-    },
-    {
-      "id": 10,
-      "importance": 7,
-      "market": "全球",
-      "event": "美国 11 月零售销售核心组强劲增长 0.7%，Atlanta Fed 上调 Q4 GDP 至 1.7%",
-      "source_titles": [
-        "US November advance retail sales +0.0% vs +0.0% expected",
-        "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior"
-      ],
-      "angles": [
-        {
-          "angle": "美国韧性消费支撑 GDP 上调：美联储降息预期再推迟？",
-          "hook": "恐怖数据公布！零售控制组大超预期，美国经济根本没陷入衰退？",
-          "core_message": "强劲的消费者支出为第四季度 GDP 提供支撑，抑制了美联储激进降息的空间，为美债收益率与美元提供底部支撑。",
-          "trading_opportunity": "做多美债收益率相关衍生品，做空利率敏感型的非美货币与无息资产黄金。",
+          "angle": "AI狂欢掩盖下的衰退警报：美股银行股暴跌对散户风控的启示",
+          "hook": "科技股大涨时，美国银行股悄悄跌进了熊市！历史告诫我们发生了什么？",
+          "core_message": "信贷收紧与利差缩窄导致银行股率先承压，历史上银行股走弱往往是实体经济放缓的前兆。交易者不可将所有资金押注于单一科技板块。",
+          "trading_opportunity": "分散配置资产，在 MC Prime 平台同时关注黄金、国债与外汇对冲",
           "best_platforms": [
             "zhihu",
             "wechat"
           ],
-          "content_type": "深度",
-          "estimated_reach": "宏观交易者偏好",
-          "compliance_notes": "遵守金融合规要求，无保本承诺。"
+          "content_type": "科普",
+          "estimated_reach": "中等（风控提示类文章，提高品牌专业信任度）",
+          "compliance_notes": "引导分散投资与风险控制，推荐体验账户进行策略模拟。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/",
-        "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450025"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "全球",
+      "event": "2026年加密货币黑客盗窃额翻倍至100亿美元，Binance遭遇史上最大黑客攻击",
+      "source_titles": [
+        "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say"
+      ],
+      "angles": [
+        {
+          "angle": "黑客盗窃100亿！为什么聪明交易员开始转向加密货币 CFD 交易？",
+          "hook": "交易所又被黑了！$100亿加密货币凭空蒸发，你的钱包还安全吗？",
+          "core_message": "直接持有加密现货面临私钥泄露和交易所被黑的巨大安全隐患。通过持有牌照的经纪商进行 BTC/ETH CFD 交易，无需担心钱包安全即可参与波幅套利。",
+          "trading_opportunity": "在 MC Prime 平台交易 BTCUSD/ETHUSD 差价合约，无持仓被盗风险",
+          "best_platforms": [
+            "xiaohongshu",
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "高（加密货币安全痛点极高）",
+          "compliance_notes": "禁止宣传'稳赚'，客观对比现货安全风险与CFD衍生品属性，提示衍生品交易风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916"
       ]
     },
     {
       "id": 11,
       "importance": 6,
       "market": "全球",
-      "event": "加拿大消费者支出加速但 USD/CAD 仍盘踞高位，美加汇率临界破位",
+      "event": "加拿大11月生产者物价指数(PPI)大跌2.9%远超预期，加元创两周最佳单日表现",
       "source_titles": [
-        "RBC cardholder data shows an acceleration in Canadian consumer spending",
-        "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar"
+        "Canada November PPI -2.9% vs -0.1% expected",
+        "Canadian dollar set for best day in over two weeks as greenback halts rally"
       ],
       "angles": [
         {
-          "angle": "加元跌至高位区间：消费韧性 vs 强劲美元，USD/CAD 突破在即？",
-          "hook": "加拿大内部消费回暖，为何加元依然被美元打得抬不起头？",
-          "core_message": "尽管加拿大国内经济有复苏迹象，但美加利差与强劲美元主导了汇率走势，USD/CAD 处于关键阻力测试期。",
-          "trading_opportunity": "USD/CAD 突破前高顺势做多，或等待加央行政策转向信号建立波段 포지션.",
+          "angle": "商品货币狂欢：大宗商品走强与加拿大PPI跳水下的 CAD 交易策",
+          "hook": "加拿大PPI大跌，加元却逆势大涨创两周新高？幕后推手是谁？",
+          "core_message": "原油价格大涨强力支撑了加元（CAD）等商品货币，弥补了工业品价格下滑的利空。美加（USD/CAD）短线呈现明显的下行突破走势。",
+          "trading_opportunity": "做空 USD/CAD 或做多 CAD/JPY",
           "best_platforms": [
-            "xiaohongshu",
-            "youtube"
+            "zhihu",
+            "naver_blog"
           ],
-          "content_type": "图文",
-          "estimated_reach": "中等",
-          "compliance_notes": "使用合规词汇：'注册体验账户'、'存入资金'。"
+          "content_type": "深度",
+          "estimated_reach": "中等（适合商品货币交易爱好者）",
+          "compliance_notes": "提示商品货币受油价影响较大，严格设置止损。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
-        "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780"
+        "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
+        "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359"
       ]
     },
     {
       "id": 12,
       "importance": 6,
-      "market": "全球",
-      "event": "美债收益率曲线熊市陡峭化（Bear Steepening）与外汇交易实操指南",
+      "market": "韩国",
+      "event": "美CEO们开始向宠物寻求决策建议，硅谷与华尔街在极高压行情下的心理调适",
       "source_titles": [
-        "[뉴욕채권] 베어 스팁…美 소비 호조·기술주 강세에 플래트닝 되돌림",
-        "[뉴욕채권] 플래트닝 7일만에 멈춰…증시 부진에 단기물 강세 속 스팁"
+        "[월가 톡톡] 반려동물에게 조언 구하는 美 CEO들"
       ],
       "angles": [
         {
-          "angle": "进阶交易教学：什么是熊市陡峭化（Bear Steepening）？如何用来做外汇和黄金？",
-          "hook": "华尔街都在讨论收益率曲线 Steepening，看不懂这个数据你做外汇肯定踩坑！",
-          "core_message": "解读长短端国债收益率变化对外汇市场的传导机制，教会散户交易员通过收益率曲线预测美元及黄金方向。",
-          "trading_opportunity": "结合 10 年期美债收益率与 DXY / XAUUSD 的相关性进行跨资产对冲与趋势交易。",
+          "angle": "交易心理学：在极端过山车行情中，散户如何克服克服情绪化交易？",
+          "hook": "华尔街CEO压力大到要和宠物马商量决策？你的交易心态崩了吗？",
+          "core_message": "市场波动剧烈时，人性的恐惧与贪婪容易导致频繁追涨杀跌。建立系统化的交易纪律与执行止损，比盲目预测行情更为重要。",
+          "trading_opportunity": "建立风控纪律，先在 MC Prime 注册体验账户进行无风险模拟训练",
           "best_platforms": [
-            "zhihu",
-            "youtube",
-            "bilibili"
+            "xiaohongshu",
+            "instagram",
+            "naver_blog"
           ],
           "content_type": "科普",
-          "estimated_reach": "长期粘性高、专业度口碑构建",
-          "compliance_notes": "纯教学干货，严禁出现'稳赚'等违规引导，结尾轻度提示在 Prime 体验账户中验证理论。"
+          "estimated_reach": "中高（轻松有趣的话题，易于社交媒体传播）",
+          "compliance_notes": "符合合规指引，使用'注册体验账户'引导，无任何敏感词。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449991",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4449775"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450144"
       ]
     }
   ]
