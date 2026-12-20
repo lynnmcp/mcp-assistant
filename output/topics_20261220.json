@@ -1,0 +1,266 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "美联储偏鹰立场推升美指，压制金价与离岸人民币，散户聚焦跨资产套利与回调寻找逢低布局机会。",
+    "kr": "미 연준의 매파적 스탠스와 달러 강세로 환율 변동성이 확대되며, 연말 위험자산 선호 속 개미 투자자들의 CFD 종목 다변화 관심 고조.",
+    "global": "美联储相对主要央行表现更为鹰派，驱动美洲时段美元与美股同步走高，黄金承压大跌，原油高位喘息。"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 9,
+      "market": "全球",
+      "event": "美联储成最鹰派央行，推动美元强劲反弹",
+      "source_titles": [
+        "[뉴욕환시] 달러, '연준이 가장 매파' 인식에 강세…기술주 랠리 가세"
+      ],
+      "angles": [
+        {
+          "angle": "央行政策分歧下的外汇套利逻辑",
+          "hook": "为什么全球央行都在降息，只有美联储让美指再度挺拔？",
+          "core_message": "美联储政策立场相比欧洲与日本央行更具韧性，利差优势维持了美洲时段美元的虹吸效应。",
+          "trading_opportunity": "关注 USD/JPY 回调企稳后的顺势买入信号及 EUR/USD 逢高做空机会",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高互动、高专业认可度",
+          "compliance_notes": "严禁承诺收益，提及汇率波动风险，使用'灵活杠杆'替代高杠杆表述。"
+        },
+        {
+          "angle": "强美元周期下的主要货币对短线实操策略",
+          "hook": "美元大涨日，外汇交易员如何捕获 USD/JPY 与 GBP/USD 的日内波幅？",
+          "core_message": "通过突破交易法与均线回归策略，配合合理仓位管理，捕捉强美元环境下的外汇短线趋势。",
+          "trading_opportunity": "利用美盘开盘突破点位，结合 ATR 指标锁定外汇货币对止盈止损",
+          "best_platforms": [
+            "douyin",
+            "instagram",
+            "youtube_shorts"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高播放量、适合引流至体验账户",
+          "compliance_notes": "需在视频下方提示：差价合约（CFD）属于高风险杠杆产品，仅建议注册体验账户进行模拟练习。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450447"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 8,
+      "market": "全球",
+      "event": "美股三大指数连续三日上涨，圣诞拉力效应显现",
+      "source_titles": [
+        "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
+        "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑"
+      ],
+      "angles": [
+        {
+          "angle": "板块轮动下的指数 CFD 交易策略：从半导体到防守型股票",
+          "hook": "美光业绩指引谨慎导致芯片股暂停涨势，美股指数为何还能连涨三天？",
+          "core_message": "AI 不确定性消退后，抄底资金扩散至非科技板块，指数呈现健康轮动形态。",
+          "trading_opportunity": "通过标普 500 (US500) 与道琼斯 (US30) CFD 进行多头组合配置",
+          "best_platforms": [
+            "zhihu",
+            "redbook",
+            "naver_blog"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "吸引股指交易爱好者",
+          "compliance_notes": "不得出现'稳赚'或'保本'字样，强调股票指数 CFD 随市场波动的本金亏损风险。"
+        },
+        {
+          "angle": "散户如何顺应美股“圣诞拉力”（Santa Claus Rally）",
+          "hook": "年终将至，美股“圣诞行情”真的每年都有吗？散户该如何参与？",
+          "core_message": "历史数据显示 12 月底市场具备季节性偏多倾向，但需警惕假期前流动性变薄带来的假突破。",
+          "trading_opportunity": "分批小仓位建立美股指数 CFD 多头，锁定右侧交易机会",
+          "best_platforms": [
+            "youtube",
+            "douyin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高热度破圈话题",
+          "compliance_notes": "需注明过往业绩不代表未来表现，引导用户先通过模拟盘验证策略。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450449",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450418"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 9,
+      "market": "全球",
+      "event": "美元强劲反弹引发国际金价单日重挫 1.9%",
+      "source_titles": [
+        "[뉴욕 금가격] '퐁당퐁당' 장세…달러 반등에 1.9% 하락"
+      ],
+      "angles": [
+        {
+          "angle": "黄金 (XAUUSD) 暴跌 1.9%：技术性回调还是大趋势反转？",
+          "hook": "金价单日跌超 70 美元！现货黄金突破关键支撑后，该抄底还是追空？",
+          "core_message": "强美元压制贵金属收益率，但避险属性与央行购金需求依旧为黄金提供中长期支撑。",
+          "trading_opportunity": "关注 XAUUSD 在 3650 美元支撑区域的复苏信号，利用动态止损控制风险",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "极高关注度，黄金为中韩散户最热衷品种",
+          "compliance_notes": "禁止使用'无风险抄底'表述，强调贵金属市场高波动性及存入资金的风控原则。"
+        },
+        {
+          "angle": "黄金与美元指数负相关性在短线 CFD 中的应用",
+          "hook": "看懂美元指数 DXY，就能看懂黄金 XAUUSD 的走势？",
+          "core_message": "掌握负相关联动模型，有助于在美元强劲反弹日提前规避黄金多头风险或执行日内空头策略。",
+          "trading_opportunity": "监控 DXY 突破关键阻力时同步做空 XAUUSD 的对冲套利",
+          "best_platforms": [
+            "instagram",
+            "redbook",
+            "youtube_shorts"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高转发与收藏率",
+          "compliance_notes": "合规提醒：提示对冲策略并非无风险，仍受滑点及利差成本影响。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450406"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 7,
+      "market": "全球",
+      "event": "原油连续暴涨后高位震荡喘息，WTI 微跌 0.32%",
+      "source_titles": [
+        "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓"
+      ],
+      "angles": [
+        {
+          "angle": "WTI 与 Brent 原油高位整固期的区间交易法则",
+          "hook": "WTI 守住 81 美元、Brent 破 90 美元后，油价涨势暂停意味着什么？",
+          "core_message": "油价在连续急涨后进入指标修正期，供给端地缘因素与需求端复苏预期交织，呈窄幅震荡。",
+          "trading_opportunity": "在 WTI 80.5-82.0 美元区间进行高抛低吸的区间 CFD 交易",
+          "best_platforms": [
+            "zhihu",
+            "naver_blog"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中等偏上，吸引商品交易员",
+          "compliance_notes": "提及大宗商品杠杆交易风险，建议使用灵活杠杆降低爆仓风险。"
+        },
+        {
+          "angle": "商品 CFD 交易误区：为什么暴跌/暴涨后不要盲目追单？",
+          "hook": "油价暴涨两天后进场就挨打？教你避开追涨杀跌的心理陷阱。",
+          "core_message": "解析动量衰减与获利盘结算的阶段性特征，建立严谨的入场与出场交易纪律。",
+          "trading_opportunity": "等待回调回踩支撑线确认后再重新建仓",
+          "best_platforms": [
+            "douyin",
+            "redbook"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高共鸣度，有助于建立品牌专业信任",
+          "compliance_notes": "避免出现承诺盈利话术，侧重交易心理与风控教学。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450433"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 7,
+      "market": "全球",
+      "event": "美债收益率曲线熊市平坦化，假期前市场流动性趋紧",
+      "source_titles": [
+        "[뉴욕채권] 증시 사흘째 상승에 베어 플랫…변동은 제한적"
+      ],
+      "angles": [
+        {
+          "angle": "解密“熊市平坦化”（Bear Flattening）：对外汇市场的深层信号",
+          "hook": "美债短端收益率走高，债券市场在向外汇交易员释放什么警告？",
+          "core_message": "短端利率上升反映市场对美联储维持高利率的预期，推高美债吸引力并间接支撑美元。",
+          "trading_opportunity": "结合美债收益率走向评估非美货币对（EUR/USD, AUD/USD）的下行压力",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "硬核交易员人群，提高品牌专业度",
+          "compliance_notes": "严禁推荐具体保本理财产品，仅作宏观分析与 CFD 工具科普。"
+        },
+        {
+          "angle": "假期前夕外汇与 CFD 交易防坑指南：应对薄弱流动性",
+          "hook": "圣诞假期临近，为什么交易员最怕“清淡市场里的突然暴雷”？",
+          "core_message": "假期前机构资金离场导致流动性降低，点差可能放大且容易出现异常滑点。",
+          "trading_opportunity": "适当降低持仓规模，调整止损宽度，优先选择 CySEC/FSA 监管券商保障资金安全",
+          "best_platforms": [
+            "redbook",
+            "instagram",
+            "youtube_shorts"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高实用价值，增强客户粘性",
+          "compliance_notes": "品牌引流保持克制，可引导用户'注册体验账户测试假期点差'。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450442"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 8,
+      "market": "韩国",
+      "event": "美元走强加剧韩元贬值压力，跨资产联动引发韩国散户关注",
+      "source_titles": [
+        "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
+        "[뉴욕환시] 달러, '연준이 가장 매파' 인식에 강세…기술주 랠리 가세"
+      ],
+      "angles": [
+        {
+          "angle": "강달러 기조 속 USD/KRW 변동성 대응: 서학개미를 위한 CFD 헤징 전략",
+          "hook": "달러 환율과 미 증시가 동시에 오를 때, 내 해외 주식 포트폴리오는 안전할까?",
+          "core_message": "美元强势反弹背景下，利用外汇与指数 CFD 避险工具可以有效规避单向汇率与股市回调风险。",
+          "trading_opportunity": "利用 USD/KRW 联动关系在 FX 账户中建立对冲头寸",
+          "best_platforms": [
+            "naver_blog",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "精准覆盖韩国海外股票投资人群",
+          "compliance_notes": "遵守 CySEC/FSA/FSC 监管合规要求，替换'高杠杆'为'가변 레버리지(灵活杠杆)'，禁用'원금 보장(保本)'。"
+        },
+        {
+          "angle": "美元、黄金、美股跨资产反向联动下的多品种配置",
+          "hook": "달러 상승, 금락, 주가 상승! 3대 자산 클래스로 배우는 연말 CFD 포트폴리오",
+          "core_message": "解析美元、黄金与股票指数间的资金流动路径，帮助散户通过单一 CFD 平台实现多资产一键配置。",
+          "trading_opportunity": "分散资金至不同相关性的 CFD 品种（如做多美股指数同时做空黄金）",
+          "best_platforms": [
+            "instagram",
+            "redbook"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "提升跨品种交易活跃度",
+          "compliance_notes": "引导语轻度化：'체험 계정을 등록하여 다자산 트레이딩을 경험해 보세요'（注册体验账户体验多资产交易）。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450449",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450447"
+      ]
+    }
+  ]
+}
