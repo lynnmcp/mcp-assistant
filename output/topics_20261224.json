@@ -1,0 +1,371 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "美中芯片战与稀土反制担忧交织，央行调控下人民币企稳，散户需警惕科技股与离岸人民币波动。",
+    "kr": "트럼프의 대중 반도체 규제 신중론에 증시·원화 심리 개선, 달러-원 1,330원대 연말 상단 테스트 지속.",
+    "global": "美11月Core PCE录得3.4%凸显通胀粘性，美联储鹰派预期支撑美元；原油因中东局势降温大跌3.6%，金价维持3600美元高位震荡。"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 10,
+      "market": "全球",
+      "event": "美国11月Core PCE同比上升3.4%符合预期，通胀粘性引发美联储维持高利率担忧，美元指数重拾涨势。",
+      "source_titles": [
+        "[뉴욕환시] 달러, 물가 압력·성장 호조에 강세…장중 상승폭 축소",
+        "US November core PCE price index 3.4% y/y vs 3.4% expected",
+        "U.S. dollar firms after hotter-than-expected inflation data"
+      ],
+      "angles": [
+        {
+          "angle": "宏观数据解读与主流货币对实操",
+          "hook": "通胀依旧顽固！美联储降息梦碎？11月PCE数据后欧元/美元、英镑/美元怎么操作？",
+          "core_message": "核心通胀率维持在3.4%，表明美国通胀下行停滞。美联储延续偏鹰派立场的可能性增大，支撑美元走强，压制非美货币。",
+          "trading_opportunity": "逢高做空 EUR/USD 或 GBP/USD，关注 1.0850 与 1.2600 支撑位的破位机会。",
+          "best_platforms": [
+            "zhihu",
+            "wechat",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光/高转化",
+          "compliance_notes": "严禁承诺具体盈利目标，强调外汇保证金交易的高风险性及止损必要性。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451135",
+        "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+        "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "全球",
+      "event": "特朗普表态“无意对伊朗采取即时行动”，地缘政治避险情绪迅速降温，WTI原油暴跌3.62%至81.29美元。",
+      "source_titles": [
+        "[뉴욕유가] '이란 관련 당장 계획 無' 트럼프 발언에 급락…WTI 3.6%↓"
+      ],
+      "angles": [
+        {
+          "angle": "地缘事件突发与原油CFD短线波段交易",
+          "hook": "特朗普一句话把油价砸下3.6%！原油CFD短线暴跌后，反弹还是继续探底？",
+          "core_message": "政治风向标瞬间改变地缘溢价。在缺乏实际供应中断的前提下，原油受消息面主导极强，短线交易须紧跟特朗普政策表态与关键技术支撑位。",
+          "trading_opportunity": "WTI原油在80.00-80.50美元区间寻支撑，若跌破看至78.50；反弹阻力关注83.00美元。适合超短线CFD波段操作。",
+          "best_platforms": [
+            "douyin",
+            "youtube",
+            "xiaohongshu"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "极高互动/冲榜热门",
+          "compliance_notes": "禁止使用“稳赚抄底”表述，使用“灵活杠杆”代替“高杠杆”，提示原油高波动风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        ""
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 9,
+      "market": "中国",
+      "event": "美中芯片出口限制博弈加剧，特朗普对过严法案持保留态度，中国考虑实施稀土出口管制以作反制。",
+      "source_titles": [
+        "[뉴욕증시] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑",
+        "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+        "China weighs rare earth export curbs as US-China chip war threatens to escalate"
+      ],
+      "angles": [
+        {
+          "angle": "地缘科技战下的股指（美股/港股）与离岸人民币（CNH）联动分析",
+          "hook": "中美芯片稀土博弈再升级！纳斯达克与离岸人民币（USD/CNH）如何双向对冲风险？",
+          "core_message": "美中芯片贸易休战延期与稀土反制预期交织，科技股（如美股半导体板块）出现快速震荡，离岸人民币汇率波动加大。",
+          "trading_opportunity": "关注纳斯达克100指数（US100）回调补涨机会，配合USD/CNH逢高做空或做多波动率策略。",
+          "best_platforms": [
+            "zhihu",
+            "wechat"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "专业散户关注度高",
+          "compliance_notes": "避免涉及敏感政治意识形态引导，纯从金融市场与资产价格传导逻辑进行分析。"
+        }
+      ],
+      "sensitive": true,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451117",
+        "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
+        "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 8,
+      "market": "全球",
+      "event": "日元贬值困局持续，即使日央行升息且服务业PPI维持3.7%，美元/日元仍居于161.80高位，加息提振汇率公式失效。",
+      "source_titles": [
+        "[한창헌의 단상] 엔화의 굴욕, 원화는 안전한가",
+        "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up"
+      ],
+      "angles": [
+        {
+          "angle": "日元进退两难：为什么加息了日元还在跌？韩元与非美货币警钟",
+          "hook": "越加息越贬值？USD/JPY冲破161.8！日元“屈辱”给亚洲散户交易者带来了什么启示？",
+          "core_message": "美日利差依然巨大，套利交易（Carry Trade）平仓动力不足，仅靠小幅加息无法扭转日元劣势。这极大地冲击了传统“加息=本币升值”的教科书逻辑。",
+          "trading_opportunity": "USD/JPY回踩160.80做多，目标162.50；或在日央行突发干预时捕捉极短线回调空间。",
+          "best_platforms": [
+            "youtube",
+            "naver_blog",
+            "zhihu"
+          ],
+          "content_type": "科普/深度",
+          "estimated_reach": "中高长尾流量",
+          "compliance_notes": "提示套利交易砸盘与日本央行口头干预（Jawboning）造成的剧烈断层风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451027",
+        "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 8,
+      "market": "韩国",
+      "event": "韩元随半导体股票情绪起伏，美元/韩元维持在1,330韩元区间震荡，年终市场成交清淡但上行压力犹存。",
+      "source_titles": [
+        "[신윤우의 외환분석] 올해 산타는 트럼프…원화도 웃을까",
+        "[신윤우의 외환분석] 연말 길잡이는 '반도체'"
+      ],
+      "angles": [
+        {
+          "angle": "韩国散户专项：半导体股票情绪与美元/韩元（USD/KRW）联动实战",
+          "hook": "삼성전자·SK하이닉스 움직이면 원화도 춤춘다? 연말 달러-원 1,330원대 공략법!",
+          "core_message": "연말 장세 속 KOSPI 반도체주 투자심리가 달러-원 환율의 핵심 변수로 작용. 외국인 수급과 대외 악재 완화가 원화 강세 전환의 key.",
+          "trading_opportunity": "1,328-1,335원 박스권 매매 전략. KOSPI 반도체 반등 시 달러-원 매도(Short) 관점 유효.",
+          "best_platforms": [
+            "naver_blog",
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "图文/短视频",
+          "estimated_reach": "韩国本地散户高转化",
+          "compliance_notes": "한국 금융소비자보호법(FCA) 준수. '원금 보장' 표현 금지, '체험 계좌 등록' 권유로 리드 유도."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451177",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450963"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 8,
+      "market": "全球",
+      "event": "国际金价在美联储紧缩预期与油价暴跌交织下盘整于3,607美元/盎司，盘中触及1个月低位后获得买盘支撑。",
+      "source_titles": [
+        "[뉴욕 금가격] 유가 급락 속 0.3%↑…한때 1개월來 최저",
+        "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated"
+      ],
+      "angles": [
+        {
+          "angle": "黄金CFD高位震荡下的关键支撑位与避险对冲逻辑",
+          "hook": "金价曾跌至1个月新低，3600美元关口能否撑住？年末黄金CFD操作全解析！",
+          "core_message": "通胀粘性带来的美联储紧缩预期限制了黄金涨势，但地缘不确定性与央行购金需求在3580-3600美元区间提供了强力支撑。",
+          "trading_opportunity": "XAU/USD 在 3590-3600 美元区间寻找买入机会，止损设于 3575，短线目标看 3630 美元。",
+          "best_platforms": [
+            "xiaohongshu",
+            "douyin",
+            "wechat"
+          ],
+          "content_type": "图文/短视频",
+          "estimated_reach": "极高受众参与度",
+          "compliance_notes": "严禁使用“保本避险资产”、“无风险买入”等违规用词。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451114",
+        ""
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "OpenAI面临高达900亿美元的算力账单压力，或被迫提前推进IPO，引发市场对人工智能泡沫与流动性抽干的担忧。",
+      "source_titles": [
+        "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?"
+      ],
+      "angles": [
+        {
+          "angle": "AI概念狂欢背后的资本困局与科技股指数（US100）做空/对冲机会",
+          "hook": "烧光900亿美元！OpenAI被逼提速IPO？AI巨头吞噬资金，美股科技股要“消化不良”了？",
+          "core_message": "AI基础设施的高昂成本正逼迫未盈利巨头提前上市变现，如果资本市场承接力不足，可能引发科技股估值重估与回调。",
+          "trading_opportunity": "利用指数CFD对冲科技股持仓，关注纳斯达克指数（US100）在历史高位的阻力，逢高布局阶段性回撤空单。",
+          "best_platforms": [
+            "zhihu",
+            "wechat",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高质量投资者转化",
+          "compliance_notes": "明确声明不构成具体股票推荐，仅分析大盘指数及CFD衍生品对冲方案。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 7,
+      "market": "全球",
+      "event": "美国11月新屋销售暴跌11.1%至56.2万套（远低于预期的65.0万），住房建设商如Lennar股价重挫，高利率对消费端侵蚀显现。",
+      "source_titles": [
+        "US November new home sales 562K vs 650K expected"
+      ],
+      "angles": [
+        {
+          "angle": "领先指标信号：美国地产降温如何反噬美联储政策与美元走势",
+          "hook": "暴跌11.1%！美国新屋销售大崩塌，高利率终于砸烂了地产狂欢？",
+          "core_message": "新屋销售作为实体经济领先指标骤降，预示着高利率政策对居民消费和地产投资的滞后压制开始集中显现，中期利空美元。",
+          "trading_opportunity": "中期可关注美元指数（DXY）反弹见顶信号，逢高布局美元兑主要非美货币（如AUD/USD）的做多机会。",
+          "best_platforms": [
+            "zhihu",
+            "wechat"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中等/偏专业分析",
+          "compliance_notes": "严格遵循宏观分析框架，强调市场数据的滞后性与交易风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 7,
+      "market": "全球",
+      "event": "美国11月耐用品订单环比下降1.6%（大幅低于预期的-0.6%），但首次申领失业金人数降至18.1万，制造与劳动力市场出现分化。",
+      "source_titles": [
+        "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+        "US Initial jobless claims 181K vs 190K estimate"
+      ],
+      "angles": [
+        {
+          "angle": "宏观矛盾数据下的散户避坑指南：冰火两重天的美国经济",
+          "hook": "耐用品订单暴跌，失业人数却维持低位！矛盾的美国经济数据该听谁的？",
+          "core_message": "制造端陷入萎缩与劳动力市场偏紧并存，加大美联储政策难度，市场在“滞胀”与“软着陆”预期间剧烈摇摆，短线震荡加剧。",
+          "trading_opportunity": "避免在数据发布瞬间盲目追单，建议采用挂单（Pending Order）或突破确认策略交易美元/加元（USD/CAD）与美制指数。",
+          "best_platforms": [
+            "douyin",
+            "xiaohongshu",
+            "youtube"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高/适合入门散户",
+          "compliance_notes": "将“开户”表述替换为“注册体验账户”，引导用户在无风险模拟盘中测试挂单策略。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+        "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "全球",
+      "event": "华尔街研究机构通过追踪圣诞树销售量评估美国家庭消费能力，今年约73%商家预计销售持平或下降，凸显消费疲态。",
+      "source_titles": [
+        "[월가 톡톡] 크리스마스트리 판매 주목하는 월가"
+      ],
+      "angles": [
+        {
+          "angle": "有趣的新奇金融科普：华尔街非传统经济指标（圣诞树/巨无霸指数）",
+          "hook": "圣诞树卖不动了？华尔街顶尖交易员居然靠“卖树”预测美股和零售数据！",
+          "core_message": "除了非农和CPI，华尔街经常使用非官方实物数据（如圣诞树销量、垃圾运送量）提前预判消费数据，帮助交易者建立多维度观察视角。",
+          "trading_opportunity": "通过替代指标预判美国零售销售数据（Retail Sales），提前布局美股零售板块及USD相关货币对。",
+          "best_platforms": [
+            "xiaohongshu",
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "科普/图文",
+          "estimated_reach": "极高泛传播/吸引新手",
+          "compliance_notes": "趣味科普内容，轻度引流，结尾提示“在MC Prime注册体验账户探寻更多全球市场交易机会”。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451065"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 6,
+      "market": "韩国",
+      "event": "首尔外汇市场回顾第一代外汇交易员的传授经验，强调过去不同时间段交易量比重图表在交易决策中的核心作用。",
+      "source_titles": [
+        "[현장에서] '1세대 외환딜러'가 시장에 남긴 것"
+      ],
+      "angles": [
+        {
+          "angle": "交易员成长与干货教学：机构外汇交易员如何通过“时间-成交量分布”提炼交易优势",
+          "hook": "1세대 외환 딜러가 신입에게 가장 먼저 보여준 단 한 장의 차트! Volume Profile 활용법",
+          "core_message": "프로 트레이더는 단순 지표보다 시간대별 거래량(Volume Profile)과 유동성집중 구간을 본다. 개인 투자자도 기관의 장 마감/개장 유동성을 이해해야 승률 상승.",
+          "trading_opportunity": "FX major currency pairs(EUR/USD, USD/JPY)의 런던/뉴욕 세션 교차 시간대(Overlap) 변동성 활용 매매법.",
+          "best_platforms": [
+            "naver_blog",
+            "youtube"
+          ],
+          "content_type": "深度/科普",
+          "estimated_reach": "高粘性/中度转化",
+          "compliance_notes": "교육 목적의 콘텐츠임을 명시. '무위험 수익' 등 표현 엄금, '체험 계좌'를 통한 차트 연습 권장."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451174"
+      ]
+    },
+    {
+      "id": 12,
+      "importance": 6,
+      "market": "全球",
+      "event": "德意志资产管理韩国代表强调传统的股票/债券/地产划分已过时，多资产整合投资组合（TPA）成为全球机构投资者的新趋势。",
+      "source_titles": [
+        "[인터뷰] 도이치운용 대표 &quot;주식·채권·부동산 구분은 옛날식…TPA가 미래&quot;"
+      ],
+      "angles": [
+        {
+          "angle": "个人交易者资金管理与跨资产CFD组合对冲（TPA理念）",
+          "hook": "只做外汇或美股你就输了！华尔街机构都在用的TPA（整合资产组合）如何帮散户抗击通胀？",
+          "core_message": "不要将资产孤立看待。通过CFD在一个平台上同时配置外汇、黄金、原油和股指，利用负相关性降低整体账户最大回撤（MDD）。",
+          "trading_opportunity": "构建“做多黄金+做空原油+做多美元”的跨市场对冲组合，降低单边行情爆仓风险。",
+          "best_platforms": [
+            "zhihu",
+            "wechat",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高客单价/成熟交易者",
+          "compliance_notes": "使用“存入资金”代替“入金”，严禁保证组合收益率，强调对冲交易依然存在杠杆风险。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4450966"
+      ]
+    }
+  ]
+}
