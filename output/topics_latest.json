@@ -1,354 +1,157 @@
 {
   "date": "2026-08-17",
   "market_summary": {
-    "cn": "美中芯片出口限制与贸易休战消息交织，离岸人民币与美元指数呈现短线震荡波动。",
-    "kr": "圣诞拉力首日美股上涨但半导体承压，韩元及亚洲货币受美中科技摩擦情绪影响。",
-    "global": "美中贸易休战延续与芯片禁令引发多空博弈，黄金突破新高，原油因伊朗局势缓和走低。"
+    "cn": "美联储与日本央行政策路径分化加剧，美日（USD/JPY）长期预测与套息交易解挂风险成为中国散户交易者最关注的核心焦点。",
+    "kr": "KIC 본사 전북 이전 논란 속 해외 금융 거점 유지 및 해외 자산 배분 전략이 한국 외환·원화(USD/KRW) 리테일 시장의 이목을 끌고 있습니다.",
+    "global": "花旗银行发布2027年USD/JPY长期汇率预测，美日利差演变与美联储降息预期驱动外汇市场主要波幅。"
   },
   "topics": [
     {
       "id": 1,
       "importance": 9,
-      "market": "中国",
-      "event": "美国签署针对中国半导体出口限制法案，美中科技博弈再度升级引发离岸人民币波动",
+      "market": "全球",
+      "event": "花旗发布2027年USD/JPY长期汇率展望，聚焦利率差驱动因子与日元目标价",
       "source_titles": [
-        "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조",
-        "Chinese yuan weakens as U.S. chip restrictions spur trade war fears"
+        "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets"
       ],
       "angles": [
         {
-          "angle": "贸易战复燃预期下的离岸人民币(USD/CNH)波段交易策略",
-          "hook": "芯片禁令又来？离岸人民币关键关口震荡，散户如何捕捉跨宵波段？",
-          "core_message": "地缘科技摩擦加剧会提升外汇市场避险情绪，人民币短线承压，但跨国贸易休战延期又提供底部支撑，呈现宽幅震荡模式。",
-          "trading_opportunity": "关注 USD/CNH 阻力位的短线做空与支撑位的反弹机会，结合灵活杠杆控制隔夜仓位风险。",
+          "angle": "花旗预测2027年USD/JPY走向：日元长线抄底还是顺势做空？",
+          "hook": "美联储要降息、日央行想加息，美日汇率真的会在2027年前迎来大拐点吗？",
+          "core_message": "解析花旗长期汇率预测逻辑，强调美日利差变化对USD/JPY中长期趋势的决定性作用。",
+          "trading_opportunity": "关注USD/JPY在美联储议息会议前的波段做空或回调逢低做多机会，利用波幅进行双向CFD交易。",
           "best_platforms": [
             "zhihu",
-            "douyin"
+            "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高曝光（匹配大中华区交易者对地缘政治热点的关注）",
-          "compliance_notes": "禁止承诺任何具体收益率，使用“注册体验账户”代替“开户”，严禁使用“稳赚/无风险”字眼。"
+          "estimated_reach": "高曝光/高互动",
+          "compliance_notes": "严禁承诺具体收益率，需强调外汇市场中长期预测存在高度不确定性。"
+        },
+        {
+          "angle": "美日利差决战：美联储降息 vs 日央行加息，散户如何捕捉波段交易？",
+          "hook": "央行政策打架，日元单边行情结束！散户如何抓取日内100点以上的波动？",
+          "core_message": "拆解美联储与日本央行政策分歧点，指导散户如何在基本面数据发布前后做事件驱动交易。",
+          "trading_opportunity": "在非农（NFP）与日本CPI数据公布窗口，做空/做多USD/JPY短线波动。",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高传播/爆款潜力",
+          "compliance_notes": "使用“灵活杠杆”描述，不得使用“高杠杆爆赚”等诱导性词汇。"
+        },
+        {
+          "angle": "套息交易（Carry Trade）清算危机重演？USD/JPY关键支撑位与风控",
+          "hook": "还记得之前日元套息交易清算引发的全球暴跌吗？花旗预测透露了哪些隐患？",
+          "core_message": "警惕日元升值引发的全球流动性紧缩风险，教育散户建立严格的止损机制。",
+          "trading_opportunity": "当日元剧烈升值时，逢高建立美日空单对冲，或交易交叉盘（如EUR/JPY、GBP/JPY）。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中高互动/专业留存",
+          "compliance_notes": "避免出现“无风险对冲”表述，必须明确提示对冲交易依然存在市场风险。"
+        },
+        {
+          "angle": "日元剧烈波动下，散户如何用“灵活杠杆”与止损控制交易风险？",
+          "hook": "行情来临却惨遭爆仓？关键在于你是否掌握了仓位管理的黄金法则。",
+          "core_message": "通过USD/JPY实际案例，展示如何在离岸CFD平台使用灵活杠杆与动态止损工具保护本金。",
+          "trading_opportunity": "引导交易者注册体验账户，在无风险模拟环境中练习汇率剧烈波动时的风控操作。",
+          "best_platforms": [
+            "douyin",
+            "instagram",
+            "zhihu"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等/高转化",
+          "compliance_notes": "严格执行品牌合规：“开户”替换为“注册体验账户”，“入金”替换为“存入资金”，“高杠杆”替换为“灵活杠杆”。"
+        },
+        {
+          "angle": "韩国“日元西学蚂蚁”大军：FX保证金交易 vs 日元ETF收益对比",
+          "hook": "买日元ETF不如做FX保证金？韩国散户为什么越来越倾向于24小时CFD交易？",
+          "core_message": "对比传统日元现货/ETF与外汇CFD在交易时间、灵活杠杆及双向交易上的优势。",
+          "trading_opportunity": "针对韩国散户（서학개미）推广USD/JPY和JPY/KRW相关的CFD避险与交易工具。",
+          "best_platforms": [
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "韩国本地高转化",
+          "compliance_notes": "不得宣传CFD必定优于ETF，需客观列出双方风险与手续费成本。"
+        },
+        {
+          "angle": "复盘历史日元大行情：从美联储利率周期看USD/JPY的5年大循环",
+          "hook": "历史不会重复，但总是押着相同的韵脚。看懂利差周期，做明白的外汇交易者。",
+          "core_message": "从历史数据梳理USD/JPY在美联储降息周期中的走势规律，帮助交易者建立宏观视野。",
+          "trading_opportunity": "把握美日长期趋势拐点，部署中长线头寸策略。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "长尾稳定流量",
+          "compliance_notes": "强调历史表现不代表未来收益。"
         }
       ],
-      "sensitive": true,
+      "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318",
-        "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+        "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
       ]
     },
     {
       "id": 2,
-      "importance": 8,
-      "market": "全球",
-      "event": "美中贸易休战延期提振市场风险偏好，美元指数走弱",
-      "source_titles": [
-        "[뉴욕환시] 달러 약세…산타 랠리 속 美中 무역 휴전 연장에 위안 강세"
-      ],
-      "angles": [
-        {
-          "angle": "美元弱势格局下非美货币（EUR/USD、GBP/USD）的顺势交易逻辑",
-          "hook": "圣诞拉力打响，美元走软！非美货币多头机会来了吗？",
-          "core_message": "风险偏好回升导致资金从安全资产美元流出，非美货币普遍迎来喘息空间。",
-          "trading_opportunity": "突破回调做多 EUR/USD 或 GBP/USD，设置严密止损应对假期低流动性拉升。",
-          "best_platforms": [
-            "youtube",
-            "instagram"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中高互动",
-          "compliance_notes": "强调风险管理，提及“存入资金”需谨慎，提示流动性变化可能带来的滑点风险。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451317"
-      ]
-    },
-    {
-      "id": 3,
-      "importance": 9,
-      "market": "全球",
-      "event": "国际金价持续走高升至 3,640 美元关口上方，避险与降息预期双轮驱动",
-      "source_titles": [
-        "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑"
-      ],
-      "angles": [
-        {
-          "angle": "黄金(XAU/USD)突破历史高位后的技术面布局与追多风险控制",
-          "hook": "黄金破 3640 美元大关！现在追高是送钱还是吃肉？",
-          "core_message": "金价在油价下跌与地缘隐忧中保持坚挺，多头趋势明确但需防范高位假突破风险。",
-          "trading_opportunity": "利用追踪止损（Trailing Stop）参与黄金多头，避免重仓博弈。",
-          "best_platforms": [
-            "zhihu",
-            "youtube",
-            "douyin"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "极高（黄金为散户最关注的高波动品种）",
-          "compliance_notes": "严禁使用“保本/包赚”，提及杠杆时必须加上“灵活杠杆伴随相应风险”。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451305"
-      ]
-    },
-    {
-      "id": 4,
-      "importance": 7,
-      "market": "全球",
-      "event": "国际原油(WTI)因特朗普对伊朗局势表态趋向谨慎而小幅回落至 80.9 美元",
-      "source_titles": [
-        "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓"
-      ],
-      "angles": [
-        {
-          "angle": "地缘政治情绪退潮，原油(WTI)80 美元关口攻防战",
-          "hook": "伊朗局势警报暂缓，原油跌破81美元，大宗商品空头机会出现？",
-          "core_message": "特朗普对地缘冲突的审慎态度削弱了原油的溢价风险，短期内走势取决于实际供需平衡与OPEC+政策。",
-          "trading_opportunity": "逢高布局 WTI 短线空单，关注 80.00 整数关口强支撑。",
-          "best_platforms": [
-            "zhihu",
-            "youtube"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "中等",
-          "compliance_notes": "避开敏感政治攻击表述，纯粹从市场行情与商品特征角度分析。"
-        }
-      ],
-      "sensitive": true,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304"
-      ]
-    },
-    {
-      "id": 5,
-      "importance": 7,
-      "market": "全球",
-      "event": "美债收益率曲线陡峭化（Curve Steepening），假期前行情趋于谨慎",
-      "source_titles": [
-        "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임"
-      ],
-      "angles": [
-        {
-          "angle": "什么是“收益率曲线陡峭化”？它如何影响外汇市场的利差交易？",
-          "hook": "美债收益率变陡了！这竟然能预测汇市下一个大动作？",
-          "core_message": "长短端国债收益率利差扩大反映了市场对未来通胀及经济增长的预期调整，利差变化是驱动 USD/JPY 等货币对的核心动力。",
-          "trading_opportunity": "关注美日(USD/JPY)与美债收益率的联动回撤做多机会。",
-          "best_platforms": [
-            "zhihu",
-            "youtube"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "偏向专业散户与中阶交易者",
-          "compliance_notes": "合规提示：内容仅作知识科普，不构成投资建议。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451306"
-      ]
-    },
-    {
-      "id": 6,
-      "importance": 8,
-      "market": "韩国",
-      "event": "美中科技战升级影响韩国半导体出口预期，韩元(USD/KRW)承压震荡",
-      "source_titles": [
-        "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조"
-      ],
-      "angles": [
-        {
-          "angle": "美中半导体争端下，韩国散户如何交易 USD/KRW 与 KOSPI 联动？",
-          "hook": "미·중 반도체 전쟁 재발? 환율과 국장 변동성 속 트레이딩 전략!",
-          "core_message": "韩国经济高度依赖半导体出口，美中限制法案加剧了三星与海力士的不确定性，韩元受地缘波及短线看空压力增加。",
-          "trading_opportunity": "逢低做多 USD/KRW 或利用 CFD 工具对冲韩国股票头寸。",
-          "best_platforms": [
-            "youtube",
-            "naver_blog",
-            "instagram"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "韩国本地市场高曝光",
-          "compliance_notes": "韩国市场严格禁止“원금보장”(保本)、“무위험”(无风险)等表述。引导使用体验账户。"
-        }
-      ],
-      "sensitive": true,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318"
-      ]
-    },
-    {
-      "id": 7,
-      "importance": 6,
-      "market": "全球",
-      "event": "年末“圣诞拉力”（Santa Claus Rally）期间流动性下降与点差扩大提醒",
-      "source_titles": [
-        "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임"
-      ],
-      "angles": [
-        {
-          "angle": "假期交易避坑指南：如何应对假期前后清淡流动性与异常点差",
-          "hook": "圣诞假期做交易？小心“薄弱流动性”吞干你的利润！",
-          "core_message": "假期期间机构交易员离场会导致市场流动性急剧下降，极易出现无预警闪崩或点差拉大。",
-          "trading_opportunity": "建议适当降低灵活杠杆，提前设置好止盈止损，或暂停隔夜持仓。",
-          "best_platforms": [
-            "douyin",
-            "instagram"
-          ],
-          "content_type": "短视频",
-          "estimated_reach": "高（交易者普遍关注的风控实用干货）",
-          "compliance_notes": "强调风险控制，避免引导用户在低流动性期间盲目高频交易。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451306"
-      ]
-    },
-    {
-      "id": 8,
       "importance": 6,
       "market": "韩国",
-      "event": "韩国损害保险中介人考试合格率大增，金融避险及资产配置需求上升",
+      "event": "韩国国部基金(KIC) headquarters拟迁至全北，仍保留纽约、伦敦等全球顶级金融中心据点",
       "source_titles": [
-        "[보험사 이모저모] 보험중개사, 거세지는 '손해보험 쏠림' 흐름"
+        "[현장에서] 세계 금융중심지에 거점 둔 KIC, 본사는 전북으로"
       ],
       "angles": [
         {
-          "angle": "从保险中介热看韩国大众的风控意识：如何在 CFD 交易中建立“资产避难所”？",
-          "hook": "손해보험으로 쏠리는 관심, 내 금융 자산의 위험 관리는 어떻게?",
-          "core_message": "市场不确定性增加时，个人风险管理意识抬头。除了传统保险，在投资中利用对冲工具也是保护资产的关键。",
-          "trading_opportunity": "通过黄金与非美货币组合进行多资产对冲配置。",
+          "angle": "KIC在全球金融中心买什么？从主权基金布局看散户全球资产配置",
+          "hook": "韩国主权基金把办公室开遍纽约和东京，他们的投资组合给了散户什么启示？",
+          "core_message": "分析KIC等机构投资者在海外资产、外汇对冲及多元化投资上的策略，引导散户打破单一资产依赖。",
+          "trading_opportunity": "利用CFD一站式交易美股指数、外汇及大宗商品，实现跨市场资产组合平衡。",
           "best_platforms": [
-            "naver_blog",
-            "instagram"
+            "youtube",
+            "zhihu"
           ],
           "content_type": "科普",
-          "estimated_reach": "中等（借热点做泛金融教育）",
-          "compliance_notes": "不得混淆保险与衍生品交易的区别，明确 CFD 为高风险杠杆工具。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451346"
-      ]
-    },
-    {
-      "id": 9,
-      "importance": 8,
-      "market": "全球",
-      "event": "大宗商品分化：黄金连涨攻克新高 vs 原油震荡走低",
-      "source_titles": [
-        "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑",
-        "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓"
-      ],
-      "angles": [
+          "estimated_reach": "中等/建立专业度",
+          "compliance_notes": "不得暗示跟着机构买就能“稳赚”。"
+        },
         {
-          "angle": "金油比（Gold/Oil Ratio）再创新高，商品跨品种套利机会解析",
-          "hook": "黄金狂飙、原油下跌！“金油比”飙升背后隐藏着什么交易信号？",
-          "core_message": "金油比扩大往往预示着全球经济放缓风险与避险需求上升，是宏观对冲交易的重要指标。",
-          "trading_opportunity": "尝试“做多黄金+做空原油”的跨品种对冲策略组合。",
+          "angle": "韩国资金出海潮与韩원(USD/KRW)汇率波动：机构资金流向如何影响散户？",
+          "hook": "KIC与国民年金不断加大海外投资，韩元贬值压力下散户如何做外汇避险？",
+          "core_message": "解析韩国机构海外投资对USD/KRW及韩元流动性的影响，提升韩国散户的外汇避险意识。",
+          "trading_opportunity": "在USD/KRW高位波动时，利用离岸外汇工具进行韩元资产的风险对冲。",
           "best_platforms": [
-            "zhihu",
+            "instagram",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高（适合中高阶 CFD 交易者）",
-          "compliance_notes": "标注策略仅作学术探讨，交易需根据个人资本状况谨慎评估。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451305",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304"
-      ]
-    },
-    {
-      "id": 10,
-      "importance": 7,
-      "market": "中国",
-      "event": "美中科技摩擦加剧背景下，避险资产（黄金/瑞郎）对离岸人民币交易者的替代价值",
-      "source_titles": [
-        "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-        "[뉴욕 금가격] 유가 하락 속 이틀째 상승…0.7%↑"
-      ],
-      "angles": [
+          "estimated_reach": "韩国本地高关注",
+          "compliance_notes": "涉及韩国本国政策与机构动向，需保持中立客观立场。"
+        },
         {
-          "angle": "离岸人民币波动加大？搭配 USD/CHF 与黄金建构抗风险持仓",
-          "hook": "汇率波动睡不着觉？教你用避险“三剑客”稳固投资组合！",
-          "core_message": "科技禁令与贸易摩擦往往导致单边货币贬值压力，通过配置传统避险工具可平滑投资组合波动。",
-          "trading_opportunity": "买入黄金(XAU/USD)与瑞郎(USD/CHF)对冲人民币汇率单边下行风险。",
-          "best_platforms": [
-            "zhihu",
-            "douyin"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中高（满足华人散户资产防守需求）",
-          "compliance_notes": "使用“存入资金”代替“入金”，禁止保证任何投资回报率。"
-        }
-      ],
-      "sensitive": true,
-      "source_links": [
-        "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451305"
-      ]
-    },
-    {
-      "id": 11,
-      "importance": 6,
-      "market": "全球",
-      "event": "美联储及全球主要央行进入假期窗口期，技术面分析权重提升",
-      "source_titles": [
-        "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임"
-      ],
-      "angles": [
-        {
-          "angle": "当基本面消息归于平静：如何在无基本面催化剂时进行纯技术面交易？",
-          "hook": "无重磅数据发布？教你用支撑阻力位在低波动期稳健获利！",
-          "core_message": "假期清淡行情中，技术指标（如布林带、RSI）在区间震荡行情中的有效性更高。",
-          "trading_opportunity": "利用布林带上下轨进行区间高抛低吸，设定紧密止损。",
+          "angle": "地缘政治与机构搬迁背后：韩国散户如何应对本土金融市场的不确定性？",
+          "hook": "机构搬离首尔？面对本地市场政策变数，如何用离岸CFD寻求更广阔的全球机会？",
+          "core_message": "说明离岸交易平台（持有CySEC/FSA/FSC牌照）在多元资产配置和全球化交易中的合规性与灵活性。",
+          "trading_opportunity": "推广注册体验账户，让散户感受全球宏观资产（如黄金、原油、外汇）的无缝切换。",
           "best_platforms": [
             "youtube",
-            "douyin",
             "instagram"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "高（技术分析教学极受散户欢迎）",
-          "compliance_notes": "禁止宣传“技术分析能100%预测市场”或“包赚指标”。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451306"
-      ]
-    },
-    {
-      "id": 12,
-      "importance": 7,
-      "market": "全球",
-      "event": "离岸券商平台功能与风险管理工具科普（搭配假期高波动背景）",
-      "source_titles": [
-        "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조"
-      ],
-      "angles": [
-        {
-          "angle": "新手必看：地缘事件突发时，如何使用“止损单”与“灵活杠杆”保护体验账户？",
-          "hook": "突发黑天鹅也不怕！手把手教你配置离岸交易的风控安全网",
-          "core_message": "突发消息往往触发行情跳空，掌握正确的挂单设置与杠杆管理是长期生存的关键。",
-          "trading_opportunity": "在体验账户中练习追踪止损（Trailing Stop）与挂单（Pending Order）功能。",
-          "best_platforms": [
-            "youtube",
-            "naver_blog"
-          ],
           "content_type": "图文",
-          "estimated_reach": "中等（侧重品牌信任建立与工具科普）",
-          "compliance_notes": "严格遵循品牌合规要求：使用“注册体验账户”、“灵活杠杆”，避免硬广，结尾轻度引流。"
+          "estimated_reach": "中等转化",
+          "compliance_notes": "严格规避过度攻击本土政策，轻度提示离岸合规券商的账户体验。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451355"
       ]
     }
   ]
