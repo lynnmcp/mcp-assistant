@@ -1,157 +1,249 @@
 {
   "date": "2026-08-17",
   "market_summary": {
-    "cn": "美联储与日本央行政策路径分化加剧，美日（USD/JPY）长期预测与套息交易解挂风险成为中国散户交易者最关注的核心焦点。",
-    "kr": "KIC 본사 전북 이전 논란 속 해외 금융 거점 유지 및 해외 자산 배분 전략이 한국 외환·원화(USD/KRW) 리테일 시장의 이목을 끌고 있습니다.",
-    "global": "花旗银行发布2027年USD/JPY长期汇率预测，美日利差演变与美联储降息预期驱动外汇市场主要波幅。"
+    "cn": "美对华半导限制再升级触动华尔街信贷神经，避险情绪与科技股波动性同步上升。",
+    "kr": "연말 거래 냉각 속 달러-원 1,340원대 관망세 지속 및 국민연금 자산배분 개편 관심.",
+    "global": "日元贬至5个月新低，日本工矿业数据不及预期与央行加息立场交织引发汇市剧烈震荡。"
   },
   "topics": [
     {
       "id": 1,
       "importance": 9,
       "market": "全球",
-      "event": "花旗发布2027年USD/JPY长期汇率展望，聚焦利率差驱动因子与日元目标价",
+      "event": "日元触及5个月新低，日本11月工业产出不及预期且央行提示汇率贬值通胀风险",
       "source_titles": [
-        "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets"
+        "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+        "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
+        "Yen briefly hits 5-month low after BOJ policy signals"
       ],
+      "sensitive": false,
       "angles": [
         {
-          "angle": "花旗预测2027年USD/JPY走向：日元长线抄底还是顺势做空？",
-          "hook": "美联储要降息、日央行想加息，美日汇率真的会在2027年前迎来大拐点吗？",
-          "core_message": "解析花旗长期汇率预测逻辑，强调美日利差变化对USD/JPY中长期趋势的决定性作用。",
-          "trading_opportunity": "关注USD/JPY在美联储议息会议前的波段做空或回调逢低做多机会，利用波幅进行双向CFD交易。",
+          "angle": "USD/JPY 突破交易与日央行套息交易清算预期",
+          "hook": "日元跌至5个月新低！日央行政策信号频发，USD/JPY会否冲破关键阻力？",
+          "core_message": "日本经济数据弱于预期虽然限制了快速加息概率，但日央行对日元贬值引发通胀风险的警告正蓄积干预力量，汇价处于高波动区间。",
+          "trading_opportunity": "关注 USD/JPY 155-158 区域阻力位，利用灵活杠杆捕捉干预预期下的波段做空或顺势突破机会。",
+          "best_platforms": [
+            "douyin",
+            "youtube",
+            "zhihu"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高曝光，吸引高频外汇交易者",
+          "compliance_notes": "严禁承诺干预点位必赚，需提示外汇保证金交易的双向波动风险。"
+        },
+        {
+          "angle": "交叉盘套利：EUR/JPY 与 GBP/JPY 的波动率捕抓",
+          "hook": "除了美日，日元交叉盘正在酝酿更大的波幅！",
+          "core_message": "在日元基本面受阻与欧洲央行政策错位背景下，日元交叉盘的趋势延续性强于主货币对。",
+          "trading_opportunity": "通过交叉盘对冲美元指数波动风险，制定中短线多空搭配策略。",
+          "best_platforms": [
+            "zhihu",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中等，精准覆盖资深交易者",
+          "compliance_notes": "提示交叉盘点差与隔夜利息成本。"
+        }
+      ],
+      "source_links": [
+        "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+        "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
+        "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "全球",
+      "event": "美国签署新一轮对华芯片出口管制，华尔街担忧芯片质押融资与信贷链条风险",
+      "source_titles": [
+        "[뉴욕은 지금] 워싱턴의 칩 규제, 월가의 담보를 위협하다"
+      ],
+      "sensitive": true,
+      "angles": [
+        {
+          "angle": "芯片禁令背后的华尔街危机：当英伟达芯片不再是“黄金质押品”",
+          "hook": "华尔街用AI芯片做抵押融资？美国新禁令可能引爆信贷市场黑天鹅！",
+          "core_message": "地缘政治管制不仅影响科技巨头营收，更冲击海外二手数码资产变现能力，进而推升科技股信贷违约风险。",
+          "trading_opportunity": "看空美股科技股指数 CFD（如 NAS100）或做多避险资产（黄金/法币）。",
           "best_platforms": [
             "zhihu",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高曝光/高互动",
-          "compliance_notes": "严禁承诺具体收益率，需强调外汇市场中长期预测存在高度不确定性。"
+          "estimated_reach": "极高，易引发社交媒体广泛讨论",
+          "compliance_notes": "回避敏感政治言论，仅从金融资产抵押与科技股 CFD 风险角度展开。"
         },
         {
-          "angle": "美日利差决战：美联储降息 vs 日央行加息，散户如何捕捉波段交易？",
-          "hook": "央行政策打架，日元单边行情结束！散户如何抓取日内100点以上的波动？",
-          "core_message": "拆解美联储与日本央行政策分歧点，指导散户如何在基本面数据发布前后做事件驱动交易。",
-          "trading_opportunity": "在非农（NFP）与日本CPI数据公布窗口，做空/做多USD/JPY短线波动。",
+          "angle": "避险资产再升温：科技股调整期如何配置黄金与美元",
+          "hook": "科技股避险警报拉响，聪明资金开始向哪些资产转移？",
+          "core_message": "当供应链政策不确定性上升时，资金往往从高β科技股流向避险资产，形成阶段性资产轮动。",
+          "trading_opportunity": "使用注册体验账户测试 XAU/USD 与科技股 CFD 的相关性对冲策略。",
           "best_platforms": [
             "douyin",
             "instagram"
           ],
           "content_type": "短视频",
-          "estimated_reach": "高传播/爆款潜力",
-          "compliance_notes": "使用“灵活杠杆”描述，不得使用“高杠杆爆赚”等诱导性词汇。"
-        },
-        {
-          "angle": "套息交易（Carry Trade）清算危机重演？USD/JPY关键支撑位与风控",
-          "hook": "还记得之前日元套息交易清算引发的全球暴跌吗？花旗预测透露了哪些隐患？",
-          "core_message": "警惕日元升值引发的全球流动性紧缩风险，教育散户建立严格的止损机制。",
-          "trading_opportunity": "当日元剧烈升值时，逢高建立美日空单对冲，或交易交叉盘（如EUR/JPY、GBP/JPY）。",
-          "best_platforms": [
-            "zhihu",
-            "youtube"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "中高互动/专业留存",
-          "compliance_notes": "避免出现“无风险对冲”表述，必须明确提示对冲交易依然存在市场风险。"
-        },
-        {
-          "angle": "日元剧烈波动下，散户如何用“灵活杠杆”与止损控制交易风险？",
-          "hook": "行情来临却惨遭爆仓？关键在于你是否掌握了仓位管理的黄金法则。",
-          "core_message": "通过USD/JPY实际案例，展示如何在离岸CFD平台使用灵活杠杆与动态止损工具保护本金。",
-          "trading_opportunity": "引导交易者注册体验账户，在无风险模拟环境中练习汇率剧烈波动时的风控操作。",
-          "best_platforms": [
-            "douyin",
-            "instagram",
-            "zhihu"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中等/高转化",
-          "compliance_notes": "严格执行品牌合规：“开户”替换为“注册体验账户”，“入金”替换为“存入资金”，“高杠杆”替换为“灵活杠杆”。"
-        },
-        {
-          "angle": "韩国“日元西学蚂蚁”大军：FX保证金交易 vs 日元ETF收益对比",
-          "hook": "买日元ETF不如做FX保证金？韩国散户为什么越来越倾向于24小时CFD交易？",
-          "core_message": "对比传统日元现货/ETF与外汇CFD在交易时间、灵活杠杆及双向交易上的优势。",
-          "trading_opportunity": "针对韩国散户（서학개미）推广USD/JPY和JPY/KRW相关的CFD避险与交易工具。",
-          "best_platforms": [
-            "youtube",
-            "instagram"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "韩国本地高转化",
-          "compliance_notes": "不得宣传CFD必定优于ETF，需客观列出双方风险与手续费成本。"
-        },
-        {
-          "angle": "复盘历史日元大行情：从美联储利率周期看USD/JPY的5年大循环",
-          "hook": "历史不会重复，但总是押着相同的韵脚。看懂利差周期，做明白的外汇交易者。",
-          "core_message": "从历史数据梳理USD/JPY在美联储降息周期中的走势规律，帮助交易者建立宏观视野。",
-          "trading_opportunity": "把握美日长期趋势拐点，部署中长线头寸策略。",
-          "best_platforms": [
-            "zhihu",
-            "youtube"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "长尾稳定流量",
-          "compliance_notes": "强调历史表现不代表未来收益。"
+          "estimated_reach": "中高，适合吸引新手散户",
+          "compliance_notes": "使用“注册体验账户”代称开户，禁止提及无风险对冲。"
         }
       ],
-      "sensitive": false,
       "source_links": [
-        "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451413"
       ]
     },
     {
-      "id": 2,
-      "importance": 6,
+      "id": 3,
+      "importance": 8,
       "market": "韩国",
-      "event": "韩国国部基金(KIC) headquarters拟迁至全北，仍保留纽约、伦敦等全球顶级金融中心据点",
+      "event": "韩元汇率维持在 1,340 附近，年末流动性冰封与国债市场观望情绪浓厚",
       "source_titles": [
-        "[현장에서] 세계 금융중심지에 거점 둔 KIC, 본사는 전북으로"
+        "[노현우의 채권분석] 떠나는 자의 '북'과 팔지 않을 이유",
+        "[신윤우의 외환분석] 연말 한파에 환율도 '꽁꽁'"
       ],
+      "sensitive": false,
       "angles": [
         {
-          "angle": "KIC在全球金融中心买什么？从主权基金布局看散户全球资产配置",
-          "hook": "韩国主权基金把办公室开遍纽约和东京，他们的投资组合给了散户什么启示？",
-          "core_message": "分析KIC等机构投资者在海外资产、外汇对冲及多元化投资上的策略，引导散户打破单一资产依赖。",
-          "trading_opportunity": "利用CFD一站式交易美股指数、外汇及大宗商品，实现跨市场资产组合平衡。",
-          "best_platforms": [
-            "youtube",
-            "zhihu"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中等/建立专业度",
-          "compliance_notes": "不得暗示跟着机构买就能“稳赚”。"
-        },
-        {
-          "angle": "韩国资金出海潮与韩원(USD/KRW)汇率波动：机构资金流向如何影响散户？",
-          "hook": "KIC与国民年金不断加大海外投资，韩元贬值压力下散户如何做外汇避险？",
-          "core_message": "解析韩国机构海外投资对USD/KRW及韩元流动性的影响，提升韩国散户的外汇避险意识。",
-          "trading_opportunity": "在USD/KRW高位波动时，利用离岸外汇工具进行韩元资产的风险对冲。",
-          "best_platforms": [
-            "instagram",
-            "youtube"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "韩国本地高关注",
-          "compliance_notes": "涉及韩国本国政策与机构动向，需保持中立客观立场。"
-        },
-        {
-          "angle": "地缘政治与机构搬迁背后：韩国散户如何应对本土金融市场的不确定性？",
-          "hook": "机构搬离首尔？面对本地市场政策变数，如何用离岸CFD寻求更广阔的全球机会？",
-          "core_message": "说明离岸交易平台（持有CySEC/FSA/FSC牌照）在多元资产配置和全球化交易中的合规性与灵活性。",
-          "trading_opportunity": "推广注册体验账户，让散户感受全球宏观资产（如黄金、原油、外汇）的无缝切换。",
+          "angle": "1,340韩元关口窄幅震荡：年末流动性枯竭下的交易陷阱",
+          "hook": "연말 달러-원 1,340원 박스권, 지금 진입하면 갇힌다?",
+          "core_message": "年末交易员关簿（Book Close），清算流动性急剧下降，点差可能变宽，横盘突破往往伴随假突破。",
+          "trading_opportunity": "关注 USD/KRW 或 USD/Asia 货币对清淡期流动性管理，降低仓位比例。",
           "best_platforms": [
             "youtube",
             "instagram"
           ],
+          "content_type": "科普",
+          "estimated_reach": "中等，适合韩国本土散户",
+          "compliance_notes": "提示年末流动性薄弱引发的滑点风险。"
+        },
+        {
+          "angle": "韩国国债发债计划与韩元中长期走势评估",
+          "hook": "국고채 발행 물량 조절, 2026년 원화 가치 향방은?",
+          "core_message": "明年1月15.5万亿韩元国债发行计划落地后，供求关系改善可能为韩元提供底部支撑。",
+          "trading_opportunity": "中长线布局韩元反弹相关的外汇组合交易。",
+          "best_platforms": [
+            "zhihu"
+          ],
           "content_type": "图文",
-          "estimated_reach": "中等转化",
-          "compliance_notes": "严格规避过度攻击本土政策，轻度提示离岸合规券商的账户体验。"
+          "estimated_reach": "精准覆盖宏观与外汇研究型读者",
+          "compliance_notes": "明确说明预测带有不确定性。"
         }
       ],
-      "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451355"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451432",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451429"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 7,
+      "market": "韩国",
+      "event": "韩国国民年金（NPS）放松资产配置上限限制，引发市场资金流向关注",
+      "source_titles": [
+        "[현장에서] 풀려가는 국민연금 자산배분 족쇄"
+      ],
+      "sensitive": false,
+      "angles": [
+        {
+          "angle": "巨无霸资金松绑：国民年金调整比率如何影响韩股与汇率",
+          "hook": "1660조 원 거대 공룡 국민연금, 족쇄 풀리면 주가·환율 어디로?",
+          "core_message": "NPS 对国内股票及海外资产配置灵活度提升，可能引发阶段性资金跨市场转移，对 KRW 形成调配压力。",
+          "trading_opportunity": "跟踪机构资金流向，利用 CFD 灵活杠杆参与韩国指数与外汇波动。",
+          "best_platforms": [
+            "youtube",
+            "zhihu"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高，韩国散户高度关注 NPS 动态",
+          "compliance_notes": "使用“灵活杠杆”代替高杠杆。"
+        },
+        {
+          "angle": "跟着机构做配置：散户如何借鉴国民年金的动态平衡策略",
+          "hook": "거물 기관도 쓰는 '자산배분 리밸런싱', 개인 트레이더의 적용법",
+          "core_message": "学会机构交易者的风控与动态再平衡思维，避免单一集中持仓导致的严重回撤。",
+          "trading_opportunity": "通过存入资金管理资金利用率，进行多资产组合风险分散。",
+          "best_platforms": [
+            "instagram",
+            "douyin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等，注重交易教育",
+          "compliance_notes": "使用“存入资金”代替入金。"
+        }
+      ],
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451408"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 6,
+      "market": "韩国",
+      "event": "韩国房企未售住房收购争议及“江南不败”看跌期权隐喻",
+      "source_titles": [
+        "[정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션"
+      ],
+      "sensitive": false,
+      "angles": [
+        {
+          "angle": "用“房地产兜底”理解金融衍生品中的看跌期权（Put Option）",
+          "hook": "정부가 집값을 사준다고? 부동산 정책으로 쉽게 배우는 '풋옵션' 원리!",
+          "core_message": "利用“政府收购未售房产兜底”的比喻，形象解释 CFD/期权交易中看跌对冲工具的机制与道德风险。",
+          "trading_opportunity": "教育散户如何在市场下跌趋势中使用看跌 CFD 进行现货资产对冲。",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "高，通俗易懂易传播",
+          "compliance_notes": "严禁提示房地产或金融投资“保本/无风险兜底”。"
+        },
+        {
+          "angle": "韩国地产债务尾部风险与宏观韩元资产评估",
+          "hook": "부동산 PF와 미분양 리스크, 원화 자산에 미치는 충격은?",
+          "core_message": "建筑业流动性风险若扩散，可能促使韩国央行维持偏鸽偏降息立场，长期不利于韩元超强反弹。",
+          "trading_opportunity": "逢高关注美韩汇率做多机会。",
+          "best_platforms": [
+            "zhihu"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "中等，面向宏观分析爱好者",
+          "compliance_notes": "遵守风控表述规范。"
+        }
+      ],
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451403"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "年末假日季全球外汇市场流动性骤降与实操避坑指南",
+      "source_titles": [
+        "[노현우의 채권분석] 떠나는 자의 '북'과 팔지 않을 이유",
+        "[신윤우의 외환분석] 연말 한파에 환율도 '꽁꽁'"
+      ],
+      "sensitive": false,
+      "angles": [
+        {
+          "angle": "圣诞假期至跨年期间，外汇与 CFD 交易者必须注意的 3 大流动性陷阱",
+          "hook": "연말 휴가철, Market Depth가 줄어들 때 트레이더가 치러야 할 비용",
+          "core_message": "年末银行间市场参与者减少导致流动性稀薄，易出现异常滑点与扩展点差，严禁重仓赌行情。",
+          "trading_opportunity": "建议降低交易频率，在 MC Prime 注册体验账户练习模拟盘风控。",
+          "best_platforms": [
+            "douyin",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "高，实用性强，易引发转发",
+          "compliance_notes": "严格禁用“稳赚”、“保本”，强调风险防范。"
+        }
+      ],
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451432",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451429"
       ]
     }
   ]
