@@ -1,275 +1,330 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "market_summary": {
-    "cn": "美对华AI芯片出口限制法案落地打压半导体板块，投资者对AI循环融资风险关切上升。",
-    "kr": "SK海力士52亿美元巨额分红逆汇出叠加美元强劲，韩元汇率承压逼近1340关口。",
-    "global": "美债10年期收益率升破5%驱动美元指数创22个月新高，金价与美股圣诞行情双双受压回落。"
+    "cn": "特朗普宣布对精炼铜征收15%关税，CXMT被移出黑名单引发半导体板块博弈，人民币面临强美元压制。",
+    "kr": "서울 외환시장 22년 만에 12월 31일 개장 및 달러-원 1,330원대 유지, 수출 1조 달러 달성 대비 코스피 변동성 증대.",
+    "global": "美联储鹰派预期推升美债收益率突破5%关税与中东地狱级局势点燃原油(WTI+5.9%)，美元指数创多年新高。"
   },
   "topics": [
     {
       "id": 1,
       "importance": 10,
       "market": "全球",
-      "event": "美元指数创22个月新高，10年期美债收益率强势突破5%大关",
+      "event": "美国10年期国债收益率25年来首次站在5%上方收官，美元指数强势上涨",
       "source_titles": [
-        "[뉴욕환시] 달러 강세…지정학 우려 속 'DXY' 21개월來 최고",
-        "investingLive Americas FX news wrap 29 Dec: US stocks slip as the 10-year yield extends above 5%",
-        "Dollar reaches 22-month high as Fed minutes loom"
+        "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리",
+        "US yields surge in 2026 as the Fed/Markets gets it wrong",
+        "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots"
       ],
       "angles": [
         {
-          "angle": "美债收益率破5%后，非美货币与跨资产套利交易如何应对",
-          "hook": "10年期美债收益率跨过5%红线！美元指数直冲近两年高位，你的外汇头寸避险了吗？",
-          "core_message": "高美债收益率重新吸引全球资本回流美元，强美元正在对非美货币及风险资产形成强力压制。",
-          "trading_opportunity": "关注 EUR/USD、GBP/USD 的逢高做空机会，以及美元高利息差下的套利做多（如 USD/CHF）。",
+          "angle": "宏观债市突破与外汇直盘交易策略",
+          "hook": "25年未见的5%美债收益率！强美元风暴下，非美货币与黄金该如何避险？",
+          "core_message": "美联储降息预期彻底逆转，高利率长久化背景下美元资产虹吸效应显著，非美货币持续承压。",
+          "trading_opportunity": "做多美日(USD/JPY)、做空欧元(EUR/USD)，利用灵活杠杆对冲非美货币下行风险。",
           "best_platforms": [
             "zhihu",
             "youtube"
           ],
           "content_type": "深度",
-          "estimated_reach": "高（宏观热点，散户关注度极高）",
-          "compliance_notes": "注意风险提示，禁止使用“稳赚”等保本字眼，杠杆需表述为“灵活杠杆”。"
+          "estimated_reach": "高曝光，吸引中高级宏观交易者",
+          "compliance_notes": "避开保本表述，提示美债收益率剧烈波动下的清算风险。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451801",
-        "",
-        "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165",
+        "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+        "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
       ]
     },
     {
       "id": 2,
-      "importance": 9,
-      "market": "中国",
-      "event": "美国许可《出口控制现代法案》对华AI芯片实施新规，全球半导体股走低",
+      "importance": 10,
+      "market": "全球",
+      "event": "特朗普拟重启对伊朗空袭且胡塞武装威胁沙特，原油(WTI)暴涨超5.9%",
       "source_titles": [
-        "[뉴욕증시] 산타 가는 길에 칩 규제·쿠바 돌부리…3대 지수 하락",
-        "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-        "Dollar holds firm as Cuba strike and chip dispute rattle markets"
+        "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+        "investingLive European session wrap: Oil surges as Middle East tensions flare up again"
       ],
       "angles": [
         {
-          "angle": "半导体限制法案加码，全球科技股及中概芯片产业链波动图谱",
-          "hook": "AI芯片管制再迎新动作！费城半导体指数承压，科技股散户该如何防御？",
-          "core_message": "地缘科技博弈短期加剧芯片股波动，但在灵活杠杆交易下，波幅扩大往往孕育双向交易机会。",
-          "trading_opportunity": "利用指数CFD工具对冲纳斯达克100（NAS100）及半导体板块的回调风险。",
+          "angle": "地缘政治黑天鹅下的原油CFD短线爆发力",
+          "hook": "一夜暴涨6%！中东局势突变，原油交易者如何捕捉暴涨后的二次突破？",
+          "core_message": "供应端危机与地缘冲突重现，原油波动率激增，短线突破行情带来高收益空间但也伴随高风险。",
+          "trading_opportunity": "关注WTI/Brent原油CFD的回踩支撑位做多机会，严格设置止损。",
           "best_platforms": [
-            "zhihu",
-            "douyin"
+            "douyin",
+            "instagram"
           ],
-          "content_type": "科普",
-          "estimated_reach": "中高（科技股投资者覆盖面广）",
-          "compliance_notes": "避开政治敏感用词，仅从产业及市场行情影响角度分析。"
+          "content_type": "短视频",
+          "estimated_reach": "极高热度，吸引热衷短线高波动率的散户",
+          "compliance_notes": "禁止使用“稳赚”等词汇，需明确提示地缘政治新闻交易的高滑点风险。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451578",
-        "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-        "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452166",
+        "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/"
       ]
     },
     {
       "id": 3,
       "importance": 9,
       "market": "韩国",
-      "event": "SK海力士发放14.1万亿韩元股息，52亿美元外资逆汇出推升USD/KRW至1340关口",
+      "event": "22年来首次在12月31日开放首尔外汇市场，韩元维持在1,330韩元区间",
       "source_titles": [
-        "[오늘의 외환분석] 배당은 시작, '마(MAR)'는 끝",
-        "[오늘의 외환분석] 쿠바보다 하이닉스…52억弗 배당의 날"
+        "[오늘의 외환분석] 22년 만의 12월 31일 거래",
+        "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률"
       ],
       "angles": [
         {
-          "angle": "巨额分红季换汇需求结算，韩元短线震荡加剧的交易解法",
-          "hook": "52亿美元外资分红集中换汇！韩元遭遇‘分红魔咒’，USD/KRW突破1340后怎么走？",
-          "core_message": "外资集中逆汇出是韩国汇市季节性强冲击因子，短期内韩元贬值压力将迎来释放极限。",
-          "trading_opportunity": "日内做多 USD/KRW 冲高回落后的短线反转，或通过美元强劲势头做空 KRW 相关交叉盘。",
+          "angle": "韩国外汇交易新规与USD/KRW跨年波动",
+          "hook": "22년 만의 12월 31일 외환시장 개장! 달러-원 1,330원대 신년 전략은?",
+          "core_message": "서울 외환시장 연장 및 12/31 개장 규정 개정으로 跨年交易流动性增加，美元强势下韩元依旧承压。",
+          "trading_opportunity": "USD/KRW 突破交易及交叉盘（如 EUR/KRW）区间套利。",
           "best_platforms": [
             "youtube",
-            "instagram"
+            "naver_blog"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "高（韩国散户核心关切话题）",
-          "compliance_notes": "引导用户使用“体验账户”验证策略，严禁承诺收益。"
+          "content_type": "图文",
+          "estimated_reach": "精准覆盖韩国本土外汇散户交易群体",
+          "compliance_notes": "符合韩国FSC/CySEC监管引导，引导客户“注册体验账户”测试新交易时段。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451846",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451641"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172"
       ]
     },
     {
       "id": 4,
       "importance": 9,
       "market": "全球",
-      "event": "美日 USD/JPY 攀升至 162.7-163 关口，触及 5 个月新低",
+      "event": "特朗普宣布对精炼铜征收15%关税，商品市场与通胀预期剧烈震荡",
       "source_titles": [
-        "[뉴욕환시] 달러, 지정학 우려에 강세…달러-엔 163엔 근접",
-        "[뉴욕환시] 달러 강세…지정학 우려 속 'DXY' 21개월來 최고"
+        "Trump hits refined copper imports with 15% tariff",
+        "Reaction to US imposing import tariffs on refined copper"
       ],
       "angles": [
         {
-          "angle": "日元再度跌破162.7，日本央行干预警报是否会再次拉响？",
-          "hook": "美日逼近163大关！日本当局是否会在临近年末出手干预？散户如何防范爆仓？",
-          "core_message": "美日利差高企支撑 USD/JPY 涨势，但需高度提防日本财务省在流动性稀缺的年末进行尾盘干预。",
-          "trading_opportunity": "防范USD/JPY在163以上冲高见顶风险，结合止损设置捕捉干预带来的快速向下回档机会。",
+          "angle": "大宗商品关税战下的“铜老大”交易逻辑",
+          "hook": "特朗普关税大棒挥向精炼铜！15%关税落地，大宗商品巨震如何布局？",
+          "core_message": "关税再次推高工业金属成本与美国再通胀预期，导致铜价与国债收益率同步飙升。",
+          "trading_opportunity": "做多铜(XCU/USD)CFD，或通过智利比索(USD/CLP)进行关联汇率对冲。",
           "best_platforms": [
             "zhihu",
-            "youtube"
+            "xiaohongshu"
           ],
-          "content_type": "深度",
-          "estimated_reach": "高（外汇交易员高频品种）",
-          "compliance_notes": "强调风险控制与合理止损，杠杆描述需符合监管规范。"
+          "content_type": "科普",
+          "estimated_reach": "吸引关注商品期货与实物工业金属的交易者",
+          "compliance_notes": "说明关税政策的不确定性，建议小仓位并使用“灵活杠杆”。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451612",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451801"
+        "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+        "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
       ]
     },
     {
       "id": 5,
       "importance": 8,
       "market": "全球",
-      "event": "美债收益率冲高与美指飙升打压贵金属，现货黄金跌破 3,570 美元",
+      "event": "黄金反弹1.6%至3,588美元，但仍面临13年来最差年度表现",
       "source_titles": [
-        "[뉴욕 금가격] 달러 강세에 이틀째 하락…0.8%↓",
-        "investingLive Americas FX news wrap: Gold and Bitcoin tumble"
+        "[뉴욕 금가격] 사흘 연속 하락 딛고 1.6%↑…13년來 최악의 한해"
       ],
       "angles": [
         {
-          "angle": "高收益率压制无息资产，黄金与比特币同步深幅回调下的支撑位测算",
-          "hook": "金价连续两日走低跳水！美债收益率飙升下，黄金多头的防线在哪里？",
-          "core_message": "美元强势与美债收益率破5%短期剥夺了黄金的无息吸引力，但地缘政治风险仍提供下行缓冲。",
-          "trading_opportunity": "观察黄金（XAU/USD）在关键技术支撑位的止跌信号，逢低布局反弹或采用区间波段策略。",
+          "angle": "金价超跌反弹与强美元下的多空博弈",
+          "hook": "黄金单日大涨54美元！创13年最差表现后，现货黄金(XAU/USD)迎来抄底时机？",
+          "core_message": "地缘避险需求推升金价短线反弹，但高美债收益率与强美元仍是压制黄金长线的核心枷锁。",
+          "trading_opportunity": "XAU/USD 日内高抛低吸区间交易，关注3,600关口阻力。",
           "best_platforms": [
             "douyin",
             "instagram"
           ],
-          "content_type": "图文",
-          "estimated_reach": "高（黄金在中国/韩国散户中受众极广大）",
-          "compliance_notes": "不得引导无风险抄底，需提示保证金交易风险。"
+          "content_type": "短视频",
+          "estimated_reach": "中高普及度，黄金是中韩散户最关注品种之一",
+          "compliance_notes": "禁止出现“保本抄底”等字眼，明确提示黄金在极端地缘行情中的双向爆仓风险。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451786",
-        ""
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452158"
       ]
     },
     {
       "id": 6,
       "importance": 8,
       "market": "全球",
-      "event": "美军空袭古巴及中东局势突发，但因未现扩大幅号原油价格逆势跌超 1.2%",
+      "event": "美股连续4日收跌，AI泡沫担忧与FOMC鹰派议事录打击风险情绪",
       "source_titles": [
-        "[뉴욕유가] 美 쿠바 공격에도 확전 신호 없자 하락…WTI 1.29%↓",
-        "[뉴욕유가] 중동 유조선 인근 폭발에도 한산한 거래…WTI 1.2%↓"
+        "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
+        "[뉴욕증시] 산타 찾다가 불어난 손절성 매도…3대 지수 사흘째↓"
       ],
       "angles": [
         {
-          "angle": "地缘地雷突发油价却不升反降？揭秘油市逻辑与假突破陷阱",
-          "hook": "美军突发行动，原油不仅没暴涨反而下跌1.2%？别被新闻标题骗了！",
-          "core_message": "市场交易重点已从地缘情绪转向实际供需与高利率压制，未引发扩大的地缘事件往往是卖事实（Sell the fact）。",
-          "trading_opportunity": "WTI原油（USOIL）在80美元关口的阻力做空机会，注重结合库存数据做波段。",
+          "angle": "美股指数CFD做空与风险避险配置",
+          "hook": "“圣诞行情”泡汤！美股四连跌，AI龙头失效后散户如何利用股指CFD避险？",
+          "core_message": "美联储加息阴影复燃叠加AI企业盈利可持续性受怀疑，美股四季度陷入避险情绪。",
+          "trading_opportunity": "利用标普500(US500)、纳斯达克100(NAS100)CFD进行对冲做空交易。",
           "best_platforms": [
             "zhihu",
-            "youtube"
+            "naver_blog"
           ],
           "content_type": "深度",
-          "estimated_reach": "中（适合进阶交易者）",
-          "compliance_notes": "涉及政治军事新闻，需保持中立客观看法，聚焦市场价格逻辑。"
-        }
-      ],
-      "sensitive": true,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451580",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451793"
-      ]
-    },
-    {
-      "id": 7,
-      "importance": 8,
-      "market": "全球",
-      "event": "美联储会议纪要发布在即，圣诞行情受高利率压制美股三期连跌",
-      "source_titles": [
-        "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓",
-        "Dollar reaches 22-month high as Fed minutes loom"
-      ],
-      "angles": [
-        {
-          "angle": "美联储会议纪要前夕，散户如何前瞻鹰派信号对美股及美指的冲击",
-          "hook": "‘圣诞老人’被高利率赶走！美联储纪要今夜重磅来袭，美股回调结束了吗？",
-          "core_message": "市场正重新定价美联储高利率维持时间（Higher for longer），流动性紧缩预期成为年末市场主线。",
-          "trading_opportunity": "会议纪要公布前后防范短线剧烈震荡，可关注标普500（US500）与美元指数的负相关套利。",
-          "best_platforms": [
-            "zhihu",
-            "douyin"
-          ],
-          "content_type": "科普",
-          "estimated_reach": "中高（宏观事件驱动型交易者）",
-          "compliance_notes": "“入金”表述统一替换为“存入资金”。"
+          "estimated_reach": "吸引股票投资者转战CFD双向交易市场",
+          "compliance_notes": "强调CFD做空机制的风险，严禁承诺收益。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451808",
-        "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452163",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451998"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 7,
+      "market": "全球",
+      "event": "英镑创2022年以来最差表现，加元全年重挫5%",
+      "source_titles": [
+        "Sterling today: Pound heads for worst year since 2022 as dollar dominates",
+        "Loonie ends 2026 on a sour note, drops about 5% for the year",
+        "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound"
+      ],
+      "angles": [
+        {
+          "angle": "交叉盘趋势跟踪：英镑与加元的弱势复盘",
+          "hook": "英镑加元双双惨败！2026年外汇市场“强美元独大”下的趋势交易法则",
+          "core_message": "非美央行宽松与美联储鹰派形成鲜明政策差，趋势跟踪策略在汇市大年收益显著。",
+          "trading_opportunity": "顺势做空 GBP/USD、USD/CAD逢低做多。",
+          "best_platforms": [
+            "youtube",
+            "xiaohongshu"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等，适合喜欢外汇直盘与趋势交易的老手",
+          "compliance_notes": "用“存入资金”替代“入金”，恪守客观分析态度。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
+        "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
+        "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458"
       ]
     },
     {
       "id": 8,
       "importance": 7,
-      "market": "全球",
-      "event": "美国7年期国债拍卖连续惨败，市场对美债财政赤字买单意愿降低",
+      "market": "韩国",
+      "event": "美国国防部将中国存储芯片大厂CXMT移出军工黑名单(1260H)",
       "source_titles": [
-        "[뉴욕채권] 국채가↓…지정학 불확실성 가중 속 7년물 입찰 참패",
-        "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry"
+        "[현장칼럼] CXMT 명단 제외라는 불길한 신호"
       ],
       "angles": [
         {
-          "angle": "国债拍卖惨败如何传导至外汇与美股市场？",
-          "hook": "美债没人要了？7年期美债拍卖连续惨败，为何这会引发全球金融市场地震？",
-          "core_message": "美债发售冷场推高长端收益率，增加了美联储维持高利率的压力，间接推动资本买入美元避险。",
-          "trading_opportunity": "通过美债收益率走势交易 US30（道琼斯）与 美元/瑞郎（USD/CHF）的联动关系。",
+          "angle": "半导体产业格局演变对中韩芯片股市与汇率的影响",
+          "hook": "미 국방부, CXMT 블랙리스트 제외! 삼성·SK하이닉스에 미칠 불길한 신호?",
+          "core_message": "CXMT解除封锁可能增加DRAM供给压力，影响中韩半导体产业链利润预期及相关资本流动。",
+          "trading_opportunity": "关注韩元(USD/KRW)及半导体概念股衍生品的波动率变化。",
           "best_platforms": [
-            "youtube"
+            "naver_blog",
+            "zhihu"
           ],
           "content_type": "深度",
-          "estimated_reach": "中（硬核金融分析）",
-          "compliance_notes": "遵照合规要求，不作保本推介。"
+          "estimated_reach": "针对中韩科技股及外汇交叉投资者",
+          "compliance_notes": "保持地缘政治中立，避免引发过度的政策政治争议。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451795",
-        "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/"
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452037"
       ]
     },
     {
       "id": 9,
       "importance": 7,
       "market": "全球",
-      "event": "甲骨文（Oracle）157亿美元AI融资陷入“循环融资”质疑，引发AI泡沫担忧",
+      "event": "美国初请失业金人数维持在18.8万低位，劳动力市场韧性强劲",
       "source_titles": [
-        "investingLive Asia-Pacific market news: Is Oracle's $15.7 billion chip loan another case of AI's circular financing?"
+        "US initial jobless claims 188K vs 190K estimate"
       ],
       "angles": [
         {
-          "angle": "AI产业链“左手倒右手”循环融资？科技股估值重塑风险",
-          "hook": "157亿美元贷款买芯片？甲骨文被质疑‘循环融资’，AI板块会掀起挤泡风暴吗？",
-          "core_message": "市场开始审视AI巨头的资本开支投资回报率（ROI），财报与融资结构将成为下阶段科技股分化的主线。",
-          "trading_opportunity": "关注科技巨头CFD的个股分化，适时进行做空高估值巨头、做多高现金流企业的对冲策略。",
+          "angle": "就业数据拆解：为什么非农与初请依然是汇市大杀器？",
+          "hook": "18.8万人！美国就业数据依然火爆，美联储明年降息梦想彻底破灭？",
+          "core_message": "强劲的劳动力市场为美联储维持高利率甚至重启加息提供了基本面支撑。",
+          "trading_opportunity": "在数据公布前后进行数据行情突破挂单策略（Straddle Strategy）。",
           "best_platforms": [
-            "zhihu",
-            "douyin"
+            "xiaohongshu",
+            "instagram"
           ],
           "content_type": "科普",
-          "estimated_reach": "中高（热点话题）",
-          "compliance_notes": "保持客观分析立场，避免指控特定公司欺诈。"
+          "estimated_reach": "普及型交易教学，吸引新手交易者",
+          "compliance_notes": "指出数据行情滑点风险，推荐使用“体验账户”模拟挂单。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 6,
+      "market": "韩国",
+      "event": "韩国出口突破1万亿美元纪录，但韩国综合指数(KOSPI)艰难守住5000点",
+      "source_titles": [
+        "[현장에서] \"그래도 5천은 지켰네\"…거래소 정문에 사라진 '다음 숫자'",
+        "[남승표의 궁변통구] 수출로 1조달러 벌고 증시에서 4천조원 날리고"
+      ],
+      "angles": [
+        {
+          "angle": "实体经济与资本市场脱节下的KOSPI指数交易",
+          "hook": "수출 1조 달러 대기록 vs 코스피 5000 턱걸이! 펀더멘털과 증시의 디커플링 공략법",
+          "core_message": "出口大喜与股市剧震形成对比，说明全球宏观高利率对估值的压制力超过了单项实体数据。",
+          "trading_opportunity": "KOSPI 200 指数CFD的区间振荡网格交易。",
+          "best_platforms": [
+            "naver_blog",
+            "youtube"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "覆盖韩国本土股市转战指数CFD的散户",
+          "compliance_notes": "避免对KOSPI未来走势做预测性保本承诺。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452065"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 6,
+      "market": "全球",
+      "event": "微软CEO纳德拉警告：AI黄金时代并不必然提升人类幸福感与经济效率",
+      "source_titles": [
+        "[월가 톡톡] \"AI 황금시대, 인간도 행복할까\"…MS CEO의 경고"
+      ],
+      "angles": [
+        {
+          "angle": "科技巨头头脑清醒，AI概念股交易策略调整",
+          "hook": "微软CEO自泼冷水？AI狂热进入冷静期，美股科技巨头资产重估！",
+          "core_message": "AI投资回报率(ROI)开始接受市场审视，科技股估值面临修正风险。",
+          "trading_opportunity": "做空过度高估的AI概念单股CFD，或做多具备强现金流的防御性板块。",
+          "best_platforms": [
+            "zhihu",
+            "xiaohongshu"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "吸引中产阶级及美股/美股CFD投资者",
+          "compliance_notes": "无特殊敏感表述，注意风险提示。"
         }
       ],
       "sensitive": false,
@@ -278,89 +333,34 @@
       ]
     },
     {
-      "id": 10,
-      "importance": 7,
-      "market": "韩国",
-      "event": "韩国央行政策立场与政治界利率观分歧，韩国国债收益率曲线陡峭化（Steepening）",
-      "source_titles": [
-        "[노현우의 채권분석] 스티프닝 전략의 복병…신현송 메시지도 주시",
-        "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대"
-      ],
-      "angles": [
-        {
-          "angle": "韩债收益率曲线陡峭化与韩元利差交易机会",
-          "hook": "韩国政界与央行拉锯降息路径！韩债收益率曲线陡峭化，交易员如何布局？",
-          "core_message": "韩国央行面临通胀与内需矛盾，政策不确定性加大使得韩债及韩元资产短期震荡区间扩大。",
-          "trading_opportunity": "利用灵活杠杆捕捉 AUD/KRW、EUR/KRW 交叉盘的波动率溢价。",
-          "best_platforms": [
-            "youtube",
-            "instagram"
-          ],
-          "content_type": "深度",
-          "estimated_reach": "中（韩国专业散户）",
-          "compliance_notes": "涉及政治人物表述时需做中性化处理。"
-        }
-      ],
-      "sensitive": true,
-      "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451844",
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
-      ]
-    },
-    {
-      "id": 11,
-      "importance": 6,
-      "market": "全球",
-      "event": "美国 Case-Shiller 房价指数同比放缓至 2.4%，房地产降温趋势显现",
-      "source_titles": [
-        "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month."
-      ],
-      "angles": [
-        {
-          "angle": "高房贷利率压制美房产增幅，这给美联储降息空间带来什么信号？",
-          "hook": "美国房价增速放缓！高利率终于砸懵楼市，美联储离降息还有多远？",
-          "core_message": "房地产软化有利于中长期通胀降温，但短期内高利率环境依然主导市场。",
-          "trading_opportunity": "中长期关注美元指数高位摸顶后的回调做空准备。",
-          "best_platforms": [
-            "zhihu",
-            "instagram"
-          ],
-          "content_type": "图文",
-          "estimated_reach": "中（宏观基础科普）",
-          "compliance_notes": "“高杠杆”替换为“灵活杠杆”。"
-        }
-      ],
-      "sensitive": false,
-      "source_links": [
-        "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/"
-      ]
-    },
-    {
       "id": 12,
       "importance": 6,
-      "market": "中国",
-      "event": "AI时代中国年轻一代重拾手写日记，反思技术依赖与情绪价值消费",
+      "market": "全球",
+      "event": "2026年终盘点：通胀复苏、美债收益率飙升与美元独霸的一年",
       "source_titles": [
-        "[월가 톡톡] AI시대에 손글씨로 돌아간 中 청년들"
+        "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+        "Breaking down the dollar’s future as the world’s leading currency"
       ],
       "angles": [
         {
-          "angle": "从“手写日记”看散户心理学：过度依赖AI交易指标的陷阱与逆向思考",
-          "hook": "AI越火，年轻人越爱手写日记？交易员们，你的交易策略是不是也被AI‘同质化’了？",
-          "core_message": "无论AI工具多发达，交易的本质仍是纪律与情绪管理，理性的手工记录与复盘不可被完全替代。",
-          "trading_opportunity": "推荐交易者建立属于自己的日志记录体系，在MC Prime体验账户中测试个人独立交易系统。",
+          "angle": "散户交易者2027年宏观资产配置指南",
+          "hook": "再见2026！通胀回归、美债破5%，明年外汇与大宗商品如何布局？",
+          "core_message": "回顾2026宏观大戏，总结“买入美元、拥抱波动”的年度获利逻辑，展望2027交易机会。",
+          "trading_opportunity": "多资产配置组合（美元外汇+原油黄金CFD），分散单一市场风险。",
           "best_platforms": [
-            "douyin",
-            "instagram"
+            "youtube",
+            "zhihu",
+            "naver_blog"
           ],
-          "content_type": "短视频",
-          "estimated_reach": "高（软性交易心理学，互动率高）",
-          "compliance_notes": "引导用户开立“体验账户”，不得出现“开户即赚”等违规用语。"
+          "content_type": "深度",
+          "estimated_reach": "年终高粘性深度复盘，建立品牌专业度",
+          "compliance_notes": "引流克制，文末提示：通过MC Prime“注册体验账户”无风险演练2027交易策略。"
         }
       ],
       "sensitive": false,
       "source_links": [
-        "https://news.einfomax.co.kr/news/articleView.html?idxno=4451733"
+        "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+        "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670"
       ]
     }
   ]
