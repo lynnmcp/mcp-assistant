@@ -1,0 +1,367 @@
+{
+  "date": "2026-08-17",
+  "market_summary": {
+    "cn": "中东局势骤然升级引发全球避险情绪浪潮，离岸人民币（CNH）承压，大宗商品与能源避险交易成为市场焦点。",
+    "kr": "미국의 이란 공습 및 유가 급등으로 원/달러 환율 상승 압력 가중, 국채금리 5% 돌파에 따른 증시 변동성 확대.",
+    "global": "US-Israel strikes on Iran sparked an energy shock, propelling WTI crude over $80, driving 10-year US Treasury yields above 5%, and triggering broad USD strength."
+  },
+  "topics": [
+    {
+      "id": 1,
+      "importance": 10,
+      "market": "全球",
+      "event": "美以针对伊朗发起新一轮空袭，中东地缘政治危机全面升级",
+      "source_titles": [
+        "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+        "Trump expected to authorize more strikes on Iran - report"
+      ],
+      "angles": [
+        {
+          "angle": "黑天鹅事件突发：地缘冲突下的全球资产重新定价逻辑",
+          "hook": "隔夜突发！美以空袭伊朗，全球市场瞬间变脸，散户交易员该如何避险？",
+          "core_message": "地缘政治冲突引发极端的避险情绪，资金加速流向美元和原油，短期避险资产主导市场，需密切关注地缘局势的后续演变。",
+          "trading_opportunity": "逢低关注原油（WTI/BRENT）与黄金（XAUUSD）多头交易机会，对冲高风险资产波动。",
+          "best_platforms": [
+            "zhihu",
+            "youtube",
+            "douyin"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "高爆款潜力",
+          "compliance_notes": "严禁预测具体战争走势，提示市场极度波动风险；涉及杠杆使用需表述为“合理运用灵活杠杆管理仓位”。"
+        }
+      ],
+      "sensitive": true,
+      "source_links": [
+        "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+        "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/"
+      ]
+    },
+    {
+      "id": 2,
+      "importance": 9,
+      "market": "全球",
+      "event": "特朗普拟对伊朗实施更多打击，WTI原油单日飙升5.91%突破80美元",
+      "source_titles": [
+        "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+        "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑"
+      ],
+      "angles": [
+        {
+          "angle": "原油暴涨5.9%！大宗商品交易员如何抓住油价波动率机会",
+          "hook": "油价一夜暴涨近6%！原油CFD交易中，如何利用止损止盈捕捉趋势行情？",
+          "core_message": "供给端扰动（胡塞武装威胁及中东油田风险）促使油价风险溢价快速上升，短期原油波动率处于极高水平。",
+          "trading_opportunity": "使用WTI原油CFD进行区间突破交易，同时警惕高位获利回吐带来的剧烈回撤。",
+          "best_platforms": [
+            "douyin",
+            "instagram",
+            "youtube"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "中高传播",
+          "compliance_notes": "禁止使用“稳赚”、“必赚”等绝对化用语，强调风控与止损设置。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452166",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+      ]
+    },
+    {
+      "id": 3,
+      "importance": 9,
+      "market": "韩国",
+      "event": "美债收益率飙升与避险买盘推动美元指数创多年新高，韩国金融市场承压",
+      "source_titles": [
+        "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률",
+        "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑"
+      ],
+      "angles": [
+        {
+          "angle": "강달러 현상 가속화: 원/달러 환율 변동성 확대와 서학개미 대응 전략",
+          "hook": "달러 인덱스 최고치 경신! 원/달러 환율 급등 속 해외 선물/FX 트레이더가 꼭 알아야 할 3가지",
+          "core_message": "미국 국채금리 상승과 지배적 피신처로서의 달러 수요가 원화 약세를 유발, 환율 변동성이 누적되고 있음.",
+          "trading_opportunity": "USD/KRW 및 USD 메이저 통화쌍의 강세 흐름을 활용한 FX 마진/CFD 트레이딩 전략.",
+          "best_platforms": [
+            "youtube",
+            "naver_blog",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "韩国本土高针对性",
+          "compliance_notes": "한국 금융당국(FSS) 규제 준수, 계좌 개설 안내 시 '체험 계정 등록'으로 표현."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+      ]
+    },
+    {
+      "id": 4,
+      "importance": 9,
+      "market": "全球",
+      "event": "美10年期国债收益率25年来首次破5%，全球二次通胀阴霾笼罩",
+      "source_titles": [
+        "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리"
+      ],
+      "angles": [
+        {
+          "angle": "美债收益率突破5.0%历史高点：什么是“无风险利率”提升对CFD交易者的影响？",
+          "hook": "美债收益率暴涨至5%！为什么全球外汇和股市都在为此颤抖？",
+          "core_message": "美债收益率狂飙预示着再通胀风险与美联储维持高利率的预期，高借贷成本正挤压全球市场流动性。",
+          "trading_opportunity": "关注美债收益率（US10Y）与USD/JPY、EUR/USD的联动负相关交易法。",
+          "best_platforms": [
+            "zhihu",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "专业散户高参与度",
+          "compliance_notes": "将美债收益率称为“基准利率”而非“绝对无风险收益”，避免误导。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165"
+      ]
+    },
+    {
+      "id": 5,
+      "importance": 8,
+      "market": "全球",
+      "event": "地缘风险与关税政策双重打击，美股连续4个交易日下跌，AI板块面临重估",
+      "source_titles": [
+        "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓"
+      ],
+      "angles": [
+        {
+          "angle": "美股连续4日回调：地缘黑天鹅下，如何利用指数CFD做空对冲股票持仓？",
+          "hook": "S&P 500创下近年来最惨收盘！股票解套无门？试试指数CFD的双向交易对冲！",
+          "core_message": "高通胀预期叠加地缘风暴挤压美股估值，CFD交易员可利用双向交易机制在熊市或调整期获取灵活性。",
+          "trading_opportunity": "通过标普500（US500）与纳斯达克100（NAS100）CFD进行短线对冲或做空布局。",
+          "best_platforms": [
+            "douyin",
+            "xiaohongshu",
+            "youtube"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等",
+          "compliance_notes": "明确说明CFD属于高风险衍生品，入场需谨慎；“入金”表述统一替换为“存入资金”。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452163"
+      ]
+    },
+    {
+      "id": 6,
+      "importance": 7,
+      "market": "全球",
+      "event": "铜关税预期引发金属市场剧烈波动，大宗商品成本压力显现",
+      "source_titles": [
+        "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률",
+        "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리"
+      ],
+      "angles": [
+        {
+          "angle": "从铜到原油：关税与地缘政治如何联合扰动工业金属行情？",
+          "hook": "除了原油，精炼铜也要加征关税？工业金属CFD的暗流涌动！",
+          "core_message": "关税政策叠加中东局势升级加剧商品供给中断风险，通胀粘性再次增强，大宗商品交易机会显现。",
+          "trading_opportunity": "关注精炼铜（COPPER）与商品货币（AUD/USD、CAD/USD）的波段交易机会。",
+          "best_platforms": [
+            "zhihu",
+            "naver_blog"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "中等",
+          "compliance_notes": "注重数据来源客观性，避免做出收益保证。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165"
+      ]
+    },
+    {
+      "id": 7,
+      "importance": 8,
+      "market": "中国",
+      "event": "强美元风暴袭来，离岸人民币（CNH）面临回调压力与防守战",
+      "source_titles": [
+        "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률"
+      ],
+      "angles": [
+        {
+          "angle": "美元强劲走高，离岸人民币（USD/CNH）交易策略与关键支撑位分析",
+          "hook": "美元指数狂飙，USD/CNH再次逼近敏感关口，华尔街资本如何博弈？",
+          "core_message": "外部强美元环境使离岸人民币承压，但国内政策工具箱依然充足，区间震荡格局下双向波动加剧。",
+          "trading_opportunity": "关注USD/CNH在关键阻力位的反弹与突破信号，结合灵活杠杆控制隔夜仓位风险。",
+          "best_platforms": [
+            "zhihu",
+            "douyin"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "华人散户关注度极高",
+          "compliance_notes": "避免预测央行具体汇率干预点位，遵守中国金融监管合规要求。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172"
+      ]
+    },
+    {
+      "id": 8,
+      "importance": 7,
+      "market": "全球",
+      "event": "战争阴影下的避险资产对决：黄金（XAU）vs 美元（USD）谁更具吸引力？",
+      "source_titles": [
+        "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+        "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑"
+      ],
+      "angles": [
+        {
+          "angle": "地缘危机爆发，为什么这次美元抢了黄金的风头？避险资产配置全解析",
+          "hook": "战争一打响，买黄金还是买美元？隔夜市场给出了出人意料的答案！",
+          "core_message": "美债收益率高企导致黄金持有成本上升，美元在极端避险情境中兼具流动性与收益率优势。",
+          "trading_opportunity": "对比XAU/USD与USD/JPY走势，开展跨品种避险套利交易。",
+          "best_platforms": [
+            "xiaohongshu",
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "高互动率",
+          "compliance_notes": "严禁给出投资建议，强调资产配置的风险分散作用。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+      ]
+    },
+    {
+      "id": 9,
+      "importance": 6,
+      "market": "全球",
+      "event": "黑天鹅事件频发期，散户交易者的风控与仓位管理实战指南",
+      "source_titles": [
+        "[뉴욕증시] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
+        "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑"
+      ],
+      "angles": [
+        {
+          "angle": "极端行情生存法则：如何在隔夜突发新闻中避免爆仓？",
+          "hook": "一觉醒来账户缺口？地缘危机爆发时，90%散户犯的第一个错误！",
+          "core_message": "突发黑天鹅导致跳空缺口频繁出现，控制仓位比例与使用挂单止损是保护资本的核心。",
+          "trading_opportunity": "普及体验账户（Demo Account）模拟极端行情测试，推广合理调配灵活杠杆的交易习惯。",
+          "best_platforms": [
+            "douyin",
+            "youtube",
+            "instagram"
+          ],
+          "content_type": "短视频",
+          "estimated_reach": "广覆盖教育类",
+          "compliance_notes": "引导注册体验账户（Demo），禁止使用“保本”、“无风险”等表述。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452163",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452166"
+      ]
+    },
+    {
+      "id": 10,
+      "importance": 7,
+      "market": "韩国",
+      "event": "유가 폭등이 한국 수출입 및 한은(BOK) 통화정책에 미치는 파급효과",
+      "source_titles": [
+        "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+        "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리"
+      ],
+      "angles": [
+        {
+          "angle": "고유가·고금리 중복 충격: 한국 시장 트레이더를 위한 Macro FX 가이드",
+          "hook": "유가 80달러 돌파! 에너지 의존도 높은 한국 경제, 원화 추가 약세 어디까지?",
+          "core_message": "에너지 가격 상승은 한국의 무역수지 악화와 인플레이션 압력을 자극하여 한국은행의 금리 인하 행보를 제약함.",
+          "trading_opportunity": "KRW 관련 통화쌍 및 아시아 신흥국 통화(AUD, SGD 등)과의 교차 매매 전략.",
+          "best_platforms": [
+            "naver_blog",
+            "youtube"
+          ],
+          "content_type": "深度",
+          "estimated_reach": "중고",
+          "compliance_notes": "투자의견 제시 시 위험고지 문구 필히 포함, 신규 고객 접점 시 '체험 계정' 유도."
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452166",
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165"
+      ]
+    },
+    {
+      "id": 11,
+      "importance": 6,
+      "market": "全球",
+      "event": "从美债收益率到外汇市场：如何通过10年期美债（US10Y）看懂主要汇率走势",
+      "source_titles": [
+        "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리"
+      ],
+      "angles": [
+        {
+          "angle": "交易教学：看懂美债收益率曲线，你就抓住了外汇波动的“金钥匙”",
+          "hook": "为什么说不懂美债收益率，就做不好外汇交易？一文教你看懂债汇联动！",
+          "core_message": "美债收益率代表全球无风险借贷成本，是驱动美日（USD/JPY）及美欧（EUR/USD）利差交易的核心指标。",
+          "trading_opportunity": "利用美债收益率走势预判USD/JPY的方向性突破。",
+          "best_platforms": [
+            "zhihu",
+            "xiaohongshu"
+          ],
+          "content_type": "科普",
+          "estimated_reach": "中等干货类",
+          "compliance_notes": "教学性质内容，避免具体点位喊单。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165"
+      ]
+    },
+    {
+      "id": 12,
+      "importance": 6,
+      "market": "全球",
+      "event": "避险情绪升温背景下，跨资产（Equities vs FX vs Commodities）连动交易模式分析",
+      "source_titles": [
+        "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑"
+      ],
+      "angles": [
+        {
+          "angle": "多资产联动模式开启：美股跌、原油涨、美元强，CFD全品类对冲实战",
+          "hook": "美股、原油、外汇全线异动！多资产CFD平台如何助你一站式把握地缘行情？",
+          "core_message": "单一资产风险集中，CFD灵活的双向交易与丰富品类允许交易者在不同资产间实施即时对冲。",
+          "trading_opportunity": "引导交易员建立“做多原油/做空股指”的跨市场组合，并在MC Prime平台体验无缝交易体验。",
+          "best_platforms": [
+            "youtube",
+            "instagram",
+            "douyin"
+          ],
+          "content_type": "图文",
+          "estimated_reach": "品牌转化型中等",
+          "compliance_notes": "引流保持克制；提醒投资者存入资金（Deposits）需在自身风险承受范围内，不可保证盈利。"
+        }
+      ],
+      "sensitive": false,
+      "source_links": [
+        "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+      ]
+    }
+  ]
+}
